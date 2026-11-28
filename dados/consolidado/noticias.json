@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-11-28T02:50:57Z",
+ "coletadoEm": "2026-11-28T18:21:54Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 62,
+ "total": 61,
  "itens": [
   {
    "id": "a7623c6694",
@@ -62,30 +62,6 @@
    "data": "2026-10-16",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
-   "temas": [
-    "asfalto"
-   ]
-  },
-  {
-   "id": "e196891e97",
-   "titulo": "Desaer reúne 40 profissionais em Marica-RJ e planeja matriz para desenvolver aeronaves no município - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRWFwMVlvRzNWUVBDWFRYMmZJZnZtX2U5OG9uSExXRU5xQ1NSUmhjV1hzU05EcEhHQ1lZYXQ0aTN2d1JrN3p4UmtHUzBLYTFoYWh0RllRbktjcmNTRzZFVDJvQTAtTW5CdWlnZjFKdk9IV1FrS2ZFalEyaGhNVm1rVVZMQ0h1NUxIMDQtRzI4bWc3NGs1bS1HRlZhZzdRSlZvVC1jQ0ItMHBCYXN6X05LZFlha0h6RURSRk5v0gG7AUFVX3lxTFBFYXAxWW9HM1ZRUENYVFgyZklmdm1fZTk4b25ITFdFTnFDU1JSaGNXWHNTTkRwSEdDWVlhdDRpM3Z3Ums3enhSa0dTMEthMWhhaHRGWVFuS2NyY1NHNkVUMm9BMC1NbkJ1aWdmMUp2T0hXUWtLZkVqUTJoaE1WbWtVVkxDSHU1TEgwNC1HMjhtZzc0azVtLUdGVmFnN1FKVm9ULWNDQi0wcEJhc3pfTktkWWFrSHpFRFJGTm8?oc=5",
-   "linkOriginal": "https://aeroin.net/desaer-reune-40-profissionais-em-marica-rj-e-planeja-matriz-para-desenvolver-aeronaves-no-municipio/",
-   "data": "2026-10-07",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aviões"
-   ]
-  },
-  {
-   "id": "798f15a00a",
-   "titulo": "Quaquá reforça meta de concluir pavimentação de todas as ruas de Maricá até 2028: “maior pacote de obras da história” - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbFhnUnRNSXBGaFZfOUs2NGJwTG9BMzNVWnMwWGtjbUh2UEg4RTlKa1ZwbjRpMG9XVHl3XzlrN3lqSnM1RGp5MmtQSmJSTnJEM25TWFJDdUcwRjQ2R2NJSDBZR3hpMld4T1p5V1RCcnZsM2ZaZmxvLTdCcU9ieWl3VklzRDB1N21tdjZWQTZlYks4WWx3MFN4VDQzb3AwYjJfWnd2LV9TVktsenBKc0hHN1FoRVRNM3U4bkpPck93bVkyNXVNMndRMU4xWUw4ZExWZkdjSEdsODJQR0Np?oc=5",
-   "linkOriginal": "https://maricainfo.com/obras/quaqua-reforca-meta-de-concluir-pavimentacao-de-todas-as-ruas-de-marica-ate-2028-maior-pacote-de-obras-da-historia/",
-   "data": "2026-10-06",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
    "temas": [
     "asfalto"
    ]
@@ -307,6 +283,18 @@
    ]
   },
   {
+   "id": "72e008dbab",
+   "titulo": "Aeroporto de Maricá-RJ bate recorde na logística offshore e amplia participação nas operações da Petrobras - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUl4VjlpdFA5Ry1IRW5NV0pjOXU5QmYxeGhfLXRzdHhHYmZvTld0UkFkWDZ2U19JR3lrd09ZWG56aGtqVkZMUk54b1ZHNmstbDRsNzNaRTNvNXdqdzJJLXYwNGJCUnd4QVNMYzZMdU41ZUFMLXNDR3VBY2hOZU1pMmcwS1ZzaUhwLU1NOGxueGo2WVBXQjc0X2ZOUlhrbW00cXpzV2lxYnE5VWE5LWRxOExWaFlJbVNad3FoNWg2Z2V6X21h0gHEAUFVX3lxTE45SXhWOWl0UDlHLUhFbk1XSmM5dTlCZjF4aF8tdHN0eEdiZm9OV3RSQWRYNnZTX0lHeWt3T1lYbnpoa2pWRkxSTnhvVkc2ay1sNGw3M1pFM281d2p3MkktdjA0YkJSd3hBU0xjNkx1TjVlQUwtc0NHdUFjaE5lTWkyZzBLVnNpSHAtTU04bG54ajZZUFdCNzRfZk5SWGttbTRxenNXaXFicTlVYTktZHE4TFZoWUltU1p3cWg1aDZnZXpfbWE?oc=5",
+   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-rj-bate-recorde-na-logistica-offshore-e-amplia-participacao-nas-operacoes-da-petrobras/",
+   "data": "2026-05-04",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
    "id": "a1b9806703",
    "titulo": "Maricá: Moradores denunciam esgoto a céu aberto em Ponta Negra - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmxKYzNyd2dPYjR4RWcyWkltN0M1SDdCLWhOZHltSHpjcHFRVDhYVUY5UTRhRkRhWjI3UE9LbHRINnBBVW0xMGxXcjBtcFhzQ3ZsQ1VfcUxpUDZnQnVzNkFPbWNQOTc4em5NTHcyOEdpNFE0N2Zrc2V4RHFKaDdUVTRVbURSWTltajVaOUhjZk5HNWVOSFY2aFNicERjYTVzS1F2Y1UtNA?oc=5",
@@ -322,7 +310,7 @@
    "id": "e6465b3aa2",
    "titulo": "Maricá quer triplicar rede de esgoto até 2028 e chegar a 54% de cobertura - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWnpEcjJVYXJMejMxZlZHQzhTLVV3SUhmQm5mZzk1MHdEUHQ3WFpQcXhuM0NjbDhWa0tMTUFublpxTklhakhMT3FJUC0wc3poaG80V1laZE1FZ05jZ2l0eFJseVF5djR6Zzc5em1vV1dBVzFyWi1iSGdWQkNWSnFpQktVWmlpVUF1ZkxoLVpvaUpBMjd4dU9taVJ5ZHdBRXFXV1l2bm01dXAzb1ZJN2hZQkRUTHVZUQ?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-quer-triplicar-rede-de-esgoto-ate-2028-e-chegar-a-54-de-cobertura/",
    "data": "2026-04-18",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
@@ -451,18 +439,6 @@
    ]
   },
   {
-   "id": "2f57c79df8",
-   "titulo": "Maricá amplia pista do aeroporto e lança programa de formação aeronáutica - Rádio Manchete Rio",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2xlT0tpOE9oTXZqV1Rna090LTdkMmVVZl9zZXUtbmtkNHhEZWNMcENnNkhJWENmdVY3QkI0UlE5c1NhNEg0QmtBWkttT3NpNDdCVWJrcDFGRDlLeUlfVjNrUExGcHE0bUcweFhzVHBQMnNldEw0d2NwYklSMjdQWm94c3FWR1E0ejBFckV0b0NrMDF2YkRwMWlySlhrcG5GazRz?oc=5",
-   "linkOriginal": "https://mancheterio.com.br/marica-amplia-pista-do-aeroporto-e-lanca-programa-de-formacao-aeronautica/",
-   "data": "2025-12-11",
-   "veiculo": "Rádio Manchete Rio",
-   "dominioVeiculo": "https://mancheterio.com.br",
-   "temas": [
-    "aeroporto"
-   ]
-  },
-  {
    "id": "56aff5e5d7",
    "titulo": "Prefeitura de Maricá amplia Aeroporto Municipal e anuncia formação de pilotos e mecânicos de aeronaves por meio do Passaporte Universitário - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQU1c0dlhfWmxjMWt3cXV6S1Rpb2FrTGFJZ2VlVXhfWWhRd2NNejExWGVJWmczRFgtbWFLQmNIazFkcW1SbEd6R08zUDdLMnVJRHA3SC1jSUlEMkVJdmh3dUZ4RkNYdHMtc0VSMVdVOGZNei1TdjE0WFlQd0Jkd2h6NWI3NVNYYVNGTHJ4RjlZMzkyUXNRaGJKM1d4N25ZcFloRjUwZzY0enRfWUNVVDE4N3Eyd3JOYW5hSnAtOHlFRkVlTE9Ldi1wYjQtVW9veEQ5VGpycGk1VFVHczhhRGJ2T05fRGt2aWFmZnZ4eHhYUjhxRGZmakV2NjRYcWdNUXBaTDNpZk9sNTk?oc=5",
@@ -520,6 +496,18 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "hoteis"
+   ]
+  },
+  {
+   "id": "7cbf03f921",
+   "titulo": "Maricá avança em projeto para instalação de base de lançamentos espaciais nas Ilhas Maricás - Prensa de Babel",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTXpaNmthbXRtemN1MnkwUTBYUTNnZHRTOHNWQTFVZzg0S19EYlFNTW8zR0h3LVo4c2FISGxzcFMzSXE0a3lIZzVOb09iTy14MXdJSUdaMTAyX0p6QUV1UHhBZWlzTVIzOEw0Q1R6TDRiMUdaU3RKT3NoTkFKMjZpeUZJYw?oc=5",
+   "linkOriginal": "https://prensadebabel.com.br/marica-base-lancamentos-espaciais-ilhas-maricas/",
+   "data": "2025-08-22",
+   "veiculo": "Prensa de Babel",
+   "dominioVeiculo": "https://prensadebabel.com.br",
+   "temas": [
+    "foguetes"
    ]
   },
   {
