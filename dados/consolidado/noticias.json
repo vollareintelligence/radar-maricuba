@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-11-29T01:27:53Z",
+ "coletadoEm": "2026-11-30T02:04:55Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 48,
+ "total": 37,
  "itens": [
   {
    "id": "a7623c6694",
@@ -31,18 +31,6 @@
    ]
   },
   {
-   "id": "7d194eea52",
-   "titulo": "Maricá asfalta e faz novas calçadas no Jardim Atlântico Leste, em Itaipuaçu - O Dia",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0JQN1JrbXE1QnJodEViQU1uT2RQNUlFckdLUHRxRGEta0ZuNzNUZEpOQ3NDcnp3Y2htV25uV200ZGtaMnItSHdxaS1wSk9iX2lfb1hoOVhhT2xXR1BIal9nVmRxNWNWODJpRzV5VTdXWHFxaEpmMnZvbmNtaW45Wk92U29XNzdsTFkxVWdnY25ET3Z6MktrdDNxTVdILVgwcGNkVzNmbGpUbzVINEpJSlpzdnRpTk1LTGZqMjNMcmJTcVXSAcgBQVVfeXFMTlV6QWRaU3lmaHhvNEFsQXNHcUI0VmN5dG5kNV8yVTZKWjFwazRlQjdUU1lXWU0wc1ZUV0xrOF9IcmxzQ1k5S1ZudzZvUm56NzNKZ1dHVEwxaW12VkxVNE96OHFDdEdGTFd1MThIak9YRURzM3RleDNjWEp0eGdmZTJyQmR1dEhRNFVzZnFLQUZRb3JiUmEtdTAyU0NMcGlUOWpRZDVnOFIwcENLNkY5TE96SmdIZVRVMTNCYzB0OUw3eUVwNXdBak4?oc=5",
-   "linkOriginal": "https://odia.ig.com.br/marica/2026/10/7313003-marica-asfalta-e-faz-novas-calcadas-no-jardim-atlantico-leste-em-itaipuacu.html",
-   "data": "2026-10-16",
-   "veiculo": "O Dia",
-   "dominioVeiculo": "https://odia.ig.com.br",
-   "temas": [
-    "asfalto"
-   ]
-  },
-  {
    "id": "3c22ae39be",
    "titulo": "Maricá avança com asfalto e novas calçadas no Jardim Atlântico Leste, em Itaipuaçu - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHJNMUtVLXZSSVJ0bW9melBwYUw2ZVQzS2pXVlo5RVdvbGNfU3ZseFFzVkFJajhpNkJaUDJRaGp4SHhLTDY4aXBpbm5yU1NFaDh1dV9JcVlQX2s5dHFUMW5YbXNzSjdBd045cWxwNkMtOW91Y2tlaktWT1lOZWtWZlB1QWJMYWt2NHlzakhwR1ZBMENQN3BUY3ZhWDJhaXRLNzRkYVQtVjVJaDV2cHhfZVZrZzNEbXZoQ1dN?oc=5",
@@ -55,15 +43,27 @@
    ]
   },
   {
-   "id": "8f5530f36b",
-   "titulo": "INEA critica licença ambiental do aeroporto de Maricá e aciona Ministério Público - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRU0xZ2JhMnpNWHJlV3pEajhhVkZLVjl3NEJKSldIcEd0RGd3R3ROUmtSWTZVdTFvMGJOVG5vejNQOVZXV0NmeDd0YkZLLVhjSlBqYk1zNC0zZ1VleUdnWnJBZnRMOW52X0hoQnBTZGpoWEJSaU1WS21aUGxrMGNPVWM1S2d1ZHdtNi15dFhwVlV6RnVDUm44VzBXNU9xOHFKdnpZ0gGjAUFVX3lxTFBFTTFnYmEyek1YcmVXekRqOGFWRktWOXc0QkpKV0hwR3REZ3dHdE5Sa1JZNlV1MW8wYk5Ubm96M1A5VldXQ2Z4N3RiRkstWGNKUGpiTXM0LTNnVWV5R2dackFmdEw5bnZfSGhCcFNkamhYQlJpTVZLbVpQbGswY09VYzVLZ3Vkd202LXl0WHBWVXpGdUNSbjhXMFc1T3E4cUp2elk?oc=5",
-   "linkOriginal": "https://aeroin.net/inea-critica-licenca-ambiental-do-aeroporto-de-marica-e-aciona-ministerio-publico/",
-   "data": "2026-09-14",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
+   "id": "7d194eea52",
+   "titulo": "Maricá asfalta e faz novas calçadas no Jardim Atlântico Leste, em Itaipuaçu - O Dia",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0JQN1JrbXE1QnJodEViQU1uT2RQNUlFckdLUHRxRGEta0ZuNzNUZEpOQ3NDcnp3Y2htV25uV200ZGtaMnItSHdxaS1wSk9iX2lfb1hoOVhhT2xXR1BIal9nVmRxNWNWODJpRzV5VTdXWHFxaEpmMnZvbmNtaW45Wk92U29XNzdsTFkxVWdnY25ET3Z6MktrdDNxTVdILVgwcGNkVzNmbGpUbzVINEpJSlpzdnRpTk1LTGZqMjNMcmJTcVXSAcgBQVVfeXFMTlV6QWRaU3lmaHhvNEFsQXNHcUI0VmN5dG5kNV8yVTZKWjFwazRlQjdUU1lXWU0wc1ZUV0xrOF9IcmxzQ1k5S1ZudzZvUm56NzNKZ1dHVEwxaW12VkxVNE96OHFDdEdGTFd1MThIak9YRURzM3RleDNjWEp0eGdmZTJyQmR1dEhRNFVzZnFLQUZRb3JiUmEtdTAyU0NMcGlUOWpRZDVnOFIwcENLNkY5TE96SmdIZVRVMTNCYzB0OUw3eUVwNXdBak4?oc=5",
+   "linkOriginal": "https://odia.ig.com.br/marica/2026/10/7313003-marica-asfalta-e-faz-novas-calcadas-no-jardim-atlantico-leste-em-itaipuacu.html",
+   "data": "2026-10-16",
+   "veiculo": "O Dia",
+   "dominioVeiculo": "https://odia.ig.com.br",
    "temas": [
-    "aeroporto"
+    "asfalto"
+   ]
+  },
+  {
+   "id": "c1157af8df",
+   "titulo": "Esgoto transborda e invade residências em bairro de Maricá - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc0dyRkxvWHpOWC1MUHJGSUlmSEIyOTMxc3N2TTM2dmZ2VGtiVS04VTAwc0dJN2w3SXBjTW9QQVRCYkI0blBySjA0R256bThxX0wxRVBBZERKWGxvQzhfTzBYZHZ6VTBZRFZPbjdUdUxtRlQ5d3hCNXpDYncxcXZDUTB0MmhkRElJSV8waTNST1VsUHZPOGtrblA1NzVHU3IzODNJcWZB?oc=5",
+   "linkOriginal": "https://maricainfo.com/sao-jose-do-imbassai/esgoto-transborda-e-invade-residencias-em-bairro-de-marica/",
+   "data": "2026-10-16",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
+   "temas": [
+    "esgoto"
    ]
   },
   {
@@ -175,59 +175,11 @@
    ]
   },
   {
-   "id": "fe4fe629cc",
-   "titulo": "Quaquá diz ter retirado traficantes do Aeroporto de Maricá - LSM Notícias",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1YwLTVnVGRBcXNZNlJGLUZfclBYWmw1VnloTEN4QXdWbF9fMkxQWE1uejF3NXZKZHh4cmRXU0FISGdTdXdQa2pwcWdvZ0dYMmtESnhjS0dSeXhJU1F0LVM3YmRWRnY3Sm9qM1AwVzBUM2kxR0gteXprWmlRVDNzQ1JncTlrcVN6TXRpbU16bDRlT211MVhTVGJobFVPWFVUb2x2cXdvUTdvRlBGa0lqTmFUMThQZw?oc=5",
-   "linkOriginal": "https://lsmnoticias.com.br/cidades/marica/noticias-de-marica/quaqua-aeroporto-marica-fernandinho-beira-mar-trafico/",
-   "data": "2026-07-01",
-   "veiculo": "LSM Notícias",
-   "dominioVeiculo": "https://lsmnoticias.com.br",
-   "temas": [
-    "aeroporto"
-   ]
-  },
-  {
-   "id": "653140f1a2",
-   "titulo": "Maricá vai ter voos internacionais? Entenda o que o projeto do aeroporto realmente prevê - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd1lFemNDLU5QQ3JHeGp2TnAxcmljOENCQWxtd0p4aEt5b3ZwcF9oNmlNY2ZEdWZPSDdPUFM5aEM3ZjBKTUdDSUdwX3pvUjVFR2hFNTBNVjhkRy1xTEhrcVFmR1QyZ1BXR2Z1WmotQ0lzc2ktYlA2OUNoU3MxY094RzNuUVh4Qjg2cjhhOXFKOHplOURLYWk5OWQtSGdUVy1UeWNFMzY0YmE5djlCeGZsdzljTGlCV29ERkg3Qm1rbjM1djB2TjlpY2hB?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-vai-ter-voos-internacionais-entenda-o-que-o-projeto-do-aeroporto-realmente-preve/",
-   "data": "2026-06-11",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "aeroporto"
-   ]
-  },
-  {
-   "id": "72e008dbab",
-   "titulo": "Aeroporto de Maricá-RJ bate recorde na logística offshore e amplia participação nas operações da Petrobras - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUl4VjlpdFA5Ry1IRW5NV0pjOXU5QmYxeGhfLXRzdHhHYmZvTld0UkFkWDZ2U19JR3lrd09ZWG56aGtqVkZMUk54b1ZHNmstbDRsNzNaRTNvNXdqdzJJLXYwNGJCUnd4QVNMYzZMdU41ZUFMLXNDR3VBY2hOZU1pMmcwS1ZzaUhwLU1NOGxueGo2WVBXQjc0X2ZOUlhrbW00cXpzV2lxYnE5VWE5LWRxOExWaFlJbVNad3FoNWg2Z2V6X21h0gHEAUFVX3lxTE45SXhWOWl0UDlHLUhFbk1XSmM5dTlCZjF4aF8tdHN0eEdiZm9OV3RSQWRYNnZTX0lHeWt3T1lYbnpoa2pWRkxSTnhvVkc2ay1sNGw3M1pFM281d2p3MkktdjA0YkJSd3hBU0xjNkx1TjVlQUwtc0NHdUFjaE5lTWkyZzBLVnNpSHAtTU04bG54ajZZUFdCNzRfZk5SWGttbTRxenNXaXFicTlVYTktZHE4TFZoWUltU1p3cWg1aDZnZXpfbWE?oc=5",
-   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-rj-bate-recorde-na-logistica-offshore-e-amplia-participacao-nas-operacoes-da-petrobras/",
-   "data": "2026-05-04",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aeroporto"
-   ]
-  },
-  {
    "id": "a1b9806703",
    "titulo": "Maricá: Moradores denunciam esgoto a céu aberto em Ponta Negra - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmxKYzNyd2dPYjR4RWcyWkltN0M1SDdCLWhOZHltSHpjcHFRVDhYVUY5UTRhRkRhWjI3UE9LbHRINnBBVW0xMGxXcjBtcFhzQ3ZsQ1VfcUxpUDZnQnVzNkFPbWNQOTc4em5NTHcyOEdpNFE0N2Zrc2V4RHFKaDdUVTRVbURSWTltajVaOUhjZk5HNWVOSFY2aFNicERjYTVzS1F2Y1UtNA?oc=5",
    "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-moradores-denunciam-esgoto-a-ceu-aberto-em-ponta-negra/",
    "data": "2026-04-29",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "esgoto"
-   ]
-  },
-  {
-   "id": "570a852881",
-   "titulo": "Maricá inicia cobrança da \"taxa de esgoto\" em locais com rede de coleta e tratamento; entenda! - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPanVLTUVUbTNaaExFc0V5anNpLXNOWVVSNWlOVkoteEpWTjZWQlpFZE9tem9yRXhvM3dBXzRfSWtuLWhfVld4aER5R0loamxQYm1hbXMzcUNiRFpPNUt1TkRWRWp0ZWRUMGxabFRxT3hGcm1RLTVLNlk4Ty1yTFNNSmdqNk1QZTZrWm1ydm10Nk9QaGdXVGlBUklDaGpscXVvX0JGT3VTdFZPbjBUWG0zNXNLakZBOS11aU4yaWtsVThyTjVib1ZGVmNGNTBQQQ?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-inicia-cobranca-da-taxa-de-esgoto-em-locais-com-rede-de-coleta-e-tratamento-entenda/",
-   "data": "2026-04-07",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
    "temas": [
@@ -259,18 +211,6 @@
    ]
   },
   {
-   "id": "58cb8a1335",
-   "titulo": "Prefeito anuncia projeto do hotel “N13 – Niemeyer 13” na Barra de Maricá - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcUVDOWZYdk9GTXFPQTV1NU5QMGkxdjJNcjNDLTFkUHZzN05aUGxCRmwtRE5JMDd3dTd1dEl1RmRJOXYtWjJZUTVQYjh0UHVHMGwzLTZLZThoLUJXZU1Fa0w0QnBtQU9JVWN0Zzg4TE5QLW1LY2poaFlacTVLT3NSaG1tbzFyUVVCb0psa1dRUGo5RmJmLWFEdEtFaWFnZmI1NzhyMGY2SlotSmk1LXlHMA?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/prefeito-anuncia-projeto-do-hotel-n13-niemeyer-13-na-barra-de-marica/",
-   "data": "2026-01-28",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "hoteis"
-   ]
-  },
-  {
    "id": "3c2a28e836",
    "titulo": "Maricá terá roda-gigante maior que a do Rio de Janeiro - Agenda Bafafá",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTThJenZHdnRLd2I4RldPdU9VbFBpZzlzdy1wdkg3bjJmRFdweDJqR0x6ZXhObGtWczdEaVFKMlJHQWIya1dZWnQ1RXpHS25mcG1SQ3VoUzI2NVNxaXA2MW81OWJkZy1mcTRCWWhHblV3emxmYlZJZ011OGZhdWkzM0k4emRaazRwWlo2MWpVSTJXek9Jd2lxV3Q1Q2ZEM3RSa0stUg?oc=5",
@@ -292,18 +232,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "esgoto"
-   ]
-  },
-  {
-   "id": "6cd0439ac4",
-   "titulo": "Maricá planeja teleférico no Farol de Ponta Negra - A Seguir Niterói",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDdlMzFSd3dXSkcwTkFzZ0pVYjZicnZLclhsQ1pJRHh5OVU3c3dSdVA4UUljU083S2J3THg1R0FHOUFKMnFCaGdZS1BuYVo2MUhJLXJENHNSLUJHWXVOS0lISTNwTERlZU5UV3ducTlkekY2OEpObkxadEV0RExTc1VXSkpQWE1KSXBORTYwX1dIaTg?oc=5",
-   "linkOriginal": "https://aseguirniteroi.com.br/noticias/marica-planeja-teleferico-no-farol-de-ponta-negra/",
-   "data": "2025-12-26",
-   "veiculo": "A Seguir Niterói",
-   "dominioVeiculo": "https://aseguirniteroi.com.br",
-   "temas": [
-    "vlt"
    ]
   },
   {
@@ -391,30 +319,6 @@
    ]
   },
   {
-   "id": "61ade27153",
-   "titulo": "Crianças visitam Aeroporto de Maricá e conhecem rotina da aviação, segurança e oportunidades profissionais - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWNVTkUzcWFSMDFVUWhYYzNPR1FrZlpIam1ZWE5WTGs2YVhKenVJbkZfcTBYeVk0MWx4Y2lPVFdwS0VLZ3hnRGtpcFo3QkJEd0xaWnlHX0xTVUlyYUZQOFdnZUhJS2ZwenU3Mi05SnNmenR0d094WGRvRlJqVFVfNUxFSWd6b0JseXZMejdidWxRcHBIdU9xX0dfS2JnM2NwR20zVWNzRU5qWl9NQVlYRWI2UGpFWjZ4ZExSd2tBSlVRaWfSAcMBQVVfeXFMTUljVU5FM3FhUjAxVVFoWGMzT0dRa2ZaSGptWVhOVkxrNmFYSnp1SW5GX3EwWHlZNDFseGNpT1RXcEtFS2d4Z0RraXBaN0JCRHdMWlp5R19MU1VJcmFGUDhXZ2VISUtmcHp1NzItOUpzZnp0dHdPeFhkb0ZSalRVXzVMRUlnem9CbHl2THo3YnVsUXBwSHVPcV9HX0tiZzNjcEdtM1Vjc0VOalpfTUFZWEViNlBqRVo2eGRMUndrQUpVUWln?oc=5",
-   "linkOriginal": "https://aeroin.net/criancas-visitam-aeroporto-de-marica-e-conhecem-rotina-da-aviacao-seguranca-e-oportunidades-profissionais/",
-   "data": "2025-08-22",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aeroporto"
-   ]
-  },
-  {
-   "id": "d4e0dbc116",
-   "titulo": "Quaquá anuncia reunião sobre possível base de lançamento de foguetes em Maricá - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYXBERmN6LXZ6eEdjUVBKTzQ0TXB3RUhqSGoyWGRTeEJmUUZRR0dHc3didU9JUEpNeTl4OUhHczZzeW1ReVdhMXZxbE9sdkYyZk05VW5ld2FER1NqblNPMDRETDR5WXNSUzAxd2g5LXh3VzZLaGlPRTBfOWlDMW40anAtcXZ0MTQyVlNvNFJIbkVzQW51aXJ5b3ZQRy1BSXR2c2pRVEZoUlo1TUpsWWtQOW9wcnFka1Y5bW5qamVB?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/quaqua-anuncia-reuniao-sobre-possivel-base-de-lancamento-de-foguetes-em-marica/",
-   "data": "2025-08-19",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "foguetes"
-   ]
-  },
-  {
    "id": "803e53494a",
    "titulo": "Maricá é destaque na Folha de São Paulo com projeto para construção de base de lançamentos de foguetes - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanBzM3M0bW1OdmtTTWFxd0FtQUZLWXhMVWVGNTVBdTE1cnk1a0JqV3Q1ZUQxSUpjWUlhME1rNTdCTGIycVhQRWU1cjctMmRIQm93ODNsZzl6bVJuZVJWNUkyWC1EVzBmUWFURmU1aTNQa2pzVm1BTHBvaUo0UXRDQWEtX2hhMl9VcjEtNkxqR2o3YUZGbEptbGRNWlBYTHNVa0dOS2p0aVBNWGFRcnZyTmFNN2ZhazZtOUZfZWZKdktCYlJlQU1zbjhXcDFSTDZDTktUVzh0Zw?oc=5",
@@ -463,18 +367,6 @@
    ]
   },
   {
-   "id": "798a0b7373",
-   "titulo": "Aeroporto de Maricá (RJ) bate recorde de 40 mil movimentações e cresce como polo logístico na região - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1N3VDZOeWVpbUx3Njh1M1YwcUpMdzExdWpFdHpqY0IxczVPOUQyNXZBWC1STnpNa1BJSFNOMHlPYW5mUWJ0d3QwMGh2OVRFSkkzbDViZnFhcEZlaG5NcGhEeTdJaDNYUmtXSVdwQ1czdGM3cHpES3Q2NzFrZW50OXRaemhQUnhUNXFvbk9sQnQ1Zm1UbUdIYmc0VktIS2o2UFZLWnFPZ1ppdU0tcDlhRWVQckl2NHg5QXfSAboBQVVfeXFMTTdTd1Q2TnllaW1MdzY4dTNWMHFKTHcxMXVqRXR6amNCMXM1TzlEMjV2QVgtUk56TWtQSUhTTjB5T2FuZlFidHd0MDBodjlURUpJM2w1YmZxYXBGZWhuTXBoRHk3SWgzWFJrV0lXcENXM3RjN3B6REt0Njcxa2VudDl0WnpoUFJ4VDVxb25PbEJ0NWZtVG1HSGJnNFZLSEtqNlBWS1pxT2daaXVNLXA5YUVlUHJJdjR4OUF3?oc=5",
-   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-rj-bate-recorde-de-40-mil-movimentacoes-e-cresce-como-polo-logistico-na-regiao/",
-   "data": "2025-05-26",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aeroporto"
-   ]
-  },
-  {
    "id": "da567236ee",
    "titulo": "Aeroporto de Maricá terá pista de pouso e decolagem coberta com grafeno - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWkJzUkxLYlltQ2k1bHQxZzlzYTdfUFJBNDcydlJfaVU4OTJTTGtYZXhBWlY4R1d4STFVb09MWTBmMkx6dEdfVnBsT3Q0NnowX0V0c2tKa2RydWw0WTR3TmE1Q3dmR2sxYUxiOWlncFZjbExOTnNjN01mYWZNaTNsM1llQkI4QjE0dHZqQkRsSmZ0cG82X1HSAZYBQVVfeXFMT1pCc1JMS2JZbUNpNWx0MWc5c2E3X1BSQTQ3MnZSX2lVODkyU0xrWGV4QVpWOEdXeEkxVW9PTFkwZjJMenRHX1ZwbE90NDZ6MF9FdHNrSmtkcnVsNFk0d05hNUN3ZkdrMWFMYjlpZ3BWY2xMTk5zYzdNZmFmTWkzbDNZZUJCOEIxNHR2akJEbEpmdHBvNl9R?oc=5",
@@ -511,18 +403,6 @@
    ]
   },
   {
-   "id": "3e70c8adf8",
-   "titulo": "Quaquá anuncia que vai comprar casas perto do Aeroporto de Maricá - Tempo Real",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT3F0TXFzaHEtMm5oTFI5RU5jOUQyWmx6MTNkWXZxNGx6MFUteTVZYmpuQXAzdDJlWUVWSExrSE1DZ3J2d1R6blFWMFdCaUl1c2gtc2VFRUF2SjFBdHBiYXY2bmNKX2hFMmpmaVFYaGh5ejVnZFg4cTJIcHdFSExiMENWOVdJMHQyWUQydGJqRDlxWmph?oc=5",
-   "linkOriginal": "https://temporealrj.com/quaqua-anuncia-que-vai-comprar-casas-perto-do-aeroporto-de-marica/",
-   "data": "2025-04-14",
-   "veiculo": "Tempo Real",
-   "dominioVeiculo": "https://temporealrj.com",
-   "temas": [
-    "aeroporto"
-   ]
-  },
-  {
    "id": "bd37d146ac",
    "titulo": "Codemar assina protocolo de intenções para instalação de fábrica de aeronaves em Maricá/RJ - DefesaNet",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUGRWOVFZMjloQlpYdkFEWHBEWkdGM1JyUDNfMjBTSEgtMTdhV3JVbmlVMWttd0NoaGdnUUh0TVFLaHN1eWxWTl9CYUtLZk5iaF9POXdwd1Y1MzRSeHdOX2dYWk5GdndUME1EYzFOQVNWYUlxN1JsTEJXb3RuZngyWDhRWjhDb1lOcmk5eXhtWm1BT1NrUUdDRXE3SktrTTJZaUxBWHpDMFlXRkE0NXoteC1KUnhQOVQyM205V0RLOEFWRDZ4dW84?oc=5",
@@ -552,18 +432,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT1BhTkFXYnRjUW02RVh5RmU1U0RQdGVGWmZWYTVYWHg5VXRSZURVb2NOR0YwcVdxWnR4NXFGekF6djgySThQcjZLWTAwWUp2QTVnV2tXQ3g2RGNTMzlONGV4S250aldCc0tfcm1GeXJTaGV6WUdUTk8zZDdhUEIyOHBkelRkOUlNeFR5bkMxYU41c1BBQTZ2ZElMd0lFQ0lVRGJjVnpzNzloSTRFa1QtZ1ZiUVdjTHlwTFR1RmFCOFp3Z9IBwgFBVV95cUxPT1BhTkFXYnRjUW02RVh5RmU1U0RQdGVGWmZWYTVYWHg5VXRSZURVb2NOR0YwcVdxWnR4NXFGekF6djgySThQcjZLWTAwWUp2QTVnV2tXQ3g2RGNTMzlONGV4S250aldCc0tfcm1GeXJTaGV6WUdUTk8zZDdhUEIyOHBkelRkOUlNeFR5bkMxYU41c1BBQTZ2ZElMd0lFQ0lVRGJjVnpzNzloSTRFa1QtZ1ZiUVdjTHlwTFR1RmFCOFp3Zw?oc=5",
    "linkOriginal": "https://aeroin.net/servicos-do-voa-marica-entre-os-aeroportos-de-marica-e-campinas-viracopos-estao-suspensos-devido-a-obras/",
    "data": "2025-02-23",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aeroporto"
-   ]
-  },
-  {
-   "id": "cc60ccceba",
-   "titulo": "Com avião da Azul em tela, cantor Morcego faz música temática no aeroporto de Maricá, no Rio de Janeiro - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT3FoQjZ5ek1fcXpxcllMdmhfY2pxTllQSF9SQjVBUlJUUEpXbndwNW05NVR0VnJHZUR3aFhJTDRMWE11Sm9jVVktRC1lc1owWnlrcEF3ZGItTm5HMWtyeFBtQTk2MXFDVURvQ1NnT2thZVpwYU1FU0xZM2FDT1o2RzYyeDRSUDN5anpvYVhFWXU2MlN0S2l2eGdRUV9zMm1ycTB4YzU5WjlpVldRR09rOWd3M3lPYU5JcnVOeVRR0gG-AUFVX3lxTE5PcWhCNnl6TV9xenFyWUx2aF9janFOWVBIX1JCNUFSUlRQSldud3A1bTk1VHRWckdlRHdoWElMNExYTXVKb2NVWS1ELWVzWjBaeWtwQXdkYi1Obkcxa3J4UG1BOTYxcUNVRG9DU2dPa2FlWnBhTUVTTFkzYUNPWjZHNjJ4NFJQM3lqem9hWEVZdTYyU3RLaXZ4Z1FRX3MybXJxMHhjNTlaOWlWV1FHT2s5Z3czeU9hTklydU55VFE?oc=5",
-   "linkOriginal": "https://aeroin.net/com-aviao-da-azul-em-tela-cantor-morcego-faz-musica-tematica-no-aeroporto-de-marica-no-rio-de-janeiro/",
-   "data": "2025-01-17",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
    "temas": [
