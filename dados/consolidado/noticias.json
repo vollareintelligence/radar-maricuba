@@ -1,23 +1,11 @@
 {
- "coletadoEm": "2026-12-01T09:28:14Z",
+ "coletadoEm": "2026-12-02T08:09:45Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 51,
+ "total": 46,
  "itens": [
-  {
-   "id": "288c00e366",
-   "titulo": "Maricá prevê R$ 242,3 milhões para emissários de esgoto em 2027 - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelFoV1ljNGQzSkNrVnJaMUgyU0p3V3l2Q3lGeDQ2RzJmRGlBSEdjeGZBcHpXZXh6R2xYTmtQd0lacGJuejFLZ1ZyYjN3enpSNktkYmRiTEtZcFp0MmQwYXVhWkV5R0lhYU5TdjlnRkxFbVBtSzZoaGNiZElScnF1ZWxqVUoxdGlYemRQa2tmOEZQRV9RdHcw?oc=5",
-   "linkOriginal": "https://maricainfo.com/marica/marica-preve-r-2423-milhoes-para-emissarios-de-esgoto-em-2027/",
-   "data": "2026-11-30",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "esgoto"
-   ]
-  },
   {
    "id": "a7623c6694",
    "titulo": "Firjan SENAI conclui projeto que mapeou a biodiversidade das Ilhas Maricás e alcançou mais de 22 mil pessoas - Sistema Firjan",
@@ -31,39 +19,15 @@
    ]
   },
   {
-   "id": "67404629ab",
-   "titulo": "Plaza Maricá Shopping deve ser inaugurado em 2028 e terá cinema, hotel e cerca de 100 lojas - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaGU3N0w3SFlmU09aUmE0bG1GemNWYUs3ZkFmTlVCOU4wMmdjQ0VHd3oyem5PSXN2LVJWa1RCclNLSTNzal9xdGtKTkIyM05TSFVwalNhX0JkM05tY2dpX0FEaXpDUTdwenNXUnlmc3IwVU1HcXZCUDNUb0lKOFdDdFk1SmZvclFiVUY4dmgzY3FXSHR5NVozZ19PZm1nWER2c2RaeV8xdXA5SGVTR0RHT3dibmdNNTNYVVdULWs4WFE?oc=5",
-   "linkOriginal": "https://maricainfo.com/economia/plaza-marica-shopping-deve-ser-inaugurado-em-2028-e-tera-cinema-hotel-e-cerca-de-100-lojas/",
-   "data": "2026-11-06",
+   "id": "160fe05e11",
+   "titulo": "Vereadora pede rede de esgoto e de água para rua do Parque Nanci, em Maricá - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUlBBR01TeVlvSmdod3l3eVJSYUR1VzhReWR3WXh3SHBydm5ISEVha05YVW51NmczeW5Fd0RTb1BhUHlYVXVJdjU5UXpWcFZ4M0Iwbk13akNtQW5XeUJOaV81YmpSTHgwRTU4Sy1VZlVVckozVWRtNDI1NFdsTDlwZER6bjNoT19EM2FV?oc=5",
+   "linkOriginal": "https://maricainfo.com/bairros/vereadora-pede-rede-esgoto-agua-parque-nanci-marica/",
+   "data": "2026-11-26",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
    "temas": [
-    "hoteis"
-   ]
-  },
-  {
-   "id": "837c8b26ce",
-   "titulo": "Maricá intensifica obras de pavimentação e drenagem no Jardim Atlântico Leste, em Itaipuaçu - Prefeitura de Maricá",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2xwaHhKN1l1dlU4T3M4dWdqdnprVG9OQ0o3ellpakhvNy1wZEdQZnE0RWVmRkt6TVRzbFRhaFNJdmM3dWg5X3g3dkhHa19YeG94TUx6N05Fb0g4TnFYb2lmai15YzlDV0dRQmtrdUtxdHkzSjJUdnNsNDdJVHVtM0E3VFlHSW1RVzlKZkZ3V3lKeXpfTG1hQ1JhRXMtYXZXSFlYM016YnZ6UklrSHdkbGM2OG9DZE05ZGZlUDRLcGtMNW04VlFZ?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-intensifica-obras-de-pavimentacao-e-drenagem-no-jardim-atlantico-leste-em-itaipuacu/",
-   "data": "2026-10-29",
-   "veiculo": "Prefeitura de Maricá",
-   "dominioVeiculo": "https://www.marica.rj.gov.br",
-   "temas": [
-    "asfalto"
-   ]
-  },
-  {
-   "id": "3c22ae39be",
-   "titulo": "Maricá avança com asfalto e novas calçadas no Jardim Atlântico Leste, em Itaipuaçu - Prefeitura de Maricá",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHJNMUtVLXZSSVJ0bW9melBwYUw2ZVQzS2pXVlo5RVdvbGNfU3ZseFFzVkFJajhpNkJaUDJRaGp4SHhLTDY4aXBpbm5yU1NFaDh1dV9JcVlQX2s5dHFUMW5YbXNzSjdBd045cWxwNkMtOW91Y2tlaktWT1lOZWtWZlB1QWJMYWt2NHlzakhwR1ZBMENQN3BUY3ZhWDJhaXRLNzRkYVQtVjVJaDV2cHhfZVZrZzNEbXZoQ1dN?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-avanca-com-asfalto-e-novas-calcadas-no-jardim-atlantico-leste-em-itaipuacu/",
-   "data": "2026-10-16",
-   "veiculo": "Prefeitura de Maricá",
-   "dominioVeiculo": "https://www.marica.rj.gov.br",
-   "temas": [
-    "asfalto"
+    "esgoto"
    ]
   },
   {
@@ -124,18 +88,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "esgoto"
-   ]
-  },
-  {
-   "id": "9f4618d3a1",
-   "titulo": "Maricá, cidade dormitório já era; vem aí Plaza Shopping, MARAEY e Hotel - News",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2pWTDNuX0VqRFlZMFhsY0J5MFBJblpsdkZIVHVuN3ZENUNtejd4QXI3al96WXZRQzdzd3JiX2xWd0JYQm16ZF95NjNGZU9CdXNGYVNjUE5CTVU0RG9kOFhrekU2MGRxWXBfOE11aEswdm1iT1hYd1lpNHpYQzdOYTJ1NzZncDdBb0lxbHBtRmJpSE82N1Rvdk5NemFmTkpPNmdsaE1OTmloUGhGbG5aLXhPN2Q3anZ1TGhITFB3VXdUTUpP?oc=5",
-   "linkOriginal": "https://www.gbnews.com.br/single-post/maric%C3%A1-cidade-dormit%C3%B3rio-j%C3%A1-era-vem-a%C3%AD-plaza-shopping-maraey-e-hotel",
-   "data": "2026-08-18",
-   "veiculo": "News",
-   "dominioVeiculo": "https://www.gbnews.com.br",
-   "temas": [
-    "hoteis"
    ]
   },
   {
@@ -259,6 +211,18 @@
    ]
   },
   {
+   "id": "72e008dbab",
+   "titulo": "Aeroporto de Maricá-RJ bate recorde na logística offshore e amplia participação nas operações da Petrobras - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUl4VjlpdFA5Ry1IRW5NV0pjOXU5QmYxeGhfLXRzdHhHYmZvTld0UkFkWDZ2U19JR3lrd09ZWG56aGtqVkZMUk54b1ZHNmstbDRsNzNaRTNvNXdqdzJJLXYwNGJCUnd4QVNMYzZMdU41ZUFMLXNDR3VBY2hOZU1pMmcwS1ZzaUhwLU1NOGxueGo2WVBXQjc0X2ZOUlhrbW00cXpzV2lxYnE5VWE5LWRxOExWaFlJbVNad3FoNWg2Z2V6X21h0gHEAUFVX3lxTE45SXhWOWl0UDlHLUhFbk1XSmM5dTlCZjF4aF8tdHN0eEdiZm9OV3RSQWRYNnZTX0lHeWt3T1lYbnpoa2pWRkxSTnhvVkc2ay1sNGw3M1pFM281d2p3MkktdjA0YkJSd3hBU0xjNkx1TjVlQUwtc0NHdUFjaE5lTWkyZzBLVnNpSHAtTU04bG54ajZZUFdCNzRfZk5SWGttbTRxenNXaXFicTlVYTktZHE4TFZoWUltU1p3cWg1aDZnZXpfbWE?oc=5",
+   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-rj-bate-recorde-na-logistica-offshore-e-amplia-participacao-nas-operacoes-da-petrobras/",
+   "data": "2026-05-04",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
    "id": "a1b9806703",
    "titulo": "Maricá: Moradores denunciam esgoto a céu aberto em Ponta Negra - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmxKYzNyd2dPYjR4RWcyWkltN0M1SDdCLWhOZHltSHpjcHFRVDhYVUY5UTRhRkRhWjI3UE9LbHRINnBBVW0xMGxXcjBtcFhzQ3ZsQ1VfcUxpUDZnQnVzNkFPbWNQOTc4em5NTHcyOEdpNFE0N2Zrc2V4RHFKaDdUVTRVbURSWTltajVaOUhjZk5HNWVOSFY2aFNicERjYTVzS1F2Y1UtNA?oc=5",
@@ -276,6 +240,18 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWnpEcjJVYXJMejMxZlZHQzhTLVV3SUhmQm5mZzk1MHdEUHQ3WFpQcXhuM0NjbDhWa0tMTUFublpxTklhakhMT3FJUC0wc3poaG80V1laZE1FZ05jZ2l0eFJseVF5djR6Zzc5em1vV1dBVzFyWi1iSGdWQkNWSnFpQktVWmlpVUF1ZkxoLVpvaUpBMjd4dU9taVJ5ZHdBRXFXV1l2bm01dXAzb1ZJN2hZQkRUTHVZUQ?oc=5",
    "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-quer-triplicar-rede-de-esgoto-ate-2028-e-chegar-a-54-de-cobertura/",
    "data": "2026-04-18",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
+   "temas": [
+    "esgoto"
+   ]
+  },
+  {
+   "id": "570a852881",
+   "titulo": "Maricá inicia cobrança da \"taxa de esgoto\" em locais com rede de coleta e tratamento; entenda! - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPanVLTUVUbTNaaExFc0V5anNpLXNOWVVSNWlOVkoteEpWTjZWQlpFZE9tem9yRXhvM3dBXzRfSWtuLWhfVld4aER5R0loamxQYm1hbXMzcUNiRFpPNUt1TkRWRWp0ZWRUMGxabFRxT3hGcm1RLTVLNlk4Ty1yTFNNSmdqNk1QZTZrWm1ydm10Nk9QaGdXVGlBUklDaGpscXVvX0JGT3VTdFZPbjBUWG0zNXNLakZBOS11aU4yaWtsVThyTjVib1ZGVmNGNTBQQQ?oc=5",
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-inicia-cobranca-da-taxa-de-esgoto-em-locais-com-rede-de-coleta-e-tratamento-entenda/",
+   "data": "2026-04-07",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
    "temas": [
@@ -304,42 +280,6 @@
    "dominioVeiculo": "https://maricainfo.com",
    "temas": [
     "esgoto"
-   ]
-  },
-  {
-   "id": "49b4664e49",
-   "titulo": "Prefeitura de Maricá inicia obras de pavimentação em Itaipuaçu - Prefeitura de Maricá",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmpCZjM4bzRDRVNSX1FGWDRtZWc1TW1ZOUhtZFRYNE5aQlVKRXEwQVg4S2liTVNzb1VTNGxrT3NwMS1uT0FLdUhZSUJGUGc3Y3R1SER6WE9rQ0E0SVhxOHpkSDFvVjJfUENRcUxqZUFXMU1YVzN3b09meDNUV0ViYndQSEp4emJFS1R5UTBiMFdnT0luYVFyd180ZmhHYmpBSkE?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/prefeitura-de-marica-inicia-obras-de-pavimentacao-em-itaipuacu/",
-   "data": "2026-02-13",
-   "veiculo": "Prefeitura de Maricá",
-   "dominioVeiculo": "https://www.marica.rj.gov.br",
-   "temas": [
-    "asfalto"
-   ]
-  },
-  {
-   "id": "2b01a48886",
-   "titulo": "Maricá apresenta em Cannes projeto de hotel inspirado no legado de Oscar Niemeyer - Prefeitura de Maricá",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3VtM0hQbHBrc2tpSUVxY3BOdVc3dnZCQ3JIUGdCYVhnMDgwalVMWkUxNWlJQkZyTXlnR2lMcEMydC1IOWgyYUR1eUxxdmVRSDREOHI1QW82UXJJZmNUOVZLYWZIUG8zbW8xQU11dFFXaEFzT1ZzalZhdWJka0hPdGxId2o3eXhyb0l3bGhtU1lNTlNxUC1sSG4zVm83bVQ3dVRpdUM4ZG5JSEwtQU12ZWtaM2JlbU5rbUtR?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-apresenta-em-cannes-projeto-de-hotel-inspirado-no-legado-de-oscar-niemeyer/",
-   "data": "2026-01-28",
-   "veiculo": "Prefeitura de Maricá",
-   "dominioVeiculo": "https://www.marica.rj.gov.br",
-   "temas": [
-    "hoteis"
-   ]
-  },
-  {
-   "id": "58cb8a1335",
-   "titulo": "Prefeito anuncia projeto do hotel “N13 – Niemeyer 13” na Barra de Maricá - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcUVDOWZYdk9GTXFPQTV1NU5QMGkxdjJNcjNDLTFkUHZzN05aUGxCRmwtRE5JMDd3dTd1dEl1RmRJOXYtWjJZUTVQYjh0UHVHMGwzLTZLZThoLUJXZU1Fa0w0QnBtQU9JVWN0Zzg4TE5QLW1LY2poaFlacTVLT3NSaG1tbzFyUVVCb0psa1dRUGo5RmJmLWFEdEtFaWFnZmI1NzhyMGY2SlotSmk1LXlHMA?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/prefeito-anuncia-projeto-do-hotel-n13-niemeyer-13-na-barra-de-marica/",
-   "data": "2026-01-28",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "hoteis"
    ]
   },
   {
@@ -406,7 +346,7 @@
    "id": "66e65f0b5d",
    "titulo": "Maricá: Agendamento para roda gigante, pista de gelo e outras atrações do Natal começam neste sábado (22); confira! - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTG5jVXZNcTJGZTVJSWdXeDhsVGdISXppa1ZIYXVLVndLNjlGcG9aNzhLSkRWdHJHS2lGRzlMZkptd2ZCa1VrRTk0Q2JoaUlBc1FRcDJjOG5NbDR4bTY5cXVNUmR0UEhMd1ZlcXRoa1J3RW5lRTR6aUpzTlN5QVVCY0s5Y2t6eEx6SmVqLThDaktBdVVONm4zSDBOZDM3WC1SV2ZlVUpWSnpRaGFGZWlMczFyTkFpSklJNFpwOWdKVElXNjZldk82S3VpRi1INDR5cGcyMmFnQnFTTGs?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://maricainfo.com/destaques/marica-agendamento-para-roda-gigante-pista-de-gelo-e-outras-atracoes-do-natal-comecam-neste-sabado-22-confira/",
    "data": "2025-11-21",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
@@ -418,24 +358,12 @@
    "id": "6f8aa31bac",
    "titulo": "Maricá: Roda gigante, pista de patinação no gelo e muitas outras atrações são esperadas no Natal Brasilidade 2025 - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWktPeWw4Yk1ZYzlWN291ZWVQakFLZlZVQzFVTGl3cm54UTJ0V3hWOW1HenVmdHR0QkpyZzJYWmd4elZJRDk5bEM5bURHYmlKR0FjTEM3b0pOYXhGVFN0RExROU8yUDdTWmlRZFVqUndTRHRfY2ZGQ2hTaGtwTEhJQTRFTGZIVklacjhZM2JkTWFqR0dvUmFfaWRzZWMyUkJUTjlDREYybmxaVEU4WF92T1RfRTdIeThkNGVIdzFBUm95UkNsWVMtaHJHLVgxcl9ISGRDVXYtVHdXbnlZLXc?oc=5",
-   "linkOriginal": "https://maricainfo.com/destaques/marica-roda-gigante-pista-de-patinacao-no-gelo-e-muitas-outras-atracoes-sao-esperadas-no-natal-brasilidade-2025/",
+   "linkOriginal": null,
    "data": "2025-11-20",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
    "temas": [
     "roda"
-   ]
-  },
-  {
-   "id": "6fae88277a",
-   "titulo": "Prefeitura de Maricá e MARAEY assinam parceria que dá início ao maior projeto turístico-residencial sustentável do Brasil - Prefeitura de Maricá",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQXA2WmZpc2lfdFdMRUQzeWo1WlZYTmNqWVNEVnZtYUY0ZV8xRHhTM0wyTk1UaERiMUtUU0hYODBUMHBwdFk2cW9hUkIzTUppZVFibjVTdlVMZXBFLWdsXzQ1Rk1JeHg3UlAwOWIzV1pmVEFBNm5PSzM4VDU2NUU5dldwaHdFWm5nNjlEVkFMMUZhZ3AwdkFzRlpfMUJ2TnlJcEdPVXFXdF9hSlJ5OFl5NHo2RTdfZ3Uwakpnd1EtcU8xM284RjNia09DSTV3dE1DSlNHLXRWcHJtcTh6NXBNUDBtNlktTE9OdWRtN2pScnM?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/prefeitura-de-marica-e-maraey-assinam-parceria-que-da-inicio-ao-maior-projeto-turistico-residencial-sustentavel-do-brasil/",
-   "data": "2025-09-24",
-   "veiculo": "Prefeitura de Maricá",
-   "dominioVeiculo": "https://www.marica.rj.gov.br",
-   "temas": [
-    "hoteis"
    ]
   },
   {
@@ -460,6 +388,18 @@
    "dominioVeiculo": "https://errejotanoticias.com.br",
    "temas": [
     "foguetes"
+   ]
+  },
+  {
+   "id": "61ade27153",
+   "titulo": "Crianças visitam Aeroporto de Maricá e conhecem rotina da aviação, segurança e oportunidades profissionais - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWNVTkUzcWFSMDFVUWhYYzNPR1FrZlpIam1ZWE5WTGs2YVhKenVJbkZfcTBYeVk0MWx4Y2lPVFdwS0VLZ3hnRGtpcFo3QkJEd0xaWnlHX0xTVUlyYUZQOFdnZUhJS2ZwenU3Mi05SnNmenR0d094WGRvRlJqVFVfNUxFSWd6b0JseXZMejdidWxRcHBIdU9xX0dfS2JnM2NwR20zVWNzRU5qWl9NQVlYRWI2UGpFWjZ4ZExSd2tBSlVRaWfSAcMBQVVfeXFMTUljVU5FM3FhUjAxVVFoWGMzT0dRa2ZaSGptWVhOVkxrNmFYSnp1SW5GX3EwWHlZNDFseGNpT1RXcEtFS2d4Z0RraXBaN0JCRHdMWlp5R19MU1VJcmFGUDhXZ2VISUtmcHp1NzItOUpzZnp0dHdPeFhkb0ZSalRVXzVMRUlnem9CbHl2THo3YnVsUXBwSHVPcV9HX0tiZzNjcEdtM1Vjc0VOalpfTUFZWEViNlBqRVo2eGRMUndrQUpVUWln?oc=5",
+   "linkOriginal": "https://aeroin.net/criancas-visitam-aeroporto-de-marica-e-conhecem-rotina-da-aviacao-seguranca-e-oportunidades-profissionais/",
+   "data": "2025-08-22",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
    ]
   },
   {
@@ -490,7 +430,7 @@
    "id": "6ee57c658e",
    "titulo": "Com obras terminando, Aeroporto de Maricá-RJ abre licitação para concessão de uso de novos hangares - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlYtX0JlYldRSVZ6MmN5eGJUM29fQjhYVU40ZTdLMVhuMndpVklmTU5VRWQ0UGpjSW1Eakkya0RTTmk2MGhRN3hJem9CTGtHbjlZQ0JvSXV4dEZLUElkLXN0Nk5EOGxoRE9rdlVMSW5JLTR4dmtWUkpoMjBia19XYThYaE0yQllHVDMxWGRGVUhzMGQwVlgxQ3c2N3FTWVFWWUc4YTZ3eDBvNWhfX1RpbzVSdExxWmg1UlHSAboBQVVfeXFMT2ZWLV9CZWJXUUlWejJjeXhiVDNvX0I4WFVONGU3SzFYbjJ3aVZJZk1OVUVkNFBqY0ltRGpJMmtEU05pNjBoUTd4SXpvQkxrR245WUNCb0l1eHRGS1BJZC1zdDZORDhsaERPa3ZVTEluSS00eHZrVlJKaDIwYmtfV2E4WGhNMkJZR1QzMVhkRlVIczBkMFZYMUN3NjdxU1lRVllHOGE2d3gwbzVoX19UaW81UnRMcVpoNVJR?oc=5",
-   "linkOriginal": "https://aeroin.net/com-obras-terminando-aeroporto-de-marica-rj-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
+   "linkOriginal": null,
    "data": "2025-06-20",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -511,6 +451,18 @@
    ]
   },
   {
+   "id": "798a0b7373",
+   "titulo": "Aeroporto de Maricá (RJ) bate recorde de 40 mil movimentações e cresce como polo logístico na região - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1N3VDZOeWVpbUx3Njh1M1YwcUpMdzExdWpFdHpqY0IxczVPOUQyNXZBWC1STnpNa1BJSFNOMHlPYW5mUWJ0d3QwMGh2OVRFSkkzbDViZnFhcEZlaG5NcGhEeTdJaDNYUmtXSVdwQ1czdGM3cHpES3Q2NzFrZW50OXRaemhQUnhUNXFvbk9sQnQ1Zm1UbUdIYmc0VktIS2o2UFZLWnFPZ1ppdU0tcDlhRWVQckl2NHg5QXfSAboBQVVfeXFMTTdTd1Q2TnllaW1MdzY4dTNWMHFKTHcxMXVqRXR6amNCMXM1TzlEMjV2QVgtUk56TWtQSUhTTjB5T2FuZlFidHd0MDBodjlURUpJM2w1YmZxYXBGZWhuTXBoRHk3SWgzWFJrV0lXcENXM3RjN3B6REt0Njcxa2VudDl0WnpoUFJ4VDVxb25PbEJ0NWZtVG1HSGJnNFZLSEtqNlBWS1pxT2daaXVNLXA5YUVlUHJJdjR4OUF3?oc=5",
+   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-rj-bate-recorde-de-40-mil-movimentacoes-e-cresce-como-polo-logistico-na-regiao/",
+   "data": "2025-05-26",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
    "id": "da567236ee",
    "titulo": "Aeroporto de Maricá terá pista de pouso e decolagem coberta com grafeno - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWkJzUkxLYlltQ2k1bHQxZzlzYTdfUFJBNDcydlJfaVU4OTJTTGtYZXhBWlY4R1d4STFVb09MWTBmMkx6dEdfVnBsT3Q0NnowX0V0c2tKa2RydWw0WTR3TmE1Q3dmR2sxYUxiOWlncFZjbExOTnNjN01mYWZNaTNsM1llQkI4QjE0dHZqQkRsSmZ0cG82X1HSAZYBQVVfeXFMT1pCc1JMS2JZbUNpNWx0MWc5c2E3X1BSQTQ3MnZSX2lVODkyU0xrWGV4QVpWOEdXeEkxVW9PTFkwZjJMenRHX1ZwbE90NDZ6MF9FdHNrSmtkcnVsNFk0d05hNUN3ZkdrMWFMYjlpZ3BWY2xMTk5zYzdNZmFmTWkzbDNZZUJCOEIxNHR2akJEbEpmdHBvNl9R?oc=5",
@@ -520,18 +472,6 @@
    "dominioVeiculo": "https://aeroin.net",
    "temas": [
     "aeroporto"
-   ]
-  },
-  {
-   "id": "a03f25535c",
-   "titulo": "Maricá na rota do vinho? Quaquá anuncia rótulo com nome da cidade e a construção de uma vinícola-hotel - Extra online",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ29BYk9lUUJtb1o4ZlR3VVhjaVNCaXlXanB2OXRHbXlHTVY1YTAtRUdma3ZlZk9GcEI3WkVYcHZ6MEtVWHplUkNZS1FlenFsUmtqMWdOeGlSWG9OU0Y0UmQxQm0zeHJVbHNtYUxXX0hnOC1ndHM5M2ZmV2llaFRmSmphTUN1QlpNeENIbjRpdm1UcGhhU1BiVjlPVFd0Y2lHYWR0NmJ4cHVWU2ZIbS1KemdPd3ZfRjA2a0lzeUliMnYtUTFGb01jRmxvdGY0T2R4dTdEeUhhYzk1emNFMzRLcFNGTHpqQmstaVV6QjRMNU5RZGZIRWlWXy1n0gGIAkFVX3lxTFBOb1BBYlJMMm85VUhqX3VlVWZjRWhEYTQ3YXE1RnZ4dEw3Uk1EWFI2MFYwZGRIT3lXUDlvdjREa2g3dXJaNU1zZGRNV0c1VGVQZTl0dmJxLU5PbXpqQXp6N0ttVXRYU0hSYlBDNzdETFYyTnpuUGxNUG5IWHdaYzlVbDhNU1dKU1VNZFY3MnZtbUVtelUzaUxCOWtHSnduLTdWcXpybUw5WmdHVXhqNTlpQ0NNQkpDbFlRdWZReEhWTzVjelZzVWRKZ25rUExDTTEyVTF4cVV2cDJOTzd0U3o1Y2Nvb010NzlVYW10Y3IyYk9uUDRwZUVPVkI5NkFfbU92a3JCbDh0UQ?oc=5",
-   "linkOriginal": "https://extra.globo.com/rio/cidades/marica/noticia/2025/05/marica-na-rota-do-vinho-quaqua-anuncia-rotulo-com-nome-da-cidade-e-a-construcao-de-uma-vinicola-hotel.ghtml",
-   "data": "2025-05-02",
-   "veiculo": "Extra online",
-   "dominioVeiculo": "https://extra.globo.com",
-   "temas": [
-    "hoteis"
    ]
   },
   {
@@ -559,6 +499,18 @@
    ]
   },
   {
+   "id": "af4784e1ad",
+   "titulo": "Quaquá anuncia compra de casas próximo ao aeroporto de Maricá - Enfoco",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkQtMzlmYjBrNEJQSzZ3M1dldFI4cDdmTVhGdlVMR2FjM1l0SGpQQ2NmUnRlZWNaUS04MFBxMGZTV19VT3RUQnJCNWsxeXoteFFIc2tfYm5QZHBpUVhROXJKNUpSQndKMDJyTDBJWVU4RGkwLU5WN2NodUJtcVd1QUFHZ3RqM0pDSnRtYzR2Vko3R0Y5YlZWTGFNVUdZZUpVWDQ3bVdsa1dTSWwtLUN3aHdvdnRLMFhFbWd6bnFyLWhZUQ?oc=5",
+   "linkOriginal": "https://enfoco.com.br/noticias/brasil-e-mundo/politica/quaqua-anuncia-compra-de-casas-proximo-ao-aeroporto-de-marica-128910/",
+   "data": "2025-04-14",
+   "veiculo": "Enfoco",
+   "dominioVeiculo": "https://enfoco.com.br",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
    "id": "bd37d146ac",
    "titulo": "Codemar assina protocolo de intenções para instalação de fábrica de aeronaves em Maricá/RJ - DefesaNet",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUGRWOVFZMjloQlpYdkFEWHBEWkdGM1JyUDNfMjBTSEgtMTdhV3JVbmlVMWttd0NoaGdnUUh0TVFLaHN1eWxWTl9CYUtLZk5iaF9POXdwd1Y1MzRSeHdOX2dYWk5GdndUME1EYzFOQVNWYUlxN1JsTEJXb3RuZngyWDhRWjhDb1lOcmk5eXhtWm1BT1NrUUdDRXE3SktrTTJZaUxBWHpDMFlXRkE0NXoteC1KUnhQOVQyM205V0RLOEFWRDZ4dW84?oc=5",
@@ -580,18 +532,6 @@
    "dominioVeiculo": "https://www.airway.com.br",
    "temas": [
     "aviões"
-   ]
-  },
-  {
-   "id": "7ab57f2322",
-   "titulo": "Maricá (RJ) pretende construir hotel de luxo projetado por Niemeyer - ABIH-RJ",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVIzTUxUR2NsR0NjNW5aVnJERVJVN3BFeWxKUkhlQVFwYXprUFEtTlViZlhhelhxUXlOa25odVVsOXpkbWdiTmRJLWRLNm9fZnRYTGZhc21ZOFdqalB5Rk5mYXg4R2RNQkFGTmNLX1RSMmlUdGJUUkRjR3Zpa1RwcEhyMkp4cDhpVnNyT2dGQ3Z4b25FVmwtcnhUdVE?oc=5",
-   "linkOriginal": "https://abihrj.com.br/noticias/marica-rj-pretende-construir-hotel-de-luxo-projetado-por-niemeyer",
-   "data": "2025-03-31",
-   "veiculo": "ABIH-RJ",
-   "dominioVeiculo": "https://abihrj.com.br",
-   "temas": [
-    "hoteis"
    ]
   },
   {
