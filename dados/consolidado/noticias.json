@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-05T02:33:38Z",
+ "coletadoEm": "2026-12-05T18:52:13Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
@@ -38,6 +38,18 @@
    "data": "2026-10-16",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
+   "temas": [
+    "asfalto"
+   ]
+  },
+  {
+   "id": "798f15a00a",
+   "titulo": "Quaquá reforça meta de concluir pavimentação de todas as ruas de Maricá até 2028: “maior pacote de obras da história” - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbFhnUnRNSXBGaFZfOUs2NGJwTG9BMzNVWnMwWGtjbUh2UEg4RTlKa1ZwbjRpMG9XVHl3XzlrN3lqSnM1RGp5MmtQSmJSTnJEM25TWFJDdUcwRjQ2R2NJSDBZR3hpMld4T1p5V1RCcnZsM2ZaZmxvLTdCcU9ieWl3VklzRDB1N21tdjZWQTZlYks4WWx3MFN4VDQzb3AwYjJfWnd2LV9TVktsenBKc0hHN1FoRVRNM3U4bkpPck93bVkyNXVNMndRMU4xWUw4ZExWZkdjSEdsODJQR0Np?oc=5",
+   "linkOriginal": "https://maricainfo.com/obras/quaqua-reforca-meta-de-concluir-pavimentacao-de-todas-as-ruas-de-marica-ate-2028-maior-pacote-de-obras-da-historia/",
+   "data": "2026-10-06",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
    "temas": [
     "asfalto"
    ]
@@ -139,6 +151,18 @@
    ]
   },
   {
+   "id": "7df1a12f20",
+   "titulo": "VLT de Maricá avança com Licença Prévia para projeto da CODEMAR - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVRKU3V1aW55T29OZnFvUHRSNlJnMDlfcGt0MUZDSTIycDdjZmhqR1B4Qll5QXJBdkliVE1OVjEyVXRQVzU3YVU3WlpuZTUzTngxQ3E3UTZaUTF2cHRKbGo5QU0yenVFQVBjNjBFSWdKUE1LS0s3LUVqaE1mc3I3Y19LVXp5OWhaZ2RwcA?oc=5",
+   "linkOriginal": "https://maricainfo.com/transporte/vlt-de-marica-avanca-com-licenca-previa-ambiental/",
+   "data": "2026-07-11",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
+   "temas": [
+    "vlt"
+   ]
+  },
+  {
    "id": "a144d434a2",
    "titulo": "Maricá-RJ apresenta expansão do aeroporto e programa de formação de pilotos durante o Aviação Day da ANAC - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemM3clp1R29HU0pLVmc0QVpKZkd5aERNT3NWUXF6ejViRDdhZjNvajF0LXZ5M05iZ0h3bkF4ZFA0UGx1S0I3eVIySWFpVXhzbDYwZjFoVS1fSGhNUzV4Tzk2SVByX0xyZEFDbk8xemFCcUdiV25qQUE0cFJSYmpEQWdFNDFGM0tnd3RSUWQtcVRNelRkUWdrakRjQXFnTGFPTjNzNlYwbWJHNld0V1dYa2lMNVZNb1BBLTdZLWlWaUFPcVHSAcMBQVVfeXFMT3pjN3JadUdvR1NKS1ZnNEFaSmZHeWhETU9zVlFxeno1YkQ3YWYzb2oxdC12eTNOYmdId25BeGRQNFBsdUtCN3lSMklhaVV4c2w2MGYxaFUtX0hoTVM1eE85NklQcl9McmRBQ25PMXphQnFHYlduakFBNHBSUmJqREFnRTQxRjNLZ3d0UlFkLXFUTXpUZFFna2pEY0FxZ0xhT04zczZWMG1iRzZXdFdXWGtpTDVWTW9QQS03WS1pVmlBT3FR?oc=5",
@@ -211,18 +235,6 @@
    ]
   },
   {
-   "id": "e6465b3aa2",
-   "titulo": "Maricá quer triplicar rede de esgoto até 2028 e chegar a 54% de cobertura - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWnpEcjJVYXJMejMxZlZHQzhTLVV3SUhmQm5mZzk1MHdEUHQ3WFpQcXhuM0NjbDhWa0tMTUFublpxTklhakhMT3FJUC0wc3poaG80V1laZE1FZ05jZ2l0eFJseVF5djR6Zzc5em1vV1dBVzFyWi1iSGdWQkNWSnFpQktVWmlpVUF1ZkxoLVpvaUpBMjd4dU9taVJ5ZHdBRXFXV1l2bm01dXAzb1ZJN2hZQkRUTHVZUQ?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-quer-triplicar-rede-de-esgoto-ate-2028-e-chegar-a-54-de-cobertura/",
-   "data": "2026-04-18",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "esgoto"
-   ]
-  },
-  {
    "id": "064dcabf96",
    "titulo": "Maricá firma parceria inédita para produzir aeronaves no município - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc01SUEZDQ2V5VzFkZ2F1dV9MUlpXWnJsM0VBX3FKMUcyVGNMTlhYZTVzcktTYWZySVE3YTVxT3IwVUZpVzQxRkw2N1RlMG1GeEM1S0pqaGdUUmZNeUtMUldSQk5EbjZGWUllY3VBQXNJOEpzQ3l4RzlFMklHMHFGREUxU01oNzd4OGNncGRxeXZmZFNsMHJ3WnYyekU4OEV0NUc0WDlJMA?oc=5",
@@ -232,18 +244,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "aviões"
-   ]
-  },
-  {
-   "id": "2b501e1f24",
-   "titulo": "Maricá terá audiências públicas para discutir o saneamento básico no município - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWldVVW5lU3VjeHcyUXg0UHBSSXc4TEpPTXRKNjVSODNEc2pSbW1VV2lxVGYzZGlLc19pQlJxZjhkSGJUYU5DQkxyN2NINEgxc1psMmpIQkxuVVZRTEpMdVNqSUpFNERJYnBCZkNOLXpUWjFwc0VEdGpGSlVpTUdZb21tSzNvT2kxckNLOUdPS3l5VjJ5bUtRWjFYSTBPOG9DbVRpOGU4NXV2X043SV9HaXJXaDg3LWdUT0JHTVhB?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-tera-audiencias-publicas-para-discutir-o-saneamento-basico-no-municipio/",
-   "data": "2026-03-16",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "esgoto"
    ]
   },
   {
@@ -278,6 +278,18 @@
    "data": "2026-01-28",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
+   "temas": [
+    "hoteis"
+   ]
+  },
+  {
+   "id": "58cb8a1335",
+   "titulo": "Prefeito anuncia projeto do hotel “N13 – Niemeyer 13” na Barra de Maricá - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcUVDOWZYdk9GTXFPQTV1NU5QMGkxdjJNcjNDLTFkUHZzN05aUGxCRmwtRE5JMDd3dTd1dEl1RmRJOXYtWjJZUTVQYjh0UHVHMGwzLTZLZThoLUJXZU1Fa0w0QnBtQU9JVWN0Zzg4TE5QLW1LY2poaFlacTVLT3NSaG1tbzFyUVVCb0psa1dRUGo5RmJmLWFEdEtFaWFnZmI1NzhyMGY2SlotSmk1LXlHMA?oc=5",
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/prefeito-anuncia-projeto-do-hotel-n13-niemeyer-13-na-barra-de-marica/",
+   "data": "2026-01-28",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
    "temas": [
     "hoteis"
    ]
@@ -439,13 +451,13 @@
    ]
   },
   {
-   "id": "6ee57c658e",
-   "titulo": "Com obras terminando, Aeroporto de Maricá-RJ abre licitação para concessão de uso de novos hangares - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlYtX0JlYldRSVZ6MmN5eGJUM29fQjhYVU40ZTdLMVhuMndpVklmTU5VRWQ0UGpjSW1Eakkya0RTTmk2MGhRN3hJem9CTGtHbjlZQ0JvSXV4dEZLUElkLXN0Nk5EOGxoRE9rdlVMSW5JLTR4dmtWUkpoMjBia19XYThYaE0yQllHVDMxWGRGVUhzMGQwVlgxQ3c2N3FTWVFWWUc4YTZ3eDBvNWhfX1RpbzVSdExxWmg1UlHSAboBQVVfeXFMT2ZWLV9CZWJXUUlWejJjeXhiVDNvX0I4WFVONGU3SzFYbjJ3aVZJZk1OVUVkNFBqY0ltRGpJMmtEU05pNjBoUTd4SXpvQkxrR245WUNCb0l1eHRGS1BJZC1zdDZORDhsaERPa3ZVTEluSS00eHZrVlJKaDIwYmtfV2E4WGhNMkJZR1QzMVhkRlVIczBkMFZYMUN3NjdxU1lRVllHOGE2d3gwbzVoX19UaW81UnRMcVpoNVJR?oc=5",
-   "linkOriginal": "https://aeroin.net/com-obras-terminando-aeroporto-de-marica-rj-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
+   "id": "1e23db2ae8",
+   "titulo": "Aeroporto de Maricá abre licitação para concessão de uso de novos hangares - Aeroflap",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1M1U0hqc2xybEpiTHVLODVETmdINWtrVzJ2eGhBbHJoWGZfbDdubjFLVi14Z0x1aGRISm8zdXdJMW1lOUdyenIxSmVteVNVeFJUMnotaGktZnU3XzhvZ202QzUyZWduMU9iTzd2T0F5R2hjbGt2Z2VsX05LRmZCNTgtNGpWZnpSZnN6LU1FQ2xBQjZlcVVzcVBtYzFnZTJpSHdZVS1R?oc=5",
+   "linkOriginal": "https://www.aeroflap.com.br/aeroporto-de-marica-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
    "data": "2025-06-20",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
+   "veiculo": "Aeroflap",
+   "dominioVeiculo": "https://www.aeroflap.com.br",
    "temas": [
     "aeroporto"
    ]
@@ -520,18 +532,6 @@
    "dominioVeiculo": "https://forcaaerea.com.br",
    "temas": [
     "aviões"
-   ]
-  },
-  {
-   "id": "af4784e1ad",
-   "titulo": "Quaquá anuncia compra de casas próximo ao aeroporto de Maricá - Enfoco",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkQtMzlmYjBrNEJQSzZ3M1dldFI4cDdmTVhGdlVMR2FjM1l0SGpQQ2NmUnRlZWNaUS04MFBxMGZTV19VT3RUQnJCNWsxeXoteFFIc2tfYm5QZHBpUVhROXJKNUpSQndKMDJyTDBJWVU4RGkwLU5WN2NodUJtcVd1QUFHZ3RqM0pDSnRtYzR2Vko3R0Y5YlZWTGFNVUdZZUpVWDQ3bVdsa1dTSWwtLUN3aHdvdnRLMFhFbWd6bnFyLWhZUQ?oc=5",
-   "linkOriginal": "https://enfoco.com.br/noticias/brasil-e-mundo/politica/quaqua-anuncia-compra-de-casas-proximo-ao-aeroporto-de-marica-128910/",
-   "data": "2025-04-14",
-   "veiculo": "Enfoco",
-   "dominioVeiculo": "https://enfoco.com.br",
-   "temas": [
-    "aeroporto"
    ]
   },
   {
