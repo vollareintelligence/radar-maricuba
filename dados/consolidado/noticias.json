@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-06T01:50:03Z",
+ "coletadoEm": "2026-12-06T18:49:48Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 52,
+ "total": 53,
  "itens": [
   {
    "id": "160fe05e11",
@@ -256,18 +256,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "aviões"
-   ]
-  },
-  {
-   "id": "2b501e1f24",
-   "titulo": "Maricá terá audiências públicas para discutir o saneamento básico no município - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWldVVW5lU3VjeHcyUXg0UHBSSXc4TEpPTXRKNjVSODNEc2pSbW1VV2lxVGYzZGlLc19pQlJxZjhkSGJUYU5DQkxyN2NINEgxc1psMmpIQkxuVVZRTEpMdVNqSUpFNERJYnBCZkNOLXpUWjFwc0VEdGpGSlVpTUdZb21tSzNvT2kxckNLOUdPS3l5VjJ5bUtRWjFYSTBPOG9DbVRpOGU4NXV2X043SV9HaXJXaDg3LWdUT0JHTVhB?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-tera-audiencias-publicas-para-discutir-o-saneamento-basico-no-municipio/",
-   "data": "2026-03-16",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "esgoto"
    ]
   },
   {
@@ -526,7 +514,7 @@
    "id": "a03f25535c",
    "titulo": "Maricá na rota do vinho? Quaquá anuncia rótulo com nome da cidade e a construção de uma vinícola-hotel - Extra online",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ29BYk9lUUJtb1o4ZlR3VVhjaVNCaXlXanB2OXRHbXlHTVY1YTAtRUdma3ZlZk9GcEI3WkVYcHZ6MEtVWHplUkNZS1FlenFsUmtqMWdOeGlSWG9OU0Y0UmQxQm0zeHJVbHNtYUxXX0hnOC1ndHM5M2ZmV2llaFRmSmphTUN1QlpNeENIbjRpdm1UcGhhU1BiVjlPVFd0Y2lHYWR0NmJ4cHVWU2ZIbS1KemdPd3ZfRjA2a0lzeUliMnYtUTFGb01jRmxvdGY0T2R4dTdEeUhhYzk1emNFMzRLcFNGTHpqQmstaVV6QjRMNU5RZGZIRWlWXy1n0gGIAkFVX3lxTFBOb1BBYlJMMm85VUhqX3VlVWZjRWhEYTQ3YXE1RnZ4dEw3Uk1EWFI2MFYwZGRIT3lXUDlvdjREa2g3dXJaNU1zZGRNV0c1VGVQZTl0dmJxLU5PbXpqQXp6N0ttVXRYU0hSYlBDNzdETFYyTnpuUGxNUG5IWHdaYzlVbDhNU1dKU1VNZFY3MnZtbUVtelUzaUxCOWtHSnduLTdWcXpybUw5WmdHVXhqNTlpQ0NNQkpDbFlRdWZReEhWTzVjelZzVWRKZ25rUExDTTEyVTF4cVV2cDJOTzd0U3o1Y2Nvb010NzlVYW10Y3IyYk9uUDRwZUVPVkI5NkFfbU92a3JCbDh0UQ?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://extra.globo.com/rio/cidades/marica/noticia/2025/05/marica-na-rota-do-vinho-quaqua-anuncia-rotulo-com-nome-da-cidade-e-a-construcao-de-uma-vinicola-hotel.ghtml",
    "data": "2025-05-02",
    "veiculo": "Extra online",
    "dominioVeiculo": "https://extra.globo.com",
@@ -571,6 +559,18 @@
    ]
   },
   {
+   "id": "af4784e1ad",
+   "titulo": "Quaquá anuncia compra de casas próximo ao aeroporto de Maricá - Enfoco",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkQtMzlmYjBrNEJQSzZ3M1dldFI4cDdmTVhGdlVMR2FjM1l0SGpQQ2NmUnRlZWNaUS04MFBxMGZTV19VT3RUQnJCNWsxeXoteFFIc2tfYm5QZHBpUVhROXJKNUpSQndKMDJyTDBJWVU4RGkwLU5WN2NodUJtcVd1QUFHZ3RqM0pDSnRtYzR2Vko3R0Y5YlZWTGFNVUdZZUpVWDQ3bVdsa1dTSWwtLUN3aHdvdnRLMFhFbWd6bnFyLWhZUQ?oc=5",
+   "linkOriginal": "https://enfoco.com.br/noticias/brasil-e-mundo/politica/quaqua-anuncia-compra-de-casas-proximo-ao-aeroporto-de-marica-128910/",
+   "data": "2025-04-14",
+   "veiculo": "Enfoco",
+   "dominioVeiculo": "https://enfoco.com.br",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
    "id": "bd37d146ac",
    "titulo": "Codemar assina protocolo de intenções para instalação de fábrica de aeronaves em Maricá/RJ - DefesaNet",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUGRWOVFZMjloQlpYdkFEWHBEWkdGM1JyUDNfMjBTSEgtMTdhV3JVbmlVMWttd0NoaGdnUUh0TVFLaHN1eWxWTl9CYUtLZk5iaF9POXdwd1Y1MzRSeHdOX2dYWk5GdndUME1EYzFOQVNWYUlxN1JsTEJXb3RuZngyWDhRWjhDb1lOcmk5eXhtWm1BT1NrUUdDRXE3SktrTTJZaUxBWHpDMFlXRkE0NXoteC1KUnhQOVQyM205V0RLOEFWRDZ4dW84?oc=5",
@@ -604,6 +604,18 @@
    "dominioVeiculo": "https://abihrj.com.br",
    "temas": [
     "hoteis"
+   ]
+  },
+  {
+   "id": "a37fc0d0e1",
+   "titulo": "Serviços do Voa Maricá entre os aeroportos de Maricá e Campinas-Viracopos estão suspensos devido a obras - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT1BhTkFXYnRjUW02RVh5RmU1U0RQdGVGWmZWYTVYWHg5VXRSZURVb2NOR0YwcVdxWnR4NXFGekF6djgySThQcjZLWTAwWUp2QTVnV2tXQ3g2RGNTMzlONGV4S250aldCc0tfcm1GeXJTaGV6WUdUTk8zZDdhUEIyOHBkelRkOUlNeFR5bkMxYU41c1BBQTZ2ZElMd0lFQ0lVRGJjVnpzNzloSTRFa1QtZ1ZiUVdjTHlwTFR1RmFCOFp3Z9IBwgFBVV95cUxPT1BhTkFXYnRjUW02RVh5RmU1U0RQdGVGWmZWYTVYWHg5VXRSZURVb2NOR0YwcVdxWnR4NXFGekF6djgySThQcjZLWTAwWUp2QTVnV2tXQ3g2RGNTMzlONGV4S250aldCc0tfcm1GeXJTaGV6WUdUTk8zZDdhUEIyOHBkelRkOUlNeFR5bkMxYU41c1BBQTZ2ZElMd0lFQ0lVRGJjVnpzNzloSTRFa1QtZ1ZiUVdjTHlwTFR1RmFCOFp3Zw?oc=5",
+   "linkOriginal": "https://aeroin.net/servicos-do-voa-marica-entre-os-aeroportos-de-marica-e-campinas-viracopos-estao-suspensos-devido-a-obras/",
+   "data": "2025-02-23",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
    ]
   },
   {
