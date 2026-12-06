@@ -1,11 +1,23 @@
 {
- "coletadoEm": "2026-12-05T18:52:13Z",
+ "coletadoEm": "2026-12-06T01:50:03Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 49,
+ "total": 52,
  "itens": [
+  {
+   "id": "160fe05e11",
+   "titulo": "Vereadora pede rede de esgoto e de água para rua do Parque Nanci, em Maricá - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUlBBR01TeVlvSmdod3l3eVJSYUR1VzhReWR3WXh3SHBydm5ISEVha05YVW51NmczeW5Fd0RTb1BhUHlYVXVJdjU5UXpWcFZ4M0Iwbk13akNtQW5XeUJOaV81YmpSTHgwRTU4Sy1VZlVVckozVWRtNDI1NFdsTDlwZER6bjNoT19EM2FV?oc=5",
+   "linkOriginal": "https://maricainfo.com/bairros/vereadora-pede-rede-esgoto-agua-parque-nanci-marica/",
+   "data": "2026-11-26",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
+   "temas": [
+    "esgoto"
+   ]
+  },
   {
    "id": "837c8b26ce",
    "titulo": "Maricá intensifica obras de pavimentação e drenagem no Jardim Atlântico Leste, em Itaipuaçu - Prefeitura de Maricá",
@@ -247,6 +259,18 @@
    ]
   },
   {
+   "id": "2b501e1f24",
+   "titulo": "Maricá terá audiências públicas para discutir o saneamento básico no município - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWldVVW5lU3VjeHcyUXg0UHBSSXc4TEpPTXRKNjVSODNEc2pSbW1VV2lxVGYzZGlLc19pQlJxZjhkSGJUYU5DQkxyN2NINEgxc1psMmpIQkxuVVZRTEpMdVNqSUpFNERJYnBCZkNOLXpUWjFwc0VEdGpGSlVpTUdZb21tSzNvT2kxckNLOUdPS3l5VjJ5bUtRWjFYSTBPOG9DbVRpOGU4NXV2X043SV9HaXJXaDg3LWdUT0JHTVhB?oc=5",
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-tera-audiencias-publicas-para-discutir-o-saneamento-basico-no-municipio/",
+   "data": "2026-03-16",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
+   "temas": [
+    "esgoto"
+   ]
+  },
+  {
    "id": "49b4664e49",
    "titulo": "Prefeitura de Maricá inicia obras de pavimentação em Itaipuaçu - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmpCZjM4bzRDRVNSX1FGWDRtZWc1TW1ZOUhtZFRYNE5aQlVKRXEwQVg4S2liTVNzb1VTNGxrT3NwMS1uT0FLdUhZSUJGUGc3Y3R1SER6WE9rQ0E0SVhxOHpkSDFvVjJfUENRcUxqZUFXMU1YVzN3b09meDNUV0ViYndQSEp4emJFS1R5UTBiMFdnT0luYVFyd180ZmhHYmpBSkE?oc=5",
@@ -451,13 +475,13 @@
    ]
   },
   {
-   "id": "1e23db2ae8",
-   "titulo": "Aeroporto de Maricá abre licitação para concessão de uso de novos hangares - Aeroflap",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1M1U0hqc2xybEpiTHVLODVETmdINWtrVzJ2eGhBbHJoWGZfbDdubjFLVi14Z0x1aGRISm8zdXdJMW1lOUdyenIxSmVteVNVeFJUMnotaGktZnU3XzhvZ202QzUyZWduMU9iTzd2T0F5R2hjbGt2Z2VsX05LRmZCNTgtNGpWZnpSZnN6LU1FQ2xBQjZlcVVzcVBtYzFnZTJpSHdZVS1R?oc=5",
-   "linkOriginal": "https://www.aeroflap.com.br/aeroporto-de-marica-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
+   "id": "6ee57c658e",
+   "titulo": "Com obras terminando, Aeroporto de Maricá-RJ abre licitação para concessão de uso de novos hangares - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlYtX0JlYldRSVZ6MmN5eGJUM29fQjhYVU40ZTdLMVhuMndpVklmTU5VRWQ0UGpjSW1Eakkya0RTTmk2MGhRN3hJem9CTGtHbjlZQ0JvSXV4dEZLUElkLXN0Nk5EOGxoRE9rdlVMSW5JLTR4dmtWUkpoMjBia19XYThYaE0yQllHVDMxWGRGVUhzMGQwVlgxQ3c2N3FTWVFWWUc4YTZ3eDBvNWhfX1RpbzVSdExxWmg1UlHSAboBQVVfeXFMT2ZWLV9CZWJXUUlWejJjeXhiVDNvX0I4WFVONGU3SzFYbjJ3aVZJZk1OVUVkNFBqY0ltRGpJMmtEU05pNjBoUTd4SXpvQkxrR245WUNCb0l1eHRGS1BJZC1zdDZORDhsaERPa3ZVTEluSS00eHZrVlJKaDIwYmtfV2E4WGhNMkJZR1QzMVhkRlVIczBkMFZYMUN3NjdxU1lRVllHOGE2d3gwbzVoX19UaW81UnRMcVpoNVJR?oc=5",
+   "linkOriginal": "https://aeroin.net/com-obras-terminando-aeroporto-de-marica-rj-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
    "data": "2025-06-20",
-   "veiculo": "Aeroflap",
-   "dominioVeiculo": "https://www.aeroflap.com.br",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
    "temas": [
     "aeroporto"
    ]
@@ -502,12 +526,24 @@
    "id": "a03f25535c",
    "titulo": "Maricá na rota do vinho? Quaquá anuncia rótulo com nome da cidade e a construção de uma vinícola-hotel - Extra online",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ29BYk9lUUJtb1o4ZlR3VVhjaVNCaXlXanB2OXRHbXlHTVY1YTAtRUdma3ZlZk9GcEI3WkVYcHZ6MEtVWHplUkNZS1FlenFsUmtqMWdOeGlSWG9OU0Y0UmQxQm0zeHJVbHNtYUxXX0hnOC1ndHM5M2ZmV2llaFRmSmphTUN1QlpNeENIbjRpdm1UcGhhU1BiVjlPVFd0Y2lHYWR0NmJ4cHVWU2ZIbS1KemdPd3ZfRjA2a0lzeUliMnYtUTFGb01jRmxvdGY0T2R4dTdEeUhhYzk1emNFMzRLcFNGTHpqQmstaVV6QjRMNU5RZGZIRWlWXy1n0gGIAkFVX3lxTFBOb1BBYlJMMm85VUhqX3VlVWZjRWhEYTQ3YXE1RnZ4dEw3Uk1EWFI2MFYwZGRIT3lXUDlvdjREa2g3dXJaNU1zZGRNV0c1VGVQZTl0dmJxLU5PbXpqQXp6N0ttVXRYU0hSYlBDNzdETFYyTnpuUGxNUG5IWHdaYzlVbDhNU1dKU1VNZFY3MnZtbUVtelUzaUxCOWtHSnduLTdWcXpybUw5WmdHVXhqNTlpQ0NNQkpDbFlRdWZReEhWTzVjelZzVWRKZ25rUExDTTEyVTF4cVV2cDJOTzd0U3o1Y2Nvb010NzlVYW10Y3IyYk9uUDRwZUVPVkI5NkFfbU92a3JCbDh0UQ?oc=5",
-   "linkOriginal": "https://extra.globo.com/rio/cidades/marica/noticia/2025/05/marica-na-rota-do-vinho-quaqua-anuncia-rotulo-com-nome-da-cidade-e-a-construcao-de-uma-vinicola-hotel.ghtml",
+   "linkOriginal": null,
    "data": "2025-05-02",
    "veiculo": "Extra online",
    "dominioVeiculo": "https://extra.globo.com",
    "temas": [
     "hoteis"
+   ]
+  },
+  {
+   "id": "9a7205a989",
+   "titulo": "Quaquá anuncia corredor VLT como um dos novos projetos para o aniversário de Maricá - Diário do Rio",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGhER0NGM0dVT09tMEludjl6c1JjaWRVUUNRTER4NXhrQUpQc0xEVHdLSFJyUVZLS0VIME1VekotRlFPZnY2emxfcHI1RmJIb0RHd1UtdFNxa0Z2TVgyR0k5TllUOHpQSkljYzBZYnVmaFpNU1hyckRfdzUtLVc5LUJUcUxnRkp6X2FFOGtlUkdDWjdHMkM1RjBfSkxuUTB5d2ZXakc3b1BIaTlFVjJneHFBcENWUzBRSEhHakN3WQ?oc=5",
+   "linkOriginal": "https://www.diariodorio.com/quaqua-anuncia-corredor-vlt-como-um-dos-novos-projetos-para-o-aniversario-de-marica/index.html",
+   "data": "2025-04-15",
+   "veiculo": "Diário do Rio",
+   "dominioVeiculo": "https://www.diariodorio.com",
+   "temas": [
+    "vlt"
    ]
   },
   {
