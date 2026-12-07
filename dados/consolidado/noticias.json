@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-06T18:49:48Z",
+ "coletadoEm": "2026-12-07T01:58:08Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 53,
+ "total": 51,
  "itens": [
   {
    "id": "160fe05e11",
@@ -319,18 +319,6 @@
    ]
   },
   {
-   "id": "455fc90fb2",
-   "titulo": "Quaquá anuncia roda-gigante para impulsionar o turismo e a economia de Maricá - ErreJota Notícias",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWnk3aDVUTzBKalRxQXJaWHBObnktRy1QdDNfWWNZYlhzdVRwTWNmcHJpWkZqeGM3THFuLTJYZndXTFBtU0VyQ3BoUXg2cnlkSk1XSWpENHo3OEp4RzJuMDl0eFpxek4zOFNYdHltMHY1RXk2dEN4S19sekVUVTRJOS1vbGJEYjgtTHNzU0lkdnRrcmExSV8xbmR2eHBTSENDVnhwdG51akRXYlNXRzRZ?oc=5",
-   "linkOriginal": "https://errejotanoticias.com.br/quaqua-anuncia-roda-gigante-para-impulsionar-o-turismo-e-a-economia-de-marica/",
-   "data": "2026-01-12",
-   "veiculo": "ErreJota Notícias",
-   "dominioVeiculo": "https://errejotanoticias.com.br",
-   "temas": [
-    "roda"
-   ]
-  },
-  {
    "id": "cc5426bc82",
    "titulo": "Prefeitura de Maricá assina contratos de R$ 267 milhões com o Governo Federal para investimentos em transporte, saneamento e drenagem - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXJuZ1VTb3ZzUV9hdGpEU1k2NEl5YUk4ZDZRSFBnN2RRQnFqak5DT2d5UHRGcF9RWGVtN0VOT1NZclZuSHY4X3lySnNRb3FJZEx6MlMza3ZOemE4T3p4QzlFUU1rNzJ1bW9Jdm1WZ1N1NlVmSVhhSi1IdllUMnFLdXVCWlNibUpFZmFfeExnX1dQaDFrXzlveXgxa2wyaDcwUEFXQldxTFp0ZkFPbUxZYTlwem9ZNFEzekJYc0lIOUtVaWFKMkRDcllqbnBLTWhnTElkVi1hVmpGTTdwazA5TmNob2dqbm10VHNaVjVlUjZzWjUxUFNuMUhVcTY0QQ?oc=5",
@@ -343,13 +331,13 @@
    ]
   },
   {
-   "id": "1bdf926006",
-   "titulo": "Maricá terá teleféricos em Ponta Negra - A Tribuna RJ",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1lJWHNSbEJiTlJtZTEtOHUtQXZ3MThOakVVamNBV1pFaXZMc1VmNjQ0VUVTN2VFY29tMDVPNE5CMS1fV2dudG5DZTBNN1lydXM2YVEyLWdOejlSNGxyOFlfU3ZwejBSeHZDRHR5OWRuTDlOY1dtanlzVU00eUFOTzRR?oc=5",
-   "linkOriginal": "https://www.atribunarj.com.br/materia/marica-tera-telefericos-em-ponta-negra",
+   "id": "aa3ea2fe6b",
+   "titulo": "Prefeitura de Maricá firma acordo para instalação de teleféricos em Ponta Negra - O Dia",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjQxbzNfZ3VwaUN6NUtNUzVYdTF0Ni1ScWIySTRTUFJ5dm1aNjNZdXpXbFBTUnpCVWx6MjdjWnFjdS1DckpvTWRPUzhpMUhpRjZCZmlILURKekxZcmN0SUpmLTJ6ZkwzZWk1dzVydXpWZ1NaNV9lMG1qTXFGRjg2eko4V3JCV2NlcjdXWG91bTF1eEdYbGk5OWpJYjdrTDFSV1AxUU1wYTdRTmhtR3BTc2szZHBLd09raEFCNEdVcWgwdllmU19EVWhB0gHPAUFVX3lxTE9XeklrUnpCTUlfNnR5RWJIbmd1bk1weDFucUZ6bUgtWkwtSndVWVk4UkJRSEw3YkRBdDJ2dW9GT2Q1Z1NNT0xZNENVUjBsWUZQd2pkb3I3MklfQldNLTRNbXhQMVhZdW80MHNFSS1reXNZd0o3RHBFQXR0RFNJYnlpZnVfTExoakNGaC15YzBTX2pWTC02LTZpeU1KQ2cxWUdFNUY3LVF1QUxSRE9ocGZBZVlsUmUxYmhOU21RbExMaVVrOHp2WGx0MndtakxJRQ?oc=5",
+   "linkOriginal": "https://odia.ig.com.br/marica/2025/12/7181084-prefeitura-de-marica-firma-acordo-para-instalacao-de-telefericos-em-ponta-negra.html",
    "data": "2025-12-17",
-   "veiculo": "A Tribuna RJ",
-   "dominioVeiculo": "https://www.atribunarj.com.br",
+   "veiculo": "O Dia",
+   "dominioVeiculo": "https://odia.ig.com.br",
    "temas": [
     "vlt"
    ]
@@ -612,18 +600,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT1BhTkFXYnRjUW02RVh5RmU1U0RQdGVGWmZWYTVYWHg5VXRSZURVb2NOR0YwcVdxWnR4NXFGekF6djgySThQcjZLWTAwWUp2QTVnV2tXQ3g2RGNTMzlONGV4S250aldCc0tfcm1GeXJTaGV6WUdUTk8zZDdhUEIyOHBkelRkOUlNeFR5bkMxYU41c1BBQTZ2ZElMd0lFQ0lVRGJjVnpzNzloSTRFa1QtZ1ZiUVdjTHlwTFR1RmFCOFp3Z9IBwgFBVV95cUxPT1BhTkFXYnRjUW02RVh5RmU1U0RQdGVGWmZWYTVYWHg5VXRSZURVb2NOR0YwcVdxWnR4NXFGekF6djgySThQcjZLWTAwWUp2QTVnV2tXQ3g2RGNTMzlONGV4S250aldCc0tfcm1GeXJTaGV6WUdUTk8zZDdhUEIyOHBkelRkOUlNeFR5bkMxYU41c1BBQTZ2ZElMd0lFQ0lVRGJjVnpzNzloSTRFa1QtZ1ZiUVdjTHlwTFR1RmFCOFp3Zw?oc=5",
    "linkOriginal": "https://aeroin.net/servicos-do-voa-marica-entre-os-aeroportos-de-marica-e-campinas-viracopos-estao-suspensos-devido-a-obras/",
    "data": "2025-02-23",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aeroporto"
-   ]
-  },
-  {
-   "id": "cc60ccceba",
-   "titulo": "Com avião da Azul em tela, cantor Morcego faz música temática no aeroporto de Maricá, no Rio de Janeiro - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT3FoQjZ5ek1fcXpxcllMdmhfY2pxTllQSF9SQjVBUlJUUEpXbndwNW05NVR0VnJHZUR3aFhJTDRMWE11Sm9jVVktRC1lc1owWnlrcEF3ZGItTm5HMWtyeFBtQTk2MXFDVURvQ1NnT2thZVpwYU1FU0xZM2FDT1o2RzYyeDRSUDN5anpvYVhFWXU2MlN0S2l2eGdRUV9zMm1ycTB4YzU5WjlpVldRR09rOWd3M3lPYU5JcnVOeVRR0gG-AUFVX3lxTE5PcWhCNnl6TV9xenFyWUx2aF9janFOWVBIX1JCNUFSUlRQSldud3A1bTk1VHRWckdlRHdoWElMNExYTXVKb2NVWS1ELWVzWjBaeWtwQXdkYi1Obkcxa3J4UG1BOTYxcUNVRG9DU2dPa2FlWnBhTUVTTFkzYUNPWjZHNjJ4NFJQM3lqem9hWEVZdTYyU3RLaXZ4Z1FRX3MybXJxMHhjNTlaOWlWV1FHT2s5Z3czeU9hTklydU55VFE?oc=5",
-   "linkOriginal": "https://aeroin.net/com-aviao-da-azul-em-tela-cantor-morcego-faz-musica-tematica-no-aeroporto-de-marica-no-rio-de-janeiro/",
-   "data": "2025-01-17",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
    "temas": [
