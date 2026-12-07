@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-07T01:58:08Z",
+ "coletadoEm": "2026-12-07T23:56:35Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
@@ -235,15 +235,15 @@
    ]
   },
   {
-   "id": "a1b9806703",
-   "titulo": "Maricá: Moradores denunciam esgoto a céu aberto em Ponta Negra - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmxKYzNyd2dPYjR4RWcyWkltN0M1SDdCLWhOZHltSHpjcHFRVDhYVUY5UTRhRkRhWjI3UE9LbHRINnBBVW0xMGxXcjBtcFhzQ3ZsQ1VfcUxpUDZnQnVzNkFPbWNQOTc4em5NTHcyOEdpNFE0N2Zrc2V4RHFKaDdUVTRVbURSWTltajVaOUhjZk5HNWVOSFY2aFNicERjYTVzS1F2Y1UtNA?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-moradores-denunciam-esgoto-a-ceu-aberto-em-ponta-negra/",
-   "data": "2026-04-29",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
+   "id": "3895d2ee9e",
+   "titulo": "Asfalto da rua Marquês de Maricá, no bairro Flores, recebe manutenção - Portal do Marcos Santos",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONllhdEFJNkd6dVhqU25VWlZLbGN3V2V3YXVIcXY5WjY4MElfWFJLM2lrSExWRmgwa0w3anU3WDNrNjIzMXd0cE9BRWNBUjk3TU1LSlNSZVdJYmVOdGJydmZWeWRDR0JHS0s2b0k5QTMwVHpSU2trLVhqbUpJeDhlTUhHZXI4YnUzM3g1N2dZNWR5b21vd0hnLXV0cDc1aTkxZGc0b3VBYmZoRWZyQ2k4YnN1aU51TXpx?oc=5",
+   "linkOriginal": "https://www.portalmarcossantos.com.br/2026/03/25/asfalto-da-rua-marques-de-marica-no-bairro-flores-recebe-manutencao/",
+   "data": "2026-03-25",
+   "veiculo": "Portal do Marcos Santos",
+   "dominioVeiculo": "https://www.portalmarcossantos.com.br",
    "temas": [
-    "esgoto"
+    "asfalto"
    ]
   },
   {
@@ -331,13 +331,13 @@
    ]
   },
   {
-   "id": "aa3ea2fe6b",
-   "titulo": "Prefeitura de Maricá firma acordo para instalação de teleféricos em Ponta Negra - O Dia",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjQxbzNfZ3VwaUN6NUtNUzVYdTF0Ni1ScWIySTRTUFJ5dm1aNjNZdXpXbFBTUnpCVWx6MjdjWnFjdS1DckpvTWRPUzhpMUhpRjZCZmlILURKekxZcmN0SUpmLTJ6ZkwzZWk1dzVydXpWZ1NaNV9lMG1qTXFGRjg2eko4V3JCV2NlcjdXWG91bTF1eEdYbGk5OWpJYjdrTDFSV1AxUU1wYTdRTmhtR3BTc2szZHBLd09raEFCNEdVcWgwdllmU19EVWhB0gHPAUFVX3lxTE9XeklrUnpCTUlfNnR5RWJIbmd1bk1weDFucUZ6bUgtWkwtSndVWVk4UkJRSEw3YkRBdDJ2dW9GT2Q1Z1NNT0xZNENVUjBsWUZQd2pkb3I3MklfQldNLTRNbXhQMVhZdW80MHNFSS1reXNZd0o3RHBFQXR0RFNJYnlpZnVfTExoakNGaC15YzBTX2pWTC02LTZpeU1KQ2cxWUdFNUY3LVF1QUxSRE9ocGZBZVlsUmUxYmhOU21RbExMaVVrOHp2WGx0MndtakxJRQ?oc=5",
-   "linkOriginal": "https://odia.ig.com.br/marica/2025/12/7181084-prefeitura-de-marica-firma-acordo-para-instalacao-de-telefericos-em-ponta-negra.html",
+   "id": "1bdf926006",
+   "titulo": "Maricá terá teleféricos em Ponta Negra - A Tribuna RJ",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1lJWHNSbEJiTlJtZTEtOHUtQXZ3MThOakVVamNBV1pFaXZMc1VmNjQ0VUVTN2VFY29tMDVPNE5CMS1fV2dudG5DZTBNN1lydXM2YVEyLWdOejlSNGxyOFlfU3ZwejBSeHZDRHR5OWRuTDlOY1dtanlzVU00eUFOTzRR?oc=5",
+   "linkOriginal": "https://www.atribunarj.com.br/materia/marica-tera-telefericos-em-ponta-negra",
    "data": "2025-12-17",
-   "veiculo": "O Dia",
-   "dominioVeiculo": "https://odia.ig.com.br",
+   "veiculo": "A Tribuna RJ",
+   "dominioVeiculo": "https://www.atribunarj.com.br",
    "temas": [
     "vlt"
    ]
