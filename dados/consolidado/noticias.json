@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-07T23:56:35Z",
+ "coletadoEm": "2026-12-08T06:48:54Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 51,
+ "total": 52,
  "itens": [
   {
    "id": "160fe05e11",
@@ -331,13 +331,13 @@
    ]
   },
   {
-   "id": "1bdf926006",
-   "titulo": "Maricá terá teleféricos em Ponta Negra - A Tribuna RJ",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1lJWHNSbEJiTlJtZTEtOHUtQXZ3MThOakVVamNBV1pFaXZMc1VmNjQ0VUVTN2VFY29tMDVPNE5CMS1fV2dudG5DZTBNN1lydXM2YVEyLWdOejlSNGxyOFlfU3ZwejBSeHZDRHR5OWRuTDlOY1dtanlzVU00eUFOTzRR?oc=5",
-   "linkOriginal": "https://www.atribunarj.com.br/materia/marica-tera-telefericos-em-ponta-negra",
+   "id": "aa3ea2fe6b",
+   "titulo": "Prefeitura de Maricá firma acordo para instalação de teleféricos em Ponta Negra - O Dia",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjQxbzNfZ3VwaUN6NUtNUzVYdTF0Ni1ScWIySTRTUFJ5dm1aNjNZdXpXbFBTUnpCVWx6MjdjWnFjdS1DckpvTWRPUzhpMUhpRjZCZmlILURKekxZcmN0SUpmLTJ6ZkwzZWk1dzVydXpWZ1NaNV9lMG1qTXFGRjg2eko4V3JCV2NlcjdXWG91bTF1eEdYbGk5OWpJYjdrTDFSV1AxUU1wYTdRTmhtR3BTc2szZHBLd09raEFCNEdVcWgwdllmU19EVWhB0gHPAUFVX3lxTE9XeklrUnpCTUlfNnR5RWJIbmd1bk1weDFucUZ6bUgtWkwtSndVWVk4UkJRSEw3YkRBdDJ2dW9GT2Q1Z1NNT0xZNENVUjBsWUZQd2pkb3I3MklfQldNLTRNbXhQMVhZdW80MHNFSS1reXNZd0o3RHBFQXR0RFNJYnlpZnVfTExoakNGaC15YzBTX2pWTC02LTZpeU1KQ2cxWUdFNUY3LVF1QUxSRE9ocGZBZVlsUmUxYmhOU21RbExMaVVrOHp2WGx0MndtakxJRQ?oc=5",
+   "linkOriginal": "https://odia.ig.com.br/marica/2025/12/7181084-prefeitura-de-marica-firma-acordo-para-instalacao-de-telefericos-em-ponta-negra.html",
    "data": "2025-12-17",
-   "veiculo": "A Tribuna RJ",
-   "dominioVeiculo": "https://www.atribunarj.com.br",
+   "veiculo": "O Dia",
+   "dominioVeiculo": "https://odia.ig.com.br",
    "temas": [
     "vlt"
    ]
@@ -436,6 +436,18 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "foguetes"
+   ]
+  },
+  {
+   "id": "e802711db7",
+   "titulo": "Hotel Maricá: Codemar avança com obra do novo hotel que terá 166 apartamentos; confira! - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVk9xeEFpRjFpWUZhN0otZHY0Nmt4cnFMNkhPUnlBY050RzZsNjY0QlQ5LWc1UTI3V1o4Si1pMTVEa3lNTVBpWEc0aEtWZHdJVm5VTmFITk40T3p4dE1BV01fQko1MXZxbXExSk1BS2JubVh4VUFWTlVTdElaZS1Fam5McC1ZWmhLZHNJb0U2cDFqQmJ1MWxzaFo1al9hZ3NrOUhpLXMxQjNVNUxldjRmQmpFYWtvWVdnLXJLeC16emZ4N1Mtanc?oc=5",
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/hotel-marica-codemar-avanca-com-obra-do-novo-hotel-que-tera-166-apartamentos-confira/",
+   "data": "2025-07-07",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
+   "temas": [
+    "hoteis"
    ]
   },
   {
