@@ -6,7 +6,7 @@ Roda NO PC (o portal é acessado de lá; ver README). Passos:
   3. recusa um CSV que encolheu mais de 5% (portal fora do ar / mudou de formato) e restaura o anterior
   4. consolida, gera site/dados.js e roda a porta de qualidade; se falhar, restaura tudo
 
-Fora do escopo (ainda manual): contratos, fiscais de contratos, obras e tabela de diárias.
+Fora do escopo (ainda manual): obras e tabela de diárias.
 A folha descobre os links mensais no catálogo de dados abertos.
 Uso:  py coleta/atualizar_prefeitura.py
 Não faz commit nem push.
@@ -36,10 +36,12 @@ COLETA = [
     ('prefeitura/coletar_licitacoes_resultados.py', ['licitacoes_resultados.csv']),
     ('prefeitura/coletar_dispensas_inexigibilidades.py', ['dispensas_inexigibilidades.csv']),
     ('prefeitura/coletar_folha.py', ['folha.csv']),
+    ('prefeitura/coletar_contratos_fiscais.py', ['fiscais_contratos.csv'], ['contratos.csv']),  # grava um contratos.csv provisório
+    ('prefeitura/processar_contratos_completos.py', ['contratos.csv']),
 ]
 POS = ['consolidar_prefeitura.py', 'consolidar_secretarias.py', 'consolidar_empresas.py',
        'consolidar_obras_mapa.py', 'build_dados.py', 'qualidade.py']
-PREFIXOS_CACHE = ('despesas_', 'empenhos_', 'diarias_pesquisa_', 'licitacoes_', 'marica_gov_',
+PREFIXOS_CACHE = ('contratos_', 'fiscais_', 'despesas_', 'empenhos_', 'diarias_pesquisa_', 'licitacoes_', 'marica_gov_',
                   'royalties_', 'sancoes_', 'pncp_')
 ENCOLHE_MAX = 0.05
 
@@ -70,7 +72,7 @@ def rodar(script: str, isolado=False) -> int:
 
 def main() -> int:
     backup = Path(tempfile.mkdtemp(prefix='lupa_pref_bkp_'))
-    todos = sorted({c for _, cs in COLETA for c in cs})
+    todos = sorted({c for e in COLETA for c in e[1] + (e[2] if len(e) > 2 else [])})
     antes = {}
     for n in todos:
         if (BRUTOS / n).exists():
@@ -93,8 +95,12 @@ def main() -> int:
 
     limpar_cache()
     falhas = []
-    for script, csvs in COLETA:
-        if rodar(script) != 0:
+    for entrada in COLETA:
+        script, csvs = entrada[0], entrada[1]
+        provisorios = entrada[2] if len(entrada) > 2 else []
+        codigo = rodar(script)
+        restaurar(provisorios)   # arquivos que o script grava só provisoriamente
+        if codigo != 0:
             print(f'ERRO em {script}: mantendo os dados anteriores de {", ".join(csvs)}.')
             restaurar(csvs)
             falhas.append(script)
