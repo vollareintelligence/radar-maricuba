@@ -1,0 +1,123 @@
+"""Atualiza os dados da Prefeitura (portal e-Cidade) com proteção contra coleta ruim.
+
+Roda NO PC (o portal é acessado de lá; ver README). Passos:
+  1. limpa o cache vencido (>20 h) do ano corrente, para não reaproveitar dado velho
+  2. roda os coletores dinâmicos, um a um; se um falhar, restaura só os CSVs dele e segue
+  3. recusa um CSV que encolheu mais de 5% (portal fora do ar / mudou de formato) e restaura o anterior
+  4. consolida, gera site/dados.js e roda a porta de qualidade; se falhar, restaura tudo
+
+Fora do escopo (ainda manual: dependem de arquivos baixados à mão ou de link com hash que muda
+todo mês): folha, contratos, fiscais de contratos, obras e tabela de diárias.
+Uso:  py coleta/atualizar_prefeitura.py
+Não faz commit nem push.
+"""
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'prefeitura'))
+from _anos import ANO_ATUAL  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+BRUTOS = ROOT / 'dados' / 'brutos' / 'prefeitura'
+CACHE = ROOT / 'dados' / 'cache' / 'prefeitura'
+CONSOLIDADO = ROOT / 'dados' / 'consolidado'
+# script -> CSVs que ele grava (ordem importa: licitacoes antes de resultados; secretarias antes de por_orgao)
+COLETA = [
+    ('prefeitura/coletar_secretarias.py', ['secretarias.csv']),
+    ('prefeitura/coletar_despesas.py', ['despesas.csv', 'royalties.csv']),
+    ('prefeitura/coletar_despesas_por_orgao.py', ['despesas_por_orgao.csv', 'orgaos_secretarias.csv']),
+    ('prefeitura/coletar_empenhos_maiores_credores.py', ['empenhos_maiores_credores.csv']),
+    ('prefeitura/coletar_diarias_completas.py', ['diarias.csv']),
+    ('prefeitura/coletar_licitacoes_sancoes.py', ['licitacoes.csv', 'sancoes.csv']),
+    ('prefeitura/coletar_licitacoes_resultados.py', ['licitacoes_resultados.csv']),
+    ('prefeitura/coletar_dispensas_inexigibilidades.py', ['dispensas_inexigibilidades.csv']),
+]
+POS = ['consolidar_prefeitura.py', 'consolidar_secretarias.py', 'consolidar_empresas.py',
+       'consolidar_obras_mapa.py', 'build_dados.py', 'qualidade.py']
+PREFIXOS_CACHE = ('despesas_', 'empenhos_', 'diarias_pesquisa_', 'licitacoes_', 'marica_gov_',
+                  'royalties_', 'sancoes_', 'pncp_')
+ENCOLHE_MAX = 0.05
+
+
+def linhas(p: Path) -> int:
+    return sum(1 for _ in p.open(encoding='utf-8', errors='ignore')) - 1 if p.exists() else 0
+
+
+def limpar_cache() -> None:
+    if not CACHE.exists():
+        return
+    agora, n = time.time(), 0
+    for f in CACHE.iterdir():
+        if not f.is_file() or not f.name.startswith(PREFIXOS_CACHE) or agora - f.stat().st_mtime < 20 * 3600:
+            continue
+        ano_no_nome = any(str(a) in f.name for a in range(2000, 2100))
+        if str(ANO_ATUAL) in f.name or not ano_no_nome:   # ano fechado fica em cache
+            f.unlink()
+            n += 1
+    print(f'Cache vencido removido: {n} arquivo(s).')
+
+
+def rodar(script: str, isolado=False) -> int:
+    cmd = [sys.executable] + (['-I'] if isolado else []) + [str(ROOT / 'coleta' / script)]
+    print(f'\n>>> {script}', flush=True)
+    return subprocess.run(cmd, cwd=str(ROOT)).returncode
+
+
+def main() -> int:
+    backup = Path(tempfile.mkdtemp(prefix='lupa_pref_bkp_'))
+    todos = sorted({c for _, cs in COLETA for c in cs})
+    antes = {}
+    for n in todos:
+        if (BRUTOS / n).exists():
+            shutil.copy2(BRUTOS / n, backup / n)
+            antes[n] = linhas(BRUTOS / n)
+    shutil.copytree(CONSOLIDADO, backup / 'consolidado')
+    shutil.copy2(ROOT / 'site' / 'dados.js', backup / 'dados.js')
+
+    def restaurar(csvs):
+        for n in csvs:
+            if n in antes:
+                shutil.copy2(backup / n, BRUTOS / n)
+
+    def restaurar_tudo():
+        restaurar(antes)
+        shutil.rmtree(CONSOLIDADO)
+        shutil.copytree(backup / 'consolidado', CONSOLIDADO)
+        shutil.copy2(backup / 'dados.js', ROOT / 'site' / 'dados.js')
+        print('Dados anteriores restaurados.')
+
+    limpar_cache()
+    falhas = []
+    for script, csvs in COLETA:
+        if rodar(script) != 0:
+            print(f'ERRO em {script}: mantendo os dados anteriores de {", ".join(csvs)}.')
+            restaurar(csvs)
+            falhas.append(script)
+            continue
+        for n in csvs:
+            a, d = antes.get(n, 0), linhas(BRUTOS / n)
+            print(f'{n}: {a} -> {d} linhas')
+            if a and d < a * (1 - ENCOLHE_MAX):
+                print(f'RECUSADO: {n} encolheu mais de {ENCOLHE_MAX:.0%} ({a} -> {d}).')
+                restaurar([n])
+                falhas.append(n)
+
+    if len(falhas) == len(COLETA):
+        print('Nenhum coletor funcionou. Nada a publicar.'); restaurar_tudo(); return 1
+
+    for s in POS:
+        if rodar(s, isolado=s in ('build_dados.py', 'qualidade.py')) != 0:
+            print(f'ERRO em {s}.'); restaurar_tudo(); return 1
+
+    if falhas:
+        print('\nATENÇÃO: concluído com falhas parciais (dados anteriores mantidos): ' + ', '.join(falhas))
+    print('\nOK. Confira com `git diff --stat` e publique (commit + push).')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
