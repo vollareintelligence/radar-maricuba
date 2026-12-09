@@ -32,7 +32,9 @@ COLETA = [
     ('prefeitura/coletar_despesas_por_orgao.py', ['despesas_por_orgao.csv', 'orgaos_secretarias.csv']),
     ('prefeitura/coletar_empenhos_maiores_credores.py', ['empenhos_maiores_credores.csv']),
     ('prefeitura/coletar_diarias_completas.py', ['diarias.csv']),
-    ('prefeitura/coletar_licitacoes_sancoes.py', ['licitacoes.csv', 'sancoes.csv']),
+    # sancoes.csv: a página oficial de sanções saiu do ar (404 em dez/2026); o script grava um arquivo vazio,
+    # então ele é restaurado sempre. Reavaliar quando a Prefeitura voltar a publicar a lista.
+    ('prefeitura/coletar_licitacoes_sancoes.py', ['licitacoes.csv'], ['sancoes.csv']),
     ('prefeitura/coletar_licitacoes_resultados.py', ['licitacoes_resultados.csv']),
     ('prefeitura/coletar_dispensas_inexigibilidades.py', ['dispensas_inexigibilidades.csv']),
     ('prefeitura/coletar_folha.py', ['folha.csv']),
