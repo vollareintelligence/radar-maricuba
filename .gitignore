@@ -3,3 +3,5 @@ dist/
 *.zip
 __pycache__/
 dados/brutos/prefeitura/folha.csv
+
+logs/
