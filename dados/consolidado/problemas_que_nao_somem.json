@@ -880,17 +880,17 @@
   ]
  },
  {
-  "rua":"Avenida Reginaldo Zeidan",
-  "macro":"Cordeirinho",
-  "tema":"transito",
+  "rua":"Avenida Prefeito Odenir Francisco Da Costa",
+  "macro":"Araçatiba",
+  "tema":"limpeza",
   "n":3,
   "autores":3,
-  "d0":"2025-02-14",
-  "d1":"2026-06-10",
+  "d0":"2025-06-11",
+  "d1":"2026-09-21",
   "ids":[
-   "1603\/2026",
-   "198\/2025",
-   "1396\/2025"
+   "2669\/2026",
+   "1883\/2025",
+   "4502\/2025"
   ]
  },
  {
@@ -905,20 +905,6 @@
    "826\/2025",
    "1479\/2026",
    "1478\/2026"
-  ]
- },
- {
-  "rua":"Avenida Nirvana",
-  "macro":"Inoã",
-  "tema":"outros",
-  "n":3,
-  "autores":3,
-  "d0":"2025-08-20",
-  "d1":"2025-10-01",
-  "ids":[
-   "3367\/2025",
-   "2821\/2025",
-   "2600\/2025"
   ]
  },
  {
@@ -950,17 +936,31 @@
   ]
  },
  {
-  "rua":"Avenida Prefeito Odenir Francisco Da Costa",
-  "macro":"Araçatiba",
-  "tema":"limpeza",
+  "rua":"Avenida Joaquim Rodrigues",
+  "macro":"Pindobal",
+  "tema":"iluminacao",
   "n":3,
   "autores":3,
-  "d0":"2025-06-11",
-  "d1":"2026-09-21",
+  "d0":"2025-08-04",
+  "d1":"2026-08-10",
   "ids":[
-   "2669\/2026",
-   "1883\/2025",
-   "4502\/2025"
+   "886\/2026",
+   "2391\/2025",
+   "2116\/2026"
+  ]
+ },
+ {
+  "rua":"Avenida Nirvana",
+  "macro":"Inoã",
+  "tema":"outros",
+  "n":3,
+  "autores":3,
+  "d0":"2025-08-20",
+  "d1":"2025-10-01",
+  "ids":[
+   "3367\/2025",
+   "2821\/2025",
+   "2600\/2025"
   ]
  },
  {
@@ -975,6 +975,20 @@
    "3625\/2026",
    "2765\/2026",
    "2854\/2026"
+  ]
+ },
+ {
+  "rua":"Avenida Do Contorno",
+  "macro":"Bambuí",
+  "tema":"iluminacao",
+  "n":3,
+  "autores":3,
+  "d0":"2025-05-22",
+  "d1":"2026-09-22",
+  "ids":[
+   "1589\/2025",
+   "2392\/2025",
+   "2720\/2026"
   ]
  },
  {
@@ -1006,31 +1020,17 @@
   ]
  },
  {
-  "rua":"Avenida Joaquim Rodrigues",
-  "macro":"Pindobal",
-  "tema":"iluminacao",
+  "rua":"Avenida Central",
+  "macro":"Cajueiros",
+  "tema":"asfalto",
   "n":3,
   "autores":3,
-  "d0":"2025-08-04",
-  "d1":"2026-08-10",
+  "d0":"2025-08-18",
+  "d1":"2025-12-08",
   "ids":[
-   "886\/2026",
-   "2391\/2025",
-   "2116\/2026"
-  ]
- },
- {
-  "rua":"Avenida Do Contorno",
-  "macro":"Bambuí",
-  "tema":"iluminacao",
-  "n":3,
-  "autores":3,
-  "d0":"2025-05-22",
-  "d1":"2026-09-22",
-  "ids":[
-   "1589\/2025",
-   "2392\/2025",
-   "2720\/2026"
+   "4452\/2025",
+   "2967\/2025",
+   "2557\/2025"
   ]
  },
  {
