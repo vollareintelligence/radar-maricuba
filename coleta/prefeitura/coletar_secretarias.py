@@ -3,10 +3,24 @@ import csv
 import re
 import datetime
 from bs4 import BeautifulSoup
+import requests
 
 DATA_CONSULTA = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
 os.makedirs('dados/brutos/prefeitura', exist_ok=True)
+
+os.makedirs('dados/cache/prefeitura', exist_ok=True)
+
+
+def baixar(url, path):
+    """O parser lê HTML em cache; sem o arquivo ele produzia 0 linhas. Baixa quando falta."""
+    if os.path.exists(path):
+        return
+    r = requests.get(url, headers={'User-Agent': 'LupaMarica/1.0 (coleta publica; contato: https://lupamarica.com)'}, timeout=40)
+    r.raise_for_status()
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write(r.text)
+
 
 headers = [
     "secretaria_ou_orgao", "sigla", "titular_como_aparece", "cargo",
@@ -19,6 +33,7 @@ records = []
 url_sec = "https://www.marica.rj.gov.br/secretarias/"
 path_sec = "dados/cache/prefeitura/marica_gov_secretarias.html"
 
+baixar(url_sec, path_sec)
 if os.path.exists(path_sec):
     soup = BeautifulSoup(open(path_sec, encoding='utf-8').read(), 'html.parser')
     content = soup.find('div', class_='entry-content') or soup.body
@@ -75,6 +90,7 @@ if os.path.exists(path_sec):
 url_org = "https://www.marica.rj.gov.br/orgaos/"
 path_org = "dados/cache/prefeitura/marica_gov_orgaos.html"
 
+baixar(url_org, path_org)
 if os.path.exists(path_org):
     soup = BeautifulSoup(open(path_org, encoding='utf-8').read(), 'html.parser')
     content = soup.find('div', class_='entry-content') or soup.body
