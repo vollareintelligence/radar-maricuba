@@ -98,20 +98,29 @@ def main() -> int:
     for entrada in COLETA:
         script, csvs = entrada[0], entrada[1]
         provisorios = entrada[2] if len(entrada) > 2 else []
-        codigo = rodar(script)
-        restaurar(provisorios)   # arquivos que o script grava só provisoriamente
-        if codigo != 0:
-            print(f'ERRO em {script}: mantendo os dados anteriores de {", ".join(csvs)}.')
+        for tentativa in (1, 2):
+            codigo = rodar(script)
+            restaurar(provisorios)   # arquivos que o script grava só provisoriamente
+            motivo = None
+            if codigo != 0:
+                motivo = f'ERRO em {script}'
+            else:
+                for n in csvs:
+                    a, d = antes.get(n, 0), linhas(BRUTOS / n)
+                    print(f'{n}: {a} -> {d} linhas')
+                    if a and d < a * (1 - ENCOLHE_MAX):
+                        motivo = f'RECUSADO: {n} encolheu mais de {ENCOLHE_MAX:.0%} ({a} -> {d})'
+                        break
+            if motivo is None:
+                break
+            print(motivo)
             restaurar(csvs)
+            if tentativa == 1:
+                print('Nova tentativa em 90 s (queda de conexão costuma ser passageira)...', flush=True)
+                time.sleep(90)
+        else:
+            print(f'Mantendo os dados anteriores de {", ".join(csvs)}.')
             falhas.append(script)
-            continue
-        for n in csvs:
-            a, d = antes.get(n, 0), linhas(BRUTOS / n)
-            print(f'{n}: {a} -> {d} linhas')
-            if a and d < a * (1 - ENCOLHE_MAX):
-                print(f'RECUSADO: {n} encolheu mais de {ENCOLHE_MAX:.0%} ({a} -> {d}).')
-                restaurar([n])
-                falhas.append(n)
 
     if len(falhas) == len(COLETA):
         print('Nenhum coletor funcionou. Nada a publicar.'); restaurar_tudo(); return 1
