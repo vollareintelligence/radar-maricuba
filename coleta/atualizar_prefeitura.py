@@ -6,8 +6,8 @@ Roda NO PC (o portal é acessado de lá; ver README). Passos:
   3. recusa um CSV que encolheu mais de 5% (portal fora do ar / mudou de formato) e restaura o anterior
   4. consolida, gera site/dados.js e roda a porta de qualidade; se falhar, restaura tudo
 
-Fora do escopo (ainda manual: dependem de arquivos baixados à mão ou de link com hash que muda
-todo mês): folha, contratos, fiscais de contratos, obras e tabela de diárias.
+Fora do escopo (ainda manual): contratos, fiscais de contratos, obras e tabela de diárias.
+A folha descobre os links mensais no catálogo de dados abertos.
 Uso:  py coleta/atualizar_prefeitura.py
 Não faz commit nem push.
 """
@@ -35,6 +35,7 @@ COLETA = [
     ('prefeitura/coletar_licitacoes_sancoes.py', ['licitacoes.csv', 'sancoes.csv']),
     ('prefeitura/coletar_licitacoes_resultados.py', ['licitacoes_resultados.csv']),
     ('prefeitura/coletar_dispensas_inexigibilidades.py', ['dispensas_inexigibilidades.csv']),
+    ('prefeitura/coletar_folha.py', ['folha.csv']),
 ]
 POS = ['consolidar_prefeitura.py', 'consolidar_secretarias.py', 'consolidar_empresas.py',
        'consolidar_obras_mapa.py', 'build_dados.py', 'qualidade.py']
