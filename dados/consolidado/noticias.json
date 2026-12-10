@@ -1,16 +1,16 @@
 {
- "coletadoEm": "2026-12-09T04:56:16Z",
+ "coletadoEm": "2026-12-10T01:02:32Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 53,
+ "total": 51,
  "itens": [
   {
    "id": "160fe05e11",
    "titulo": "Vereadora pede rede de esgoto e de água para rua do Parque Nanci, em Maricá - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUlBBR01TeVlvSmdod3l3eVJSYUR1VzhReWR3WXh3SHBydm5ISEVha05YVW51NmczeW5Fd0RTb1BhUHlYVXVJdjU5UXpWcFZ4M0Iwbk13akNtQW5XeUJOaV81YmpSTHgwRTU4Sy1VZlVVckozVWRtNDI1NFdsTDlwZER6bjNoT19EM2FV?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://maricainfo.com/bairros/vereadora-pede-rede-esgoto-agua-parque-nanci-marica/",
    "data": "2026-11-26",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
@@ -22,7 +22,7 @@
    "id": "837c8b26ce",
    "titulo": "Maricá intensifica obras de pavimentação e drenagem no Jardim Atlântico Leste, em Itaipuaçu - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2xwaHhKN1l1dlU4T3M4dWdqdnprVG9OQ0o3ellpakhvNy1wZEdQZnE0RWVmRkt6TVRzbFRhaFNJdmM3dWg5X3g3dkhHa19YeG94TUx6N05Fb0g4TnFYb2lmai15YzlDV0dRQmtrdUtxdHkzSjJUdnNsNDdJVHVtM0E3VFlHSW1RVzlKZkZ3V3lKeXpfTG1hQ1JhRXMtYXZXSFlYM016YnZ6UklrSHdkbGM2OG9DZE05ZGZlUDRLcGtMNW04VlFZ?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-intensifica-obras-de-pavimentacao-e-drenagem-no-jardim-atlantico-leste-em-itaipuacu/",
+   "linkOriginal": null,
    "data": "2026-10-29",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -67,22 +67,10 @@
    ]
   },
   {
-   "id": "798f15a00a",
-   "titulo": "Quaquá reforça meta de concluir pavimentação de todas as ruas de Maricá até 2028: “maior pacote de obras da história” - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbFhnUnRNSXBGaFZfOUs2NGJwTG9BMzNVWnMwWGtjbUh2UEg4RTlKa1ZwbjRpMG9XVHl3XzlrN3lqSnM1RGp5MmtQSmJSTnJEM25TWFJDdUcwRjQ2R2NJSDBZR3hpMld4T1p5V1RCcnZsM2ZaZmxvLTdCcU9ieWl3VklzRDB1N21tdjZWQTZlYks4WWx3MFN4VDQzb3AwYjJfWnd2LV9TVktsenBKc0hHN1FoRVRNM3U4bkpPck93bVkyNXVNMndRMU4xWUw4ZExWZkdjSEdsODJQR0Np?oc=5",
-   "linkOriginal": "https://maricainfo.com/obras/quaqua-reforca-meta-de-concluir-pavimentacao-de-todas-as-ruas-de-marica-ate-2028-maior-pacote-de-obras-da-historia/",
-   "data": "2026-10-06",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "asfalto"
-   ]
-  },
-  {
    "id": "116f685832",
    "titulo": "Maricá avança no saneamento com nova rede de esgoto em Santa Paula - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLWliNElPSzJYa2RZREN4c18tQzZTYzhHTjhpalRKUEJHN2V3Mm1aYXVlNkFjR3VERnpmcldpc3ZqZW5DRHFYS3RfSDN6WDA0ZUstZlZ4MmpmTFJvUHNJSmFGZFczVUNFdzlBRFhNYTZBWmZTdlpsdWZ3eVg0azZqUFQzQ29BajZHVGx3a05kaVVNSnU1ZTRsNDEtbnVfQUxKN1dPMGZkOA?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-avanca-no-saneamento-com-nova-rede-de-esgoto-em-santa-paula/",
+   "linkOriginal": null,
    "data": "2026-09-02",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -94,7 +82,7 @@
    "id": "9f4618d3a1",
    "titulo": "Maricá, cidade dormitório já era; vem aí Plaza Shopping, MARAEY e Hotel - News",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2pWTDNuX0VqRFlZMFhsY0J5MFBJblpsdkZIVHVuN3ZENUNtejd4QXI3al96WXZRQzdzd3JiX2xWd0JYQm16ZF95NjNGZU9CdXNGYVNjUE5CTVU0RG9kOFhrekU2MGRxWXBfOE11aEswdm1iT1hYd1lpNHpYQzdOYTJ1NzZncDdBb0lxbHBtRmJpSE82N1Rvdk5NemFmTkpPNmdsaE1OTmloUGhGbG5aLXhPN2Q3anZ1TGhITFB3VXdUTUpP?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.gbnews.com.br/single-post/maric%C3%A1-cidade-dormit%C3%B3rio-j%C3%A1-era-vem-a%C3%AD-plaza-shopping-maraey-e-hotel",
    "data": "2026-08-18",
    "veiculo": "News",
    "dominioVeiculo": "https://www.gbnews.com.br",
@@ -106,7 +94,7 @@
    "id": "612ab5b684",
    "titulo": "Maricá anuncia hotel de 25 andares projetado por Niemeyer - Poder360",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONzdmTXFYeXlwS2RiSGYzZ0tsZU9rd0dXWW0yVHo5eE9ucDRqM09KVWpuTVczeGU2d2pNYWpaTjA5RVltQXV2c0NOU25yX29lUVlVa09Fek9IbVRITklRWnBvcm5kZmdVLUl5bXd1NFo4Uzg1NTE2WlZ3Qm9qaTBFMTFpUjIwZWl0cjlwTG1OTUUwVXdzYy1sR0ozSE9SSEtO?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.poder360.com.br/poder-brasil/marica-anuncia-hotel-de-25-andares-projetado-por-niemeyer/",
    "data": "2026-08-14",
    "veiculo": "Poder360",
    "dominioVeiculo": "https://www.poder360.com.br",
@@ -154,7 +142,7 @@
    "id": "9e918058d0",
    "titulo": "“Veja e creia”: Quaquá mostra obras do MARAEY e anuncia novas contratações - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzRjazVjV3JzeUg0eUVxTGtTY0x5TExaZkhuYU96ZUMyVmRYc1BaZFRES3NMaFBFQnJHQkk3T0wtTnRHdUxoSjBpMlE0dzBFT2ZQZ2U0NEFTN3h1VmREOEZHOTVTZGs1SURjQ1l2NmxfNURfNzdUdkhveEdPQ2hLb2w1T0MwSWpza291bjhQRV9ROVc1ZUNybHcyS2hueHJMOE9VdExPaWl5U2w2MjNzaV8zUTQ?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/veja-e-creia-quaqua-mostra-obras-do-maraey-e-anuncia-novas-contratacoes/",
    "data": "2026-08-03",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
@@ -280,18 +268,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "asfalto"
-   ]
-  },
-  {
-   "id": "e427044c64",
-   "titulo": "Maricá anuncia projeto do hotel N13 – Niemeyer 13 na orla da Barra de Maricá - Mercado e Eventos",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXdZbFdOSDV2UmJ4aUE4Mm8tR2NHTmZFRmltN2ZLT1ZpcktwSk9hcjNDb2JvWm9tV3NSTmZ6V2s3Y2xRN05oMGNaOXdsUEVzakREUU9DbFZGdzdVYUptY1ItRXpTZlJOZ19QMVJuMWZqZTk0R2h6MnpJTjRqYnFSWTF6dUpFZmdneWJLYVNROEQ4MzFYZkY1bDE0ZkFJaUNTSXlKRS1CVVRSYk9ac2ExcjdERE5ScGRfN3BSTDZ6NA?oc=5",
-   "linkOriginal": "https://www.mercadoeeventos.com.br/hotelaria-2/marica-anuncia-projeto-do-hotel-n13-niemeyer-13-na-orla-da-barra-de-marica/",
-   "data": "2026-02-04",
-   "veiculo": "Mercado e Eventos",
-   "dominioVeiculo": "https://www.mercadoeeventos.com.br",
-   "temas": [
-    "hoteis"
    ]
   },
   {
@@ -454,7 +430,7 @@
    "id": "e802711db7",
    "titulo": "Hotel Maricá: Codemar avança com obra do novo hotel que terá 166 apartamentos; confira! - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVk9xeEFpRjFpWUZhN0otZHY0Nmt4cnFMNkhPUnlBY050RzZsNjY0QlQ5LWc1UTI3V1o4Si1pMTVEa3lNTVBpWEc0aEtWZHdJVm5VTmFITk40T3p4dE1BV01fQko1MXZxbXExSk1BS2JubVh4VUFWTlVTdElaZS1Fam5McC1ZWmhLZHNJb0U2cDFqQmJ1MWxzaFo1al9hZ3NrOUhpLXMxQjNVNUxldjRmQmpFYWtvWVdnLXJLeC16emZ4N1Mtanc?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/hotel-marica-codemar-avanca-com-obra-do-novo-hotel-que-tera-166-apartamentos-confira/",
    "data": "2025-07-07",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",

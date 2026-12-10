@@ -1,15 +1,31 @@
 {
-  "verificadoEm": "2026-12-09 01:55 BRT",
+  "verificadoEm": "2026-12-09 22:01 BRT",
   "verificadoData": "2026-12-09",
   "noticias": {
     "ok": true,
     "codigo": 0,
-    "resumo": "NOTICIAS: 53 itens; falhas: 0",
+    "resumo": "NOTICIAS: 51 itens; falhas: 0",
     "erro": ""
   },
   "fontes": {
-    "prefeitura_transparencia": {
-      "url": "https://transparencia.marica.rj.gov.br/dados-abertos",
+    "prefeitura_dados_abertos": {
+      "url": "https://transparencia.marica.rj.gov.br/governo-digital/dados-abertos/links-e-arquivos",
+      "ok": true,
+      "status": 200
+    },
+    "prefeitura_despesas": {
+      "url": "https://transparencia.marica.rj.gov.br/e-cidade/despesas/padrao",
+      "ok": true,
+      "status": 200
+    },
+    "prefeitura_servidores": {
+      "url": "https://transparencia.marica.rj.gov.br/e-cidade/servidores",
+      "ok": false,
+      "status": 404,
+      "erro": "HTTP 404"
+    },
+    "prefeitura_sancoes": {
+      "url": "https://transparencia.marica.rj.gov.br/sancoes-administrativas",
       "ok": false,
       "status": 404,
       "erro": "HTTP 404"
