@@ -28,7 +28,16 @@ if ($ok -eq 0) {
   exit 1
 }
 
-git add dados site/dados.js
+# Mapa 3D (site/terreno): refaz os pontos das obras paralisadas. Opcional: se falhar, o resto publica.
+$node = (Get-Command node -ErrorAction SilentlyContinue).Source
+if (-not $node -and (Test-Path 'C:\Program Files\nodejs\node.exe')) { $node = 'C:\Program Files\nodejs\node.exe' }
+if ($node) {
+  Log '>>> terreno 3D'
+  & $node coleta\terreno\montar_historia.mjs *>&1 | ForEach-Object { Log $_ }
+  if ($LASTEXITCODE -ne 0) { Log 'FALHA: terreno 3D (versao anterior mantida)'; git checkout -q -- site/terreno 2>&1 | Out-Null }
+} else { Log 'terreno 3D: node nao encontrado, pulado' }
+
+git add dados site/dados.js site/terreno/places/marica-rj/story.json
 git diff --cached --quiet
 if ($LASTEXITCODE -eq 0) { Log 'sem mudancas; nada a publicar'; exit 0 }
 
