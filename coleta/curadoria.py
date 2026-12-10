@@ -43,7 +43,8 @@ def host(url):
 
 def main():
     cmd, ids = (sys.argv[1] if len(sys.argv) > 1 else 'pendentes'), sys.argv[2:]
-    cand = {i['id']: i for i in ler('noticias.json', {'itens': []})['itens']}
+    # candidatas = Google News + site oficial da Câmara (coletado no PC por buscar_camara_noticias.py)
+    cand = {i['id']: i for nome in ('noticias.json', 'noticias_camara.json') for i in ler(nome, {'itens': []})['itens']}
     imp = ler('imprensa.json', {'itens': []})
     cur = ler('curadoria.json', {'descartadas': []})
     aprov = {i['id'] for i in imp['itens']}

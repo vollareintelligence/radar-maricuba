@@ -54,6 +54,12 @@ if _os.path.exists(_NOT):
     _ids = {i['id'] for i in PR.get('itens', [])}
     ok(all(set(i.get('temas', [])) <= _ids for i in _n.get('itens', [])), 'noticias: tema que nao e id de promessa')
     ok(not _n.get('falhas'), 'noticias: coleta com consulta sem resposta')
+_NC = _os.path.join(_os.path.dirname(__file__), '..', 'dados', 'consolidado', 'noticias_camara.json')
+if _os.path.exists(_NC):
+    _c = _json.load(open(_NC, encoding='utf-8'))
+    _ids2 = {i['id'] for i in PR.get('itens', [])}
+    ok(all(i.get('link', '').startswith('https://marica.rj.leg.br/') and i.get('data') and i.get('temas') and set(i['temas']) <= _ids2 for i in _c.get('itens', [])), 'noticias_camara: item sem link do site da Camara, data ou tema valido')
+    ok(_c.get('total', 0) == len(_c.get('itens', [])), 'noticias_camara: total nao bate com itens')
 ok(all(n.get('link','').startswith('https://') and n.get('data') and n.get('veiculo') for i in PR.get('itens', []) for n in i.get('imprensa', [])), 'imprensa: item aprovado sem link https, data ou veiculo')
 PL = D.get('placar') or {}
 ok(bool(PL.get('meses')), 'placar: sem mes fechado')
