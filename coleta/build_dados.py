@@ -32,7 +32,7 @@ PROM = json.load(open(C / 'promessas.json', encoding='utf-8')) if (C / 'promessa
 IMP = json.load(open(C / 'imprensa.json', encoding='utf-8')) if (C / 'imprensa.json').exists() else {'itens': []}
 if PROM:  # só entra no card o que o Mestre Theo aprovou
     for _i in PROM['itens']:
-        _i['imprensa'] = sorted([{k: n[k] for k in ('titulo', 'veiculo', 'data', 'link', 'linkOriginal')} for n in IMP['itens'] if _i['id'] in n['temas']], key=lambda n: n['data'], reverse=True)
+        _i['imprensa'] = sorted([{**{k: n[k] for k in ('titulo', 'veiculo', 'data', 'link', 'linkOriginal')}, 'auto': bool(n.get('auto'))} for n in IMP['itens'] if _i['id'] in n['temas']], key=lambda n: n['data'], reverse=True)
 PLACAR = json.load(open(C / 'placar.json', encoding='utf-8')) if (C / 'placar.json').exists() else None
 PMAPA = json.load(open(C / 'problemas_mapa.json', encoding='utf-8')) if (C / 'problemas_mapa.json').exists() else []
 if PREF and (C / 'obras_mapa.json').exists():
