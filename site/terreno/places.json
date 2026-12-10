@@ -1,0 +1,14 @@
+{
+  "defaultId": "marica-rj",
+  "places": [
+    {
+      "id": "marica-rj",
+      "title": "Maricá, RJ",
+      "halfKm": 17,
+      "lat": -22.92,
+      "lon": -42.853,
+      "maxElev": 1,
+      "hasPreview": false
+    }
+  ]
+}
