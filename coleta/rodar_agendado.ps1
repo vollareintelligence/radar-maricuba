@@ -17,7 +17,7 @@ if ($LASTEXITCODE -ne 0) { Log 'FALHA: git pull'; exit 1 }
 
 # Camara, Prefeitura e noticias do site da Camara sao independentes: se uma falhar, a outra ainda publica.
 $ok = 0
-foreach ($alvo in 'atualizar_camara.py', 'atualizar_prefeitura.py', 'buscar_camara_noticias.py') {
+foreach ($alvo in 'atualizar_camara.py', 'atualizar_prefeitura.py', 'buscar_camara_noticias.py', 'baixar_sancoes_federais.py', 'cruzar_sancoes.py') {
   Log ">>> $alvo"
   & .\.venv\Scripts\python.exe -u "coleta\$alvo" *>&1 | ForEach-Object { Log $_ }
   if ($LASTEXITCODE -eq 0) { $ok++ } else { Log "FALHA: $alvo (dados anteriores mantidos)" }

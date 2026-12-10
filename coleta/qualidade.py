@@ -68,6 +68,13 @@ if _os.path.exists(_IND):
     ok('INDÍCIOS' in _ji.get('natureza', ''), 'indicios: falta o aviso de natureza (indicio, nao conclusao)')
     ok(all(_ji.get(k, {}).get('regra') for k in ('dispensas', 'fracionamento', 'concentracao', 'vereadores')), 'indicios: indicador sem regra escrita')
     ok(all(v.get('fonte', '').startswith('https://') and v.get('confere') is not None for v in _ji.get('verificacoes', [])), 'indicios: verificacao sem fonte ou resultado')
+_SAN = _os.path.join(_os.path.dirname(__file__), '..', 'dados', 'consolidado', 'sancoes_cruzamento.json')
+if _os.path.exists(_SAN):
+    _st = open(_SAN, encoding='utf-8').read()
+    _js = _json.loads(_st)
+    ok('NaN' not in _st and 'INDÍCIOS' in _js.get('natureza', ''), 'sancoes_cruzamento: NaN ou falta o aviso de natureza')
+    ok(all(a.get('fonte', '').startswith('https://') and len(a.get('cnpj', '')) == 14 for a in _js.get('achados', [])), 'sancoes_cruzamento: achado sem fonte https ou CNPJ de 14 digitos')
+    ok(all('vincula_marica' in s for a in _js.get('achados', []) for s in a.get('sancoes', [])), 'sancoes_cruzamento: sancao sem classificacao de alcance')
 ok(all(n.get('link','').startswith('https://') and n.get('data') and n.get('veiculo') for i in PR.get('itens', []) for n in i.get('imprensa', [])), 'imprensa: item aprovado sem link https, data ou veiculo')
 PL = D.get('placar') or {}
 ok(bool(PL.get('meses')), 'placar: sem mes fechado')
