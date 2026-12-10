@@ -1,0 +1,825 @@
+{
+  "title": "Maricá, RJ",
+  "lat": -22.92,
+  "lon": -42.853,
+  "halfKm": 17,
+  "duration": 73.48,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "timelineYears": [
+    2016,
+    2026
+  ],
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/satelite_2016.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 64.88,
+      "file": "layers/historical/osm_modern.webp",
+      "fadeDur": 1.55
+    }
+  ],
+  "yearKeys": [
+    [
+      0,
+      2016
+    ],
+    [
+      55.11,
+      2026
+    ],
+    [
+      73.48,
+      2026
+    ]
+  ],
+  "explorePlaces": [
+    {
+      "year": "Paralisada:",
+      "name": "Implantação de pavimento intertravado…",
+      "caption": "Implantação de pavimento intertravado de… — Barroco",
+      "xKm": -13.8,
+      "zKm": 4.61,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Urbanzação e drenagem das ruas Ipê,…",
+      "caption": "Urbanzação e drenagem das ruas ipê, marajoara… — Itaocaia Valley",
+      "xKm": -11.42,
+      "zKm": 1.01,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Muro para cercamento do condomínio…",
+      "caption": "Muro para cercamento do condomínio minha casa… — Chácaras de Inoã",
+      "xKm": -10.16,
+      "zKm": 2.85,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Confecção de calçada, assentamento de…",
+      "caption": "Confecção de calçada, assentamento de blocos… — Jardim Atlântico Central",
+      "xKm": -9.99,
+      "zKm": 5.3,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Preparação de terreno público para…",
+      "caption": "Preparação de terreno público para… — Jardim Atlântico leste",
+      "xKm": -8.51,
+      "zKm": 3.99,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Preparação de base para pavimentação…",
+      "caption": "Preparação de base para pavimentação asfáltica — Inoã",
+      "xKm": -7.97,
+      "zKm": -0.82,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "CONSTRUÇÃO DA PRAÇA URBANISTA POR UM…",
+      "caption": "Construção da praça urbanista por um dia do… — INOA - SPAR",
+      "xKm": -7.88,
+      "zKm": -2.37,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Cercamento perimetral do depósito do…",
+      "caption": "Cercamento perimetral do depósito do núcleo… — Inoã",
+      "xKm": -7.25,
+      "zKm": -0.9,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Serviço de troca de solo e preparação…",
+      "caption": "Serviço de troca de solo e preparação de base… — Inoã",
+      "xKm": -7.01,
+      "zKm": -1.42,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de infraestrutura para…",
+      "caption": "Construção de infraestrutura para implantação… — Ponta Grossa",
+      "xKm": -0.14,
+      "zKm": -0.07,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de rede de drenagem e…",
+      "caption": "Construção de rede de drenagem e… — Centro",
+      "xKm": 2.52,
+      "zKm": 0.06,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de novo prédio da SOMAR…",
+      "caption": "Construção de novo prédio da somar (anexo… — Itapeba",
+      "xKm": 2.72,
+      "zKm": -2.32,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de praça",
+      "caption": "Construção de praça — Araçatiba",
+      "xKm": 2.95,
+      "zKm": 2.07,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de estrutura para…",
+      "caption": "Construção de estrutura para implantação da… — Caxito",
+      "xKm": 3.04,
+      "zKm": -2.38,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de infraestrutura para…",
+      "caption": "Construção de infraestrutura para implantação… — Centro",
+      "xKm": 3.23,
+      "zKm": 0.03,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de drenagem, preparação de…",
+      "caption": "Construção de drenagem, preparação de base,… — Centro",
+      "xKm": 3.77,
+      "zKm": -1.52,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Substituição de meios-fios e adequação…",
+      "caption": "Substituição de meios-fios e adequação de… — Centro",
+      "xKm": 3.77,
+      "zKm": 0.03,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Substituição de meio-fio e adequação de…",
+      "caption": "Substituição de meio-fio e adequação de… — Centro",
+      "xKm": 3.89,
+      "zKm": -0.08,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Cosntrução de muro de contenção",
+      "caption": "Cosntrução de muro de contenção — Centro",
+      "xKm": 3.91,
+      "zKm": -1.53,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Revitalização das gavetas mortuárias do…",
+      "caption": "Revitalização das gavetas mortuárias do… — Centro",
+      "xKm": 4.18,
+      "zKm": 0.44,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de rede de drenagem,…",
+      "caption": "Construção de rede de drenagem, colocação de… — Flamengo",
+      "xKm": 4.38,
+      "zKm": -0.31,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de muro de contenção",
+      "caption": "Construção de muro de contenção — Flamengo",
+      "xKm": 5.13,
+      "zKm": -1.56,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Obra de adequação de vias e realocação…",
+      "caption": "Obra de adequação de vias e realocação de… — Flamengo",
+      "xKm": 5.18,
+      "zKm": -1.62,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de rede de drenagem,…",
+      "caption": "Construção de rede de drenagem, colocação de… — Caxito",
+      "xKm": 5.2,
+      "zKm": -4.86,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de rede de drenagem e…",
+      "caption": "Construção de rede de drenagem e preparação… — Jacaroá",
+      "xKm": 6.08,
+      "zKm": 1.33,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de infraestrutura para…",
+      "caption": "Construção de infraestrutura para implantação… — Condado de Maricá",
+      "xKm": 6.1,
+      "zKm": -2.33,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Preparação de terreno público para…",
+      "caption": "Preparação de terreno público para… — Guaratiba",
+      "xKm": 7.6,
+      "zKm": 4.27,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de praça, banheiro e…",
+      "caption": "Construção de praça, banheiro e canteiros — Cordeirinho",
+      "xKm": 8.64,
+      "zKm": 3.98,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Revitalização do Campo do Silvado e seu…",
+      "caption": "Revitalização do campo do silvado e seu… — Lagarto",
+      "xKm": 9.06,
+      "zKm": -6.15,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de rede de drenagem,…",
+      "caption": "Construção de rede de drenagem, colocação de… — Balneário Bambuí",
+      "xKm": 10.74,
+      "zKm": 1.99,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de mureta e muro de…",
+      "caption": "Construção de mureta e muro de contenção,… — Pindobal",
+      "xKm": 10.98,
+      "zKm": -0.6,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Muro de vedação para unidade escolar…",
+      "caption": "Muro de vedação para unidade escolar jim tia… — Pindobal",
+      "xKm": 11.39,
+      "zKm": -0.65,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Construção de rede de drenagem,…",
+      "caption": "Construção de rede de drenagem, confecção de… — Espraiado",
+      "xKm": 13.97,
+      "zKm": -2.86,
+      "era": "2026",
+      "azim": 0
+    },
+    {
+      "year": "Paralisada:",
+      "name": "Cercamento perimetral de Núcleo…",
+      "caption": "Cercamento perimetral de núcleo operacional. — Espraiado",
+      "xKm": 14.3,
+      "zKm": -2.77,
+      "era": "2026",
+      "azim": 0
+    }
+  ],
+  "liveOverlayStart": 64.88,
+  "historicalEvents": [
+    {
+      "year": "Paralisada:",
+      "caption": "Implantação de pavimento intertravado de… — Barroco",
+      "xKm": -13.8,
+      "zKm": 4.61,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0,
+      "tStart": 8.08,
+      "tEnd": 11.9,
+      "panelYawDeg": 29
+    },
+    {
+      "year": "Paralisada:",
+      "caption": "Preparação de terreno público para… — Jardim Atlântico leste",
+      "xKm": -8.51,
+      "zKm": 3.99,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0,
+      "tStart": 18.5,
+      "tEnd": 22.32,
+      "panelYawDeg": 71
+    },
+    {
+      "year": "Paralisada:",
+      "caption": "Serviço de troca de solo e preparação de base… — Inoã",
+      "xKm": -7.01,
+      "zKm": -1.42,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0,
+      "tStart": 25.58,
+      "tEnd": 29.4,
+      "panelYawDeg": 175
+    },
+    {
+      "year": "Paralisada:",
+      "caption": "Construção de praça — Araçatiba",
+      "xKm": 2.95,
+      "zKm": 2.07,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0,
+      "tStart": 34.6,
+      "tEnd": 38.42,
+      "panelYawDeg": 281
+    },
+    {
+      "year": "Paralisada:",
+      "caption": "Substituição de meios-fios e adequação de… — Centro",
+      "xKm": 3.77,
+      "zKm": 0.03,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0,
+      "tStart": 39.62,
+      "tEnd": 43.44,
+      "panelYawDeg": 343
+    },
+    {
+      "year": "Paralisada:",
+      "caption": "Construção de rede de drenagem, colocação de… — Flamengo",
+      "xKm": 4.38,
+      "zKm": -0.31,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0,
+      "tStart": 44.64,
+      "tEnd": 48.46,
+      "panelYawDeg": 395
+    },
+    {
+      "year": "Paralisada:",
+      "caption": "Construção de rede de drenagem e preparação… — Jacaroá",
+      "xKm": 6.08,
+      "zKm": 1.33,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0,
+      "tStart": 49.66,
+      "tEnd": 53.48,
+      "panelYawDeg": 285
+    },
+    {
+      "year": "Paralisada:",
+      "caption": "Revitalização do campo do silvado e seu… — Lagarto",
+      "xKm": 9.06,
+      "zKm": -6.15,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0,
+      "tStart": 60.08,
+      "tEnd": 63.9,
+      "panelYawDeg": 187
+    }
+  ],
+  "flightPath": [
+    {
+      "t": 0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 34,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 1.36,
+      "fov": 33.5,
+      "hold": false
+    },
+    {
+      "t": 2.4,
+      "elevDeg": 85,
+      "azimDeg": 0,
+      "dist": 30.2,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 1.36,
+      "fov": 33.4,
+      "hold": false
+    },
+    {
+      "t": 4.27,
+      "elevDeg": 52,
+      "azimDeg": 0,
+      "dist": 15.6,
+      "lxKm": 0,
+      "ly": 0.06,
+      "lzKm": -1.02,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 5.93,
+      "elevDeg": 48,
+      "azimDeg": 14,
+      "dist": 13.8,
+      "lxKm": 2.72,
+      "ly": 0.07,
+      "lzKm": -3.06,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 8,
+      "elevDeg": 26,
+      "azimDeg": 22,
+      "dist": 4.9,
+      "lxKm": -13.8,
+      "ly": 0.24,
+      "lzKm": 4.61,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 11.55,
+      "elevDeg": 25.5,
+      "azimDeg": 36,
+      "dist": 4.8,
+      "lxKm": -13.8,
+      "ly": 0.24,
+      "lzKm": 4.61,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 13.15,
+      "elevDeg": 86,
+      "azimDeg": 53.6,
+      "dist": 17.6,
+      "lxKm": -3.094,
+      "ly": 0,
+      "lzKm": -2.38,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 15.28,
+      "elevDeg": 86,
+      "azimDeg": 67.9,
+      "dist": 17.6,
+      "lxKm": 2.618,
+      "ly": 0,
+      "lzKm": -1.666,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 16.88,
+      "elevDeg": 48,
+      "azimDeg": 74.6,
+      "dist": 10.2,
+      "lxKm": -2.946,
+      "ly": 0.12,
+      "lzKm": 1.162,
+      "fov": 31.8,
+      "hold": false
+    },
+    {
+      "t": 18.42,
+      "elevDeg": 26,
+      "azimDeg": 78,
+      "dist": 4.9,
+      "lxKm": -8.51,
+      "ly": 0.24,
+      "lzKm": 3.99,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 21.97,
+      "elevDeg": 25.5,
+      "azimDeg": 64,
+      "dist": 4.8,
+      "lxKm": -8.51,
+      "ly": 0.24,
+      "lzKm": 3.99,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 23.64,
+      "elevDeg": 24,
+      "azimDeg": 121.2,
+      "dist": 6.4,
+      "lxKm": -5.924,
+      "ly": 0.18,
+      "lzKm": 0.52,
+      "fov": 31.4,
+      "hold": false
+    },
+    {
+      "t": 25.5,
+      "elevDeg": 26,
+      "azimDeg": 168,
+      "dist": 4.9,
+      "lxKm": -7.01,
+      "ly": 0.24,
+      "lzKm": -1.42,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 29.05,
+      "elevDeg": 25.5,
+      "azimDeg": 182,
+      "dist": 4.8,
+      "lxKm": -7.01,
+      "ly": 0.24,
+      "lzKm": -1.42,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 30.58,
+      "elevDeg": 54,
+      "azimDeg": 219.1,
+      "dist": 14.8,
+      "lxKm": 3.06,
+      "ly": 0.06,
+      "lzKm": 3.74,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 32.65,
+      "elevDeg": 50,
+      "azimDeg": 260.4,
+      "dist": 14.2,
+      "lxKm": -3.74,
+      "ly": 0.06,
+      "lzKm": 2.72,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 34.52,
+      "elevDeg": 26,
+      "azimDeg": 288,
+      "dist": 4.9,
+      "lxKm": 2.95,
+      "ly": 0.24,
+      "lzKm": 2.07,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 38.07,
+      "elevDeg": 25.5,
+      "azimDeg": 274,
+      "dist": 4.8,
+      "lxKm": 2.95,
+      "ly": 0.24,
+      "lzKm": 2.07,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 39.54,
+      "elevDeg": 26,
+      "azimDeg": 336,
+      "dist": 4.9,
+      "lxKm": 3.77,
+      "ly": 0.24,
+      "lzKm": 0.03,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 43.09,
+      "elevDeg": 25.5,
+      "azimDeg": 350,
+      "dist": 4.8,
+      "lxKm": 3.77,
+      "ly": 0.24,
+      "lzKm": 0.03,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 44.56,
+      "elevDeg": 26,
+      "azimDeg": 402,
+      "dist": 4.9,
+      "lxKm": 4.38,
+      "ly": 0.24,
+      "lzKm": -0.31,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 48.11,
+      "elevDeg": 25.5,
+      "azimDeg": 388,
+      "dist": 4.8,
+      "lxKm": 4.38,
+      "ly": 0.24,
+      "lzKm": -0.31,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 49.58,
+      "elevDeg": 26,
+      "azimDeg": 278,
+      "dist": 4.9,
+      "lxKm": 6.08,
+      "ly": 0.24,
+      "lzKm": 1.33,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 53.13,
+      "elevDeg": 25.5,
+      "azimDeg": 292,
+      "dist": 4.8,
+      "lxKm": 6.08,
+      "ly": 0.24,
+      "lzKm": 1.33,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 54.73,
+      "elevDeg": 86,
+      "azimDeg": 250.8,
+      "dist": 17.6,
+      "lxKm": -2.38,
+      "ly": 0,
+      "lzKm": 2.142,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 56.86,
+      "elevDeg": 86,
+      "azimDeg": 217.5,
+      "dist": 17.6,
+      "lxKm": 2.142,
+      "ly": 0,
+      "lzKm": -2.142,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 58.46,
+      "elevDeg": 48,
+      "azimDeg": 201.8,
+      "dist": 10.2,
+      "lxKm": 5.601,
+      "ly": 0.12,
+      "lzKm": -4.146,
+      "fov": 31.8,
+      "hold": false
+    },
+    {
+      "t": 60,
+      "elevDeg": 26,
+      "azimDeg": 194,
+      "dist": 4.9,
+      "lxKm": 9.06,
+      "ly": 0.24,
+      "lzKm": -6.15,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 63.55,
+      "elevDeg": 25.5,
+      "azimDeg": 180,
+      "dist": 4.8,
+      "lxKm": 9.06,
+      "ly": 0.24,
+      "lzKm": -6.15,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 65.22,
+      "elevDeg": 52,
+      "azimDeg": 273.6,
+      "dist": 14.6,
+      "lxKm": -1.7,
+      "ly": 0.06,
+      "lzKm": 1.7,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 67.15,
+      "elevDeg": 58,
+      "azimDeg": 360,
+      "dist": 16.4,
+      "lxKm": 0,
+      "ly": 0.05,
+      "lzKm": 0,
+      "fov": 32.6,
+      "hold": false
+    },
+    {
+      "t": 69.28,
+      "elevDeg": 87,
+      "azimDeg": 360,
+      "dist": 29.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 1.36,
+      "fov": 33.4,
+      "hold": false
+    },
+    {
+      "t": 71.48,
+      "elevDeg": 89.4,
+      "azimDeg": 360,
+      "dist": 32,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 1.36,
+      "fov": 33.5,
+      "hold": true
+    },
+    {
+      "t": 73.48,
+      "elevDeg": 89.4,
+      "azimDeg": 360,
+      "dist": 32,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 1.36,
+      "fov": 33.5,
+      "hold": true
+    }
+  ]
+}
