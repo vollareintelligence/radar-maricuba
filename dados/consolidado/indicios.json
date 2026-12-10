@@ -1,0 +1,766 @@
+{
+ "geradoEm": "2026-12-10",
+ "natureza": "INDÍCIOS A VERIFICAR NA FONTE PRIMÁRIA. Não são conclusão de irregularidade.",
+ "dispensas": {
+  "regra": "Contratações diretas (dispensa e inexigibilidade, Lei 14.133/2021) publicadas pela Prefeitura. Dispensa emergencial = art. 75, VIII. Atos com valor acima de R$ 1 bilhão ou abaixo de R$ 1 saem das somas e vão para \"valores_atipicos\" (a esclarecer; pode ser erro de digitação ou valor real).",
+  "por_ano": {
+   "2025": {
+    "atos": 289,
+    "valor": 392494299.02,
+    "emergenciais_atos": 8,
+    "emergenciais_valor": 334375813.98,
+    "inexigibilidade_atos": 177,
+    "inexigibilidade_valor": 28499111.47
+   },
+   "2026": {
+    "atos": 511,
+    "valor": 1182389646.88,
+    "emergenciais_atos": 37,
+    "emergenciais_valor": 121236562.82,
+    "inexigibilidade_atos": 290,
+    "inexigibilidade_valor": 407138409.81
+   }
+  },
+  "por_fundamento": [
+   {
+    "fundamento": "Art. 75, IX",
+    "atos": 42,
+    "valor": 554505630.12
+   },
+   {
+    "fundamento": "Art. 75, VIII",
+    "atos": 45,
+    "valor": 455612376.8
+   },
+   {
+    "fundamento": "Art. 74, caput",
+    "atos": 118,
+    "valor": 365275473.28
+   },
+   {
+    "fundamento": "Art. 75, V",
+    "atos": 3,
+    "valor": 72886011.16
+   },
+   {
+    "fundamento": "Art. 75, XV",
+    "atos": 5,
+    "valor": 42187232.22
+   },
+   {
+    "fundamento": "Art. 74, I",
+    "atos": 22,
+    "valor": 21258587.81
+   },
+   {
+    "fundamento": "Art. 74, V",
+    "atos": 52,
+    "valor": 19113256.53
+   },
+   {
+    "fundamento": "Art. 74, II",
+    "atos": 167,
+    "valor": 10682531.0
+   },
+   {
+    "fundamento": "Art. 74, IV",
+    "atos": 18,
+    "valor": 10378131.49
+   },
+   {
+    "fundamento": "Lei 11.947/2009, Art. 14, § 1º",
+    "atos": 3,
+    "valor": 6291338.6
+   }
+  ],
+  "emergenciais_maiores": [
+   {
+    "ano": 2025,
+    "numero": 58,
+    "orgao": "MRJ-PREFEITURA MUNICIPAL DE MARICA",
+    "valor": 280671150.26,
+    "objeto": "Contratação Emergencial de Organização Social (OS), qualificada no Município de Maricá, para a gestão, operacionalização e execução integrada das ações e serviços de saúde nas redes de Atenção Primári",
+    "fonte": "https://pncp.gov.br/app/editais/compras/29131075000193/2025/9"
+   },
+   {
+    "ano": 2026,
+    "numero": 2,
+    "orgao": "ERJ-AUTARQUIA DE SERVIÇOS DE OBRAS DE MARICÁ",
+    "valor": 33881107.34,
+    "objeto": "Contratação emergencial de serviço de usinagem, transporte e aplicação de Concreto Betuminoso Usinado a Quente (CBUQ) no município de Maricá.",
+    "fonte": "https://pncp.gov.br/app/editais/compras/32356680000177/2026/2"
+   },
+   {
+    "ano": 2026,
+    "numero": 3,
+    "orgao": "ERJ-AUTARQUIA DE SERVIÇOS DE OBRAS DE MARICÁ",
+    "valor": 32116141.64,
+    "objeto": "Contratação emergencial de empresa especializada para transporte e fornecimento de cimento asfáltico de petróleo – CAP 30/45",
+    "fonte": "https://pncp.gov.br/app/editais/compras/32356680000177/2026/3"
+   },
+   {
+    "ano": 2025,
+    "numero": 61,
+    "orgao": "MRJ-PREFEITURA MUNICIPAL DE MARICA",
+    "valor": 30152016.0,
+    "objeto": "Contratação emergencial de empresa especializada na prestação do serviço de Locação de Ônibus para atender as necessidades desta Secretaria, nos termos da tabela abaixo, conforme condições e exigência",
+    "fonte": "https://pncp.gov.br/app/editais/compras/29131075000193/2025/52"
+   },
+   {
+    "ano": 2026,
+    "numero": 1,
+    "orgao": "MRJ-PREFEITURA MUNICIPAL DE MARICA",
+    "valor": 30152016.0,
+    "objeto": "Contratação de empresa especializada na prestação de serviço de locação de ônibus escolar, com motorista, monitores e combustível.",
+    "fonte": "https://pncp.gov.br/app/editais/compras/29131075000193/2026/1"
+   }
+  ],
+  "valores_atipicos": [
+   {
+    "ano": 2025,
+    "numero": 276,
+    "valor": 3079068168.08,
+    "fundamento": "Art. 74, III, e",
+    "objeto": "Prestação de serviços jurídicos especializados em demandas judiciais e administrativas na defesa dos interesses do município de Maricá",
+    "fonte": "https://pncp.gov.br/app/editais/compras/29131075000193/2025/268"
+   }
+  ],
+  "valores_zerados": 27,
+  "sem_contratado": {
+   "atos": 828,
+   "total": 828,
+   "nota": "A lista de contratações diretas não informa QUEM foi contratado. Sem isso não dá para somar por fornecedor, que é o teste certo de fracionamento."
+  }
+ },
+ "fracionamento": {
+  "regra": "Mesmo órgão, mesmo ano e objeto parecido (5 primeiras palavras relevantes), com 3+ dispensas do art. 75, II, cada uma abaixo do limite e a soma acima dele. A lei manda somar objetos de mesma natureza no exercício (TCU, Licitações e Contratos). Padrão a verificar: objetos parecidos no texto nem sempre são da mesma natureza.",
+  "limites": {
+   "2025": 62725.59,
+   "2026": 65492.11
+  },
+  "total_grupos": 0,
+  "maiores": []
+ },
+ "concentracao": {
+  "regra": "Contratos assinados em 2025-2026 com valor maior que zero, sem entidades públicas e sem valor atípico. Valor é o CONTRATADO (muitas vezes plurianual), não o pago.",
+  "contratos": 1819,
+  "valor_total": 7854101669.35,
+  "fornecedores": 1132,
+  "participacao_top5": 0.321,
+  "participacao_top10": 0.4395,
+  "hhi": 278.8,
+  "top10": [
+   {
+    "contratado": "CEMPES CENTRO DE MEDIC E PROJ ESPECIAIS",
+    "contratos": 2,
+    "valor": 635406480.26,
+    "participacao": 0.0809
+   },
+   {
+    "contratado": "INSTITUTO JURIDICO P E CIDADANIA E SAUDE",
+    "contratos": 6,
+    "valor": 568290676.76,
+    "participacao": 0.0724
+   },
+   {
+    "contratado": "FUNDACAO EDUCACIONAL SEVERINO SOMBRA",
+    "contratos": 6,
+    "valor": 481008870.66,
+    "participacao": 0.0612
+   },
+   {
+    "contratado": "CONSORCIO SANEANDO MARICA",
+    "contratos": 1,
+    "valor": 466983293.72,
+    "participacao": 0.0595
+   },
+   {
+    "contratado": "UNIAO NORTE FLU ENG E COMERCIO LTDA",
+    "contratos": 5,
+    "valor": 369532286.09,
+    "participacao": 0.047
+   },
+   {
+    "contratado": "INICIATIVAS E DES. IMOB. - IDB BR LTDA",
+    "contratos": 1,
+    "valor": 360000000.0,
+    "participacao": 0.0458
+   },
+   {
+    "contratado": "MRC ENTRETENIMENTO PROMOCOES E EVENTOS L",
+    "contratos": 4,
+    "valor": 183604338.4,
+    "participacao": 0.0234
+   },
+   {
+    "contratado": "ARQUITETURA URB OSCAR NIEMEYER S/C LTDA",
+    "contratos": 2,
+    "valor": 140336888.0,
+    "participacao": 0.0179
+   },
+   {
+    "contratado": "VIACAO NOSSA SENHORA DO AMPARO LTDA",
+    "contratos": 1,
+    "valor": 133780906.42,
+    "participacao": 0.017
+   },
+   {
+    "contratado": "CONSTRUTORA ESQUADRO LTDA",
+    "contratos": 2,
+    "valor": 113036169.1,
+    "participacao": 0.0144
+   }
+  ],
+  "valores_atipicos": [
+   {
+    "ano": 2023,
+    "contratado": "FUNDACAO ESTATAL DE SAUDE DE MARICA",
+    "valor": 1234454386.87,
+    "objeto": "I.\\TA CONTRATUALIZAÇÃO DO GERENCIAMENTO E DA EXECUÇÃO DOS SERVIÇOS DE ATENÇÃO PRIMÁRIA À SAÚDE (APS) PRESTADOS NOS PONTOS DE ATENÇÃO À SAÚDE DISCRIMINADOS NO PL",
+    "fonte": "https://transparencia.marica.rj.gov.br/e-cidade/contratos/padrao"
+   },
+   {
+    "ano": 2023,
+    "contratado": "PREFEITURA MUNICIPAL DE MARICA",
+    "valor": 1234454386.87,
+    "objeto": "CONTRATO DE GESTÃO COM VISTAS À AMPLIAÇÃO DA AUTONOMIA ADMINISTRATIVA, ORÇAMENTÁRIA E FINANCEIRA DA CONTRATADA, EM CONTRAPARTIDA AO ATINGIMENTO DE METAS DE DESE",
+    "fonte": "https://transparencia.marica.rj.gov.br/e-cidade/contratos/padrao"
+   },
+   {
+    "ano": 2025,
+    "contratado": "JO CONSTRUTORA E EMPREENDIMENTOS IMOBILI",
+    "valor": 2900000000.0,
+    "objeto": "CONTRATO PARA PRESTAÇÃO DE SERVIÇO DE MANUTENÇÃO PREVENTIVA, CORRETIVA E DE ADEQUAÇÕES DA SEDE DA SANEMAR E ESTAÇÕES DE TRATAMENTO DE ESGOTO (ETE?S)",
+    "fonte": "https://transparencia.marica.rj.gov.br/e-cidade/contratos/padrao"
+   }
+  ],
+  "aviso": "A base não traz aditivos: valor_atualizado é igual a valor_inicial em todos os contratos, então o limite de 25% de acréscimos NÃO pôde ser testado."
+ },
+ "vereadores": {
+  "regra": "Proposições de 2025-2026 (sem justificativas de ausência), por autor. \"Fiscalização\" = requerimento de informação, de CPI, de impeachment, de audiência, ou requerimento que pede informações/documentos, convocação de secretário, auditoria ou fiscalização. \"Indicação\" = pedido de obra/serviço ao Executivo. \"Honraria\" = moção de aplausos, título, honra ao mérito.",
+  "periodo": "dados SICAM disponíveis: 2025 e 2026",
+  "total_proposicoes": 6887,
+  "por_classe": {
+   "fiscalizacao": 23,
+   "indicacao": 5302,
+   "honraria": 801,
+   "projeto": 581,
+   "outros": 180
+  },
+  "fiscalizacao_por_autor": {
+   "Netuno": 16,
+   "Chiquinho": 4,
+   "Kelly Bernardos": 2,
+   "Igor Corrêa": 1
+  },
+  "vereadores_com_fiscalizacao": 4,
+  "vereadores_total": 33,
+  "por_vereador": [
+   {
+    "vereador": "Netuno",
+    "em_exercicio": true,
+    "total": 469,
+    "fiscalizacao": 16,
+    "indicacao": 269,
+    "honraria": 32,
+    "projeto": 76,
+    "outros": 76
+   },
+   {
+    "vereador": "Chiquinho",
+    "em_exercicio": true,
+    "total": 299,
+    "fiscalizacao": 4,
+    "indicacao": 252,
+    "honraria": 20,
+    "projeto": 23,
+    "outros": 0
+   },
+   {
+    "vereador": "Kelly Bernardos",
+    "em_exercicio": true,
+    "total": 386,
+    "fiscalizacao": 2,
+    "indicacao": 290,
+    "honraria": 41,
+    "projeto": 51,
+    "outros": 2
+   },
+   {
+    "vereador": "Igor Corrêa",
+    "em_exercicio": true,
+    "total": 185,
+    "fiscalizacao": 1,
+    "indicacao": 121,
+    "honraria": 35,
+    "projeto": 18,
+    "outros": 10
+   },
+   {
+    "vereador": "Robson Dutra",
+    "em_exercicio": false,
+    "total": 497,
+    "fiscalizacao": 0,
+    "indicacao": 394,
+    "honraria": 53,
+    "projeto": 47,
+    "outros": 3
+   },
+   {
+    "vereador": "Aldair Nunes Elias",
+    "em_exercicio": true,
+    "total": 372,
+    "fiscalizacao": 0,
+    "indicacao": 282,
+    "honraria": 67,
+    "projeto": 18,
+    "outros": 5
+   },
+   {
+    "vereador": "Chris Corrêa",
+    "em_exercicio": true,
+    "total": 366,
+    "fiscalizacao": 0,
+    "indicacao": 292,
+    "honraria": 38,
+    "projeto": 35,
+    "outros": 1
+   },
+   {
+    "vereador": "Adriana Costa",
+    "em_exercicio": true,
+    "total": 356,
+    "fiscalizacao": 0,
+    "indicacao": 262,
+    "honraria": 54,
+    "projeto": 40,
+    "outros": 0
+   },
+   {
+    "vereador": "Felipe Paiva de Oliveira",
+    "em_exercicio": true,
+    "total": 337,
+    "fiscalizacao": 0,
+    "indicacao": 277,
+    "honraria": 26,
+    "projeto": 31,
+    "outros": 3
+   },
+   {
+    "vereador": "Andrea Cunha",
+    "em_exercicio": true,
+    "total": 331,
+    "fiscalizacao": 0,
+    "indicacao": 214,
+    "honraria": 57,
+    "projeto": 55,
+    "outros": 5
+   },
+   {
+    "vereador": "Frank Costa",
+    "em_exercicio": true,
+    "total": 322,
+    "fiscalizacao": 0,
+    "indicacao": 260,
+    "honraria": 42,
+    "projeto": 12,
+    "outros": 8
+   },
+   {
+    "vereador": "Deil Machado",
+    "em_exercicio": true,
+    "total": 317,
+    "fiscalizacao": 0,
+    "indicacao": 285,
+    "honraria": 24,
+    "projeto": 8,
+    "outros": 0
+   },
+   {
+    "vereador": "Dr. Felipe Auni",
+    "em_exercicio": false,
+    "total": 306,
+    "fiscalizacao": 0,
+    "indicacao": 236,
+    "honraria": 26,
+    "projeto": 23,
+    "outros": 21
+   },
+   {
+    "vereador": "Tatai",
+    "em_exercicio": true,
+    "total": 291,
+    "fiscalizacao": 0,
+    "indicacao": 250,
+    "honraria": 29,
+    "projeto": 12,
+    "outros": 0
+   },
+   {
+    "vereador": "Adelso Pereira",
+    "em_exercicio": true,
+    "total": 277,
+    "fiscalizacao": 0,
+    "indicacao": 194,
+    "honraria": 50,
+    "projeto": 25,
+    "outros": 8
+   },
+   {
+    "vereador": "Fabricinho",
+    "em_exercicio": false,
+    "total": 271,
+    "fiscalizacao": 0,
+    "indicacao": 215,
+    "honraria": 31,
+    "projeto": 25,
+    "outros": 0
+   },
+   {
+    "vereador": "Rita Rocha",
+    "em_exercicio": true,
+    "total": 266,
+    "fiscalizacao": 0,
+    "indicacao": 217,
+    "honraria": 38,
+    "projeto": 4,
+    "outros": 7
+   },
+   {
+    "vereador": "Hadesh",
+    "em_exercicio": true,
+    "total": 262,
+    "fiscalizacao": 0,
+    "indicacao": 160,
+    "honraria": 41,
+    "projeto": 38,
+    "outros": 23
+   },
+   {
+    "vereador": "Bubute",
+    "em_exercicio": true,
+    "total": 236,
+    "fiscalizacao": 0,
+    "indicacao": 230,
+    "honraria": 4,
+    "projeto": 1,
+    "outros": 1
+   },
+   {
+    "vereador": "Thiago Fonseca",
+    "em_exercicio": true,
+    "total": 231,
+    "fiscalizacao": 0,
+    "indicacao": 210,
+    "honraria": 17,
+    "projeto": 4,
+    "outros": 0
+   },
+   {
+    "vereador": "Marquinho da Juventude",
+    "em_exercicio": false,
+    "total": 158,
+    "fiscalizacao": 0,
+    "indicacao": 127,
+    "honraria": 19,
+    "projeto": 7,
+    "outros": 5
+   },
+   {
+    "vereador": "Julio Carolino",
+    "em_exercicio": false,
+    "total": 107,
+    "fiscalizacao": 0,
+    "indicacao": 69,
+    "honraria": 22,
+    "projeto": 16,
+    "outros": 0
+   },
+   {
+    "vereador": "Rony Peterson",
+    "em_exercicio": true,
+    "total": 79,
+    "fiscalizacao": 0,
+    "indicacao": 65,
+    "honraria": 8,
+    "projeto": 6,
+    "outros": 0
+   },
+   {
+    "vereador": "Marcinho da Construção",
+    "em_exercicio": true,
+    "total": 67,
+    "fiscalizacao": 0,
+    "indicacao": 63,
+    "honraria": 1,
+    "projeto": 1,
+    "outros": 2
+   },
+   {
+    "vereador": "Marcus Bambam",
+    "em_exercicio": true,
+    "total": 53,
+    "fiscalizacao": 0,
+    "indicacao": 40,
+    "honraria": 13,
+    "projeto": 0,
+    "outros": 0
+   },
+   {
+    "vereador": "LUCIANO RANGEL JUNIOR",
+    "em_exercicio": true,
+    "total": 37,
+    "fiscalizacao": 0,
+    "indicacao": 26,
+    "honraria": 10,
+    "projeto": 1,
+    "outros": 0
+   },
+   {
+    "vereador": "Dr. Richard",
+    "em_exercicio": false,
+    "total": 9,
+    "fiscalizacao": 0,
+    "indicacao": 2,
+    "honraria": 3,
+    "projeto": 4,
+    "outros": 0
+   },
+   {
+    "vereador": "André Casquinha",
+    "em_exercicio": false,
+    "total": 0,
+    "fiscalizacao": 0,
+    "indicacao": 0,
+    "honraria": 0,
+    "projeto": 0,
+    "outros": 0
+   },
+   {
+    "vereador": "Danilo Santos",
+    "em_exercicio": false,
+    "total": 0,
+    "fiscalizacao": 0,
+    "indicacao": 0,
+    "honraria": 0,
+    "projeto": 0,
+    "outros": 0
+   },
+   {
+    "vereador": "Filipe Bittencourt",
+    "em_exercicio": false,
+    "total": 0,
+    "fiscalizacao": 0,
+    "indicacao": 0,
+    "honraria": 0,
+    "projeto": 0,
+    "outros": 0
+   },
+   {
+    "vereador": "Helter Ferreira",
+    "em_exercicio": false,
+    "total": 0,
+    "fiscalizacao": 0,
+    "indicacao": 0,
+    "honraria": 0,
+    "projeto": 0,
+    "outros": 0
+   },
+   {
+    "vereador": "Jorge Castor",
+    "em_exercicio": false,
+    "total": 0,
+    "fiscalizacao": 0,
+    "indicacao": 0,
+    "honraria": 0,
+    "projeto": 0,
+    "outros": 0
+   },
+   {
+    "vereador": "RobGol",
+    "em_exercicio": false,
+    "total": 0,
+    "fiscalizacao": 0,
+    "indicacao": 0,
+    "honraria": 0,
+    "projeto": 0,
+    "outros": 0
+   }
+  ],
+  "itens_fiscalizacao": [
+   {
+    "tipo": "Requerimento",
+    "data": "30/11/2026",
+    "autor": "Chiquinho",
+    "ementa": "REQUER A CONVOCAÇÃO DO SECRETÁRIO MUNICIPAL DE TURISMO, COMÉRCIO, INDÚSTRIA E MERCADO INTERNO PARA PRESTAR ESCLARECIMENTOS ACERCA DO CONTRATO Nº 454/2026, REFERENTE À CONTRATAÇÃO DE SHOWS PIROTÉCNICOS (FOGOS DE ARTIFÍCIO",
+    "fonte": "https://marica.sicam.app/areapublica/processo/3543-2026"
+   },
+   {
+    "tipo": "Requerimento de instauração de CPI",
+    "data": "06/04/2026",
+    "autor": "Chiquinho",
+    "ementa": "REQUER A CRIAÇÃO DE COMISSÃO PARLAMENTAR DE INQUÉRITO (CPI) COM A FINALIDADE DE INVESTIGAR POSSÍVEIS IRREGULARIDADES NA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NO MUNICÍPIO DE MARICÁ, ESPECIALMENTE RELACIONADAS A EMPRESA CEMPES -",
+    "fonte": "https://marica.sicam.app/areapublica/processo/740-2026"
+   },
+   {
+    "tipo": "Requerimento de Informação",
+    "data": "21/10/2025",
+    "autor": "Chiquinho",
+    "ementa": "Requer informações ao Poder Executivo Municipal sobre o Termo de Colaboração nº 21/2023, celebrado com a Pessoa Jurídica Viva Rio, solicitando cópia integral do processo administrativo nº 13510/2022 e esclarecimentos ace",
+    "fonte": "https://marica.sicam.app/areapublica/processo/3659-2025"
+   },
+   {
+    "tipo": "Requerimento de Informação",
+    "data": "18/06/2025",
+    "autor": "Chiquinho",
+    "ementa": "REQUER PEDIDO DE INFORMAÇÕES DE PRESTAÇÕES DE CONTAS DO CONTRATO JUNTO A ORGANIZAÇÃO SOCIAL CEMPES - CENTRO DE MEDICINA E PROJETOS ESPECIAIS",
+    "fonte": "https://marica.sicam.app/areapublica/processo/1979-2025"
+   },
+   {
+    "tipo": "Requerimento",
+    "data": "13/11/2026",
+    "autor": "Igor Corrêa",
+    "ementa": "Requer a mesa Diretora informações sobre a execução orçamentária e financeira da Câmara e providências para apuração e devolução integral das sobras disponíveis do exercício de 2026 ao Tesouro municipal.",
+    "fonte": "https://marica.sicam.app/areapublica/processo/3347-2026"
+   },
+   {
+    "tipo": "Requerimento Audiência",
+    "data": "08/05/2025",
+    "autor": "Kelly Bernardos",
+    "ementa": "REQUERIMENTO DE AUDIÊNCIA PÚBLICA PARA TRATAR DO ASSUNTO: IMPLANTAÇÃO DO PROTOCOLO GUILHERME LIMA - DIVULGAÇÃO DE MEDIDAS EFETIVAS NO COMBATE AO RACISMO",
+    "fonte": "https://marica.sicam.app/areapublica/processo/1303-2025"
+   },
+   {
+    "tipo": "Requerimento Audiência",
+    "data": "09/04/2025",
+    "autor": "Kelly Bernardos",
+    "ementa": "REQUERIMENTO DE AUDIÊNCIA PÚBLICA PARA TRATAR DO ASSUNTO: Maricá contra o racismo e o bullying.",
+    "fonte": "https://marica.sicam.app/areapublica/processo/967-2025"
+   },
+   {
+    "tipo": "Requerimento Audiência",
+    "data": "25/11/2026",
+    "autor": "Netuno",
+    "ementa": "Requer a realização de Audiência Pública para discutir a precariedade, a descontinuidade e as reiteradas interrupções no abastecimento de água no Município de Maricá, bem como a qualidade dos serviços prestados pela conc",
+    "fonte": "https://marica.sicam.app/areapublica/processo/3488-2026"
+   },
+   {
+    "tipo": "Requerimento de instauração de CPI",
+    "data": "19/11/2026",
+    "autor": "Netuno",
+    "ementa": "Requer a criação de Comissão Parlamentar de Inquérito – CPI, destinada a investigar possíveis irregularidades, omissões administrativas, deficiências estruturais e assistenciais relacionadas aos óbitos fetais, casos de n",
+    "fonte": "https://marica.sicam.app/areapublica/processo/3414-2026"
+   },
+   {
+    "tipo": "Requerimento de instauração de CPI",
+    "data": "19/11/2026",
+    "autor": "Netuno",
+    "ementa": "REQUER A INSTITUIÇÃO DE COMISSÃO PARLAMENTAR DE INQUÉRITO – CPI, COM A FINALIDADE DE APURAR A AQUISIÇÃO, CONTRATAÇÃO, PAGAMENTO, RECEBIMENTO, ARMAZENAMENTO, DISTRIBUIÇÃO, SUBSTITUIÇÃO E EVENTUAL DESCARTE DE MATERIAIS ESC",
+    "fonte": "https://marica.sicam.app/areapublica/processo/3413-2026"
+   },
+   {
+    "tipo": "Requerimento",
+    "data": "09/11/2026",
+    "autor": "Netuno",
+    "ementa": "Requer informações sobre investimentos, contratos, obras, planejamento e execução orçamentária relacionados à drenagem urbana, saneamento básico e prevenção de enchentes no Município de Maricá.",
+    "fonte": "https://marica.sicam.app/areapublica/processo/3255-2026"
+   },
+   {
+    "tipo": "Requerimento Audiência",
+    "data": "17/09/2026",
+    "autor": "Netuno",
+    "ementa": "REQUER A REALIZAÇÃO DE AUDIÊNCIA PÚBLICA COM REPRESENTANTES DO EMPREENDIMENTO MARAEY, PARA APRESENTAÇÃO E ESCLARECIMENTOS À POPULAÇÃO DE MARICÁ ACERCA DO PROJETO. A SER REALIZADA NO DIA 15/10/2026 ÀS 15:00 HORAS",
+    "fonte": "https://marica.sicam.app/areapublica/processo/2626-2026"
+   },
+   {
+    "tipo": "Requerimento de instauração de CPI",
+    "data": "24/08/2026",
+    "autor": "Netuno",
+    "ementa": "REQUER A INSTAURAÇÃO DE COMISSÃO PARLAMENTAR DE INQUÉRITO – CPI, DESTINADA A APURAR POSSÍVEIS IRREGULARIDADES NA EXECUÇÃO, CONTROLE, FISCALIZAÇÃO E MOVIMENTAÇÃO DOS RECURSOS PÚBLICOS DESTINADOS AO PROGRAMA MUMBUCÃO, INCL",
+    "fonte": "https://marica.sicam.app/areapublica/processo/2354-2026"
+   },
+   {
+    "tipo": "Requerimento Audiência",
+    "data": "21/08/2026",
+    "autor": "Netuno",
+    "ementa": "Requer a realização de Audiência Pública para debater a situação, a continuidade dos serviços e as mudanças administrativas e assistenciais relacionadas ao Núcleo de Ostomizados de Maricá – NOM, bem como a política munic",
+    "fonte": "https://marica.sicam.app/areapublica/processo/2350-2026"
+   },
+   {
+    "tipo": "Requerimento de Informação",
+    "data": "16/07/2026",
+    "autor": "Netuno",
+    "ementa": "Solicita informações e cópia integral dos contratos de locação de equipamentos destinados ao Centro de Hemodiálise do Hospital Municipal Dr. Ernesto Che Guevara.",
+    "fonte": "https://marica.sicam.app/areapublica/processo/1960-2026"
+   },
+   {
+    "tipo": "Requerimento",
+    "data": "05/03/2026",
+    "autor": "Netuno",
+    "ementa": "REQUER A criação de uma Comissão permanente, destinada à fiscalização e acompanhamento dos contratos administrativos e processos licitatórios celebrados no âmbito da Administração Pública Municipal.",
+    "fonte": "https://marica.sicam.app/areapublica/processo/310-2026"
+   },
+   {
+    "tipo": "Requerimento Audiência",
+    "data": "24/02/2026",
+    "autor": "Netuno",
+    "ementa": "Dispõe sobre a realização de Audiência Pública, em caráter de urgência, no âmbito da Câmara Municipal de Maricá, a ser realizada no dia 12/03/2026 às 15:00 horas, para debater e propor medidas de fortalecimento da rede d",
+    "fonte": "https://marica.sicam.app/areapublica/processo/182-2026"
+   },
+   {
+    "tipo": "Requerimento Audiência",
+    "data": "11/12/2025",
+    "autor": "Netuno",
+    "ementa": "REQUERIMENTO DE AUDIÊNCIA PÚBLICA PARA TRATAR DA FALTA DE ABASTECIMENTO DE ÁGUA E COBRANÇAS INDEVIDAS PELA CONCESSIONÁRIA ÁGUAS DO RIO.",
+    "fonte": "https://marica.sicam.app/areapublica/processo/4493-2025"
+   },
+   {
+    "tipo": "Requerimento de Informação",
+    "data": "09/06/2025",
+    "autor": "Netuno",
+    "ementa": "Requer informações ao Poder Executivo Municipal e à Secretaria Municipal de Saúde acerca da não convocação dos aprovados no Processo Seletivo Público FEMAR 2, da legalidade das contratações realizadas com a Organização S",
+    "fonte": "https://marica.sicam.app/areapublica/processo/1834-2025"
+   },
+   {
+    "tipo": "Requerimento Audiência",
+    "data": "14/05/2025",
+    "autor": "Netuno",
+    "ementa": "SOLICITAÇÃO DE REALIZAÇÃO DE AUDIÊNCIA PÚBLICA NO DIA 26/05/2025 às 15:00 horas SOBRE O ENFRENTAMENTO DA VIOLÊNCIA SEXUAL CONTRA CRIANÇAS E ADOLESCENTES NO MARICÁ",
+    "fonte": "https://marica.sicam.app/areapublica/processo/1417-2025"
+   },
+   {
+    "tipo": "Requerimento de Informação",
+    "data": "29/04/2025",
+    "autor": "Netuno",
+    "ementa": "REQUER PEDIDO DE INFORMAÇÕES SOBRE A COMPANHIA DE SANEAMENTO DE MARICÁ - SANEMAR",
+    "fonte": "https://marica.sicam.app/areapublica/processo/1150-2025"
+   },
+   {
+    "tipo": "Requerimento Audiência",
+    "data": "26/02/2025",
+    "autor": "Netuno",
+    "ementa": "REQUERIMENTO DE AUDIÊNCIA PÚBLICA PARA TRATAR DA FALTA DE ABASTECIMENTO DE ÁGUA E COBRANÇAS INDEVIDAS PELA CONCESSIONÁRIA ÁGUAS DO RIO.",
+    "fonte": "https://marica.sicam.app/areapublica/processo/392-2025"
+   },
+   {
+    "tipo": "Requerimento de Impeachment",
+    "data": "14/01/2025",
+    "autor": "Netuno",
+    "ementa": "REQUER QUE SEJA RECEBIDA POR ESTA CASA DE LEIS DENÚNCIA POR INFRAÇÃO POLÍTICO-ADMINISTRATIVA PRATICADA PELO PREFEITO WASHINGTON LUIZ CARDOSO SIQUEIRA",
+    "fonte": "https://marica.sicam.app/areapublica/processo/36-2025"
+   }
+  ],
+  "aviso": "Contagem de proposições não mede qualidade nem resultado; a base não informa se CPIs e requerimentos foram aprovados ou respondidos."
+ },
+ "verificacoes": [
+  {
+   "item": "Dispensa/inexigibilidade nº 276/2025, serviços jurídicos (art. 74, III, e)",
+   "valor_na_base_lupa": 3079068168.08,
+   "valor_na_fonte": 3079068168.08,
+   "confere": true,
+   "fonte": "https://pncp.gov.br/api/consulta/v1/orgaos/29131075000193/compras/2025/268",
+   "verificado_em": "2026-12-10",
+   "leitura": "O valor é o que a Prefeitura publicou no PNCP (estimado e homologado). Não é erro da Lupa. Falta esclarecer se é erro de digitação da Prefeitura ou o valor real."
+  }
+ ]
+}
