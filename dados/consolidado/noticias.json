@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-10T01:02:32Z",
+ "coletadoEm": "2026-12-10T08:56:46Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 51,
+ "total": 50,
  "itens": [
   {
    "id": "160fe05e11",
@@ -22,7 +22,7 @@
    "id": "837c8b26ce",
    "titulo": "Maricá intensifica obras de pavimentação e drenagem no Jardim Atlântico Leste, em Itaipuaçu - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2xwaHhKN1l1dlU4T3M4dWdqdnprVG9OQ0o3ellpakhvNy1wZEdQZnE0RWVmRkt6TVRzbFRhaFNJdmM3dWg5X3g3dkhHa19YeG94TUx6N05Fb0g4TnFYb2lmai15YzlDV0dRQmtrdUtxdHkzSjJUdnNsNDdJVHVtM0E3VFlHSW1RVzlKZkZ3V3lKeXpfTG1hQ1JhRXMtYXZXSFlYM016YnZ6UklrSHdkbGM2OG9DZE05ZGZlUDRLcGtMNW04VlFZ?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-intensifica-obras-de-pavimentacao-e-drenagem-no-jardim-atlantico-leste-em-itaipuacu/",
    "data": "2026-10-29",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -70,7 +70,7 @@
    "id": "116f685832",
    "titulo": "Maricá avança no saneamento com nova rede de esgoto em Santa Paula - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLWliNElPSzJYa2RZREN4c18tQzZTYzhHTjhpalRKUEJHN2V3Mm1aYXVlNkFjR3VERnpmcldpc3ZqZW5DRHFYS3RfSDN6WDA0ZUstZlZ4MmpmTFJvUHNJSmFGZFczVUNFdzlBRFhNYTZBWmZTdlpsdWZ3eVg0azZqUFQzQ29BajZHVGx3a05kaVVNSnU1ZTRsNDEtbnVfQUxKN1dPMGZkOA?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-avanca-no-saneamento-com-nova-rede-de-esgoto-em-santa-paula/",
    "data": "2026-09-02",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -148,18 +148,6 @@
    "dominioVeiculo": "https://maricainfo.com",
    "temas": [
     "hoteis"
-   ]
-  },
-  {
-   "id": "661dcaa669",
-   "titulo": "Maricá investe R$ 13,6 milhões em saneamento básico para o 4º distrito de Itaipuaçu - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcUVXc2hpMEFnMkpQSGJic0xuT3NyRWM5dG1IUnBZbTFQaU96Q2pqN2VRWnRCYUpETV9Kclg2Nlo4WURlcUZCQkJpVEQxZHJCSmw4akhpeUZoR29tMFZHOWhqM3hhQUtqaUIwVG1lcE16QUNzYzZ6Q1pZOGhDOVpWUG1xb1FfeUxvNURwbm56dy1jS0JGa0p2c0IyVGxhdC10akxSMkQ3dzgtc3ZuOWFHMkdBRl84aExZaWlpbDFRckw0M0l1WjF1TQ?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/sanemar-recebe-r-136-milhoes-para-construir-estacoes-de-tratamento-de-esgoto-em-marica/",
-   "data": "2026-07-14",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "esgoto"
    ]
   },
   {
@@ -451,13 +439,13 @@
    ]
   },
   {
-   "id": "1e23db2ae8",
-   "titulo": "Aeroporto de Maricá abre licitação para concessão de uso de novos hangares - Aeroflap",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1M1U0hqc2xybEpiTHVLODVETmdINWtrVzJ2eGhBbHJoWGZfbDdubjFLVi14Z0x1aGRISm8zdXdJMW1lOUdyenIxSmVteVNVeFJUMnotaGktZnU3XzhvZ202QzUyZWduMU9iTzd2T0F5R2hjbGt2Z2VsX05LRmZCNTgtNGpWZnpSZnN6LU1FQ2xBQjZlcVVzcVBtYzFnZTJpSHdZVS1R?oc=5",
-   "linkOriginal": "https://www.aeroflap.com.br/aeroporto-de-marica-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
+   "id": "6ee57c658e",
+   "titulo": "Com obras terminando, Aeroporto de Maricá-RJ abre licitação para concessão de uso de novos hangares - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlYtX0JlYldRSVZ6MmN5eGJUM29fQjhYVU40ZTdLMVhuMndpVklmTU5VRWQ0UGpjSW1Eakkya0RTTmk2MGhRN3hJem9CTGtHbjlZQ0JvSXV4dEZLUElkLXN0Nk5EOGxoRE9rdlVMSW5JLTR4dmtWUkpoMjBia19XYThYaE0yQllHVDMxWGRGVUhzMGQwVlgxQ3c2N3FTWVFWWUc4YTZ3eDBvNWhfX1RpbzVSdExxWmg1UlHSAboBQVVfeXFMT2ZWLV9CZWJXUUlWejJjeXhiVDNvX0I4WFVONGU3SzFYbjJ3aVZJZk1OVUVkNFBqY0ltRGpJMmtEU05pNjBoUTd4SXpvQkxrR245WUNCb0l1eHRGS1BJZC1zdDZORDhsaERPa3ZVTEluSS00eHZrVlJKaDIwYmtfV2E4WGhNMkJZR1QzMVhkRlVIczBkMFZYMUN3NjdxU1lRVllHOGE2d3gwbzVoX19UaW81UnRMcVpoNVJR?oc=5",
+   "linkOriginal": "https://aeroin.net/com-obras-terminando-aeroporto-de-marica-rj-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
    "data": "2025-06-20",
-   "veiculo": "Aeroflap",
-   "dominioVeiculo": "https://www.aeroflap.com.br",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
    "temas": [
     "aeroporto"
    ]

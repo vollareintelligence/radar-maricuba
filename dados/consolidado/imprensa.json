@@ -246,6 +246,30 @@
    "link": "https://www.marica.rj.gov.br/noticia/marica-avanca-com-asfalto-e-novas-calcadas-no-jardim-atlantico-leste-em-itaipuacu/",
    "linkOriginal": true,
    "auto": true
+  },
+  {
+   "id": "116f685832",
+   "titulo": "Maricá avança no saneamento com nova rede de esgoto em Santa Paula - Prefeitura de Maricá",
+   "veiculo": "Prefeitura de Maricá",
+   "data": "2026-09-02",
+   "temas": [
+    "esgoto"
+   ],
+   "link": "https://www.marica.rj.gov.br/noticia/marica-avanca-no-saneamento-com-nova-rede-de-esgoto-em-santa-paula/",
+   "linkOriginal": true,
+   "auto": true
+  },
+  {
+   "id": "837c8b26ce",
+   "titulo": "Maricá intensifica obras de pavimentação e drenagem no Jardim Atlântico Leste, em Itaipuaçu - Prefeitura de Maricá",
+   "veiculo": "Prefeitura de Maricá",
+   "data": "2026-10-29",
+   "temas": [
+    "asfalto"
+   ],
+   "link": "https://www.marica.rj.gov.br/noticia/marica-intensifica-obras-de-pavimentacao-e-drenagem-no-jardim-atlantico-leste-em-itaipuacu/",
+   "linkOriginal": true,
+   "auto": true
   }
  ]
 }
