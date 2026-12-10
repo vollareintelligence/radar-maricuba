@@ -78,7 +78,7 @@ def main():
             ini, fim = dt(ss.loc[r.Index, 'DATA INÍCIO SANÇÃO']), dt(ss.loc[r.Index, 'DATA FINAL SANÇÃO'])
             imped = any(t in str(cat).lower() for t in IMPEDITIVAS)
             contratos_na_vigencia = [
-                {'ano': int(x.ano), 'numero': x.numero, 'valor': float(x.valor_atualizado or 0)}
+                {'ano': int(x.ano), 'numero': x.numero, 'valor': 0.0 if pd.isna(x.valor_atualizado) else float(x.valor_atualizado)}
                 for x in g.itertuples()
                 if imped and ini and x.ini and ini <= x.ini and (fim is None or x.ini <= fim)]
             texto, vincula = alcance(str(cat), ss.loc[r.Index, 'ÓRGÃO SANCIONADOR'])
