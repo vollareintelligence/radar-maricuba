@@ -145,9 +145,13 @@ fisc_csv_path = 'dados/cache/prefeitura/contratos_ecidade_download.csv'
 if not os.path.exists(fisc_csv_path):
     # Download the 6,650 lines CSV from fiscais download endpoint
     try:
-        r_down = s.get('https://transparencia.marica.rj.gov.br/e-cidade/contratos/fiscais-de-contratos/padrao/download?download=csv', timeout=60)
-        with open(fisc_csv_path, 'wb') as f:
-            f.write(r_down.content)
+        r_down = s.get('https://transparencia.marica.rj.gov.br/e-cidade/contratos/fiscais-de-contratos/padrao/download?download=csv', timeout=120)
+        # só guarda resposta válida: CSV de verdade e com mais que o cabeçalho (senão o cache repete o vazio)
+        if r_down.status_code == 200 and 'csv' in r_down.headers.get('content-type', '').lower() and r_down.content.count(b'\n') > 1:
+            with open(fisc_csv_path, 'wb') as f:
+                f.write(r_down.content)
+        else:
+            print(f'Download de contratos do e-Cidade inválido (status {r_down.status_code}, {len(r_down.content)} bytes): não gravado.')
     except Exception as e:
         print("Error downloading fiscais CSV:", e)
 
