@@ -60,6 +60,14 @@ if _os.path.exists(_NC):
     _ids2 = {i['id'] for i in PR.get('itens', [])}
     ok(all(i.get('link', '').startswith('https://marica.rj.leg.br/') and i.get('data') and i.get('temas') and set(i['temas']) <= _ids2 for i in _c.get('itens', [])), 'noticias_camara: item sem link do site da Camara, data ou tema valido')
     ok(_c.get('total', 0) == len(_c.get('itens', [])), 'noticias_camara: total nao bate com itens')
+_IND = _os.path.join(_os.path.dirname(__file__), '..', 'dados', 'consolidado', 'indicios.json')
+if _os.path.exists(_IND):
+    _txt = open(_IND, encoding='utf-8').read()
+    _ji = _json.loads(_txt)
+    ok('NaN' not in _txt, 'indicios: valor NaN no arquivo')
+    ok('INDÍCIOS' in _ji.get('natureza', ''), 'indicios: falta o aviso de natureza (indicio, nao conclusao)')
+    ok(all(_ji.get(k, {}).get('regra') for k in ('dispensas', 'fracionamento', 'concentracao', 'vereadores')), 'indicios: indicador sem regra escrita')
+    ok(all(v.get('fonte', '').startswith('https://') and v.get('confere') is not None for v in _ji.get('verificacoes', [])), 'indicios: verificacao sem fonte ou resultado')
 ok(all(n.get('link','').startswith('https://') and n.get('data') and n.get('veiculo') for i in PR.get('itens', []) for n in i.get('imprensa', [])), 'imprensa: item aprovado sem link https, data ou veiculo')
 PL = D.get('placar') or {}
 ok(bool(PL.get('meses')), 'placar: sem mes fechado')
