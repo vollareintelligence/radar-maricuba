@@ -16,11 +16,11 @@ Gerado por `coleta/indicios.py` → `dados/consolidado/indicios.json`. Posição
 - A lista **não informa quem foi contratado** (0 de 828 atos). Impede o teste certo de fracionamento por fornecedor.
 
 ## 3. Fracionamento (art. 75, II)
-- Teste conservador (mesmo órgão, ano e objeto parecido, 3+ atos abaixo do limite somando acima dele): **0 grupos**. Com regra mais frouxa, 2 grupos de excesso pequeno (≈R$ 41 mil e R$ 56 mil). **Não há sinal robusto**, e o método é limitado pela falta do contratado.
+- Teste conservador (mesmo órgão, ano e objeto parecido, 3+ atos abaixo do limite somando acima dele): **0 grupos**. Com regra mais frouxa (3 palavras), 1 grupo: 3 dispensas de uniformes em 2026, soma R$ 106 mil, R$ 40,6 mil acima do limite. **Não há sinal robusto**, e o método é limitado pela falta do contratado.
 
 ## 4. Concentração de fornecedores (contratos 2025–2026, sem entes públicos)
 - 1.819 contratos, R$ 7,85 bi contratados (valor contratado, **não pago**), 1.132 fornecedores. Top 5 = 32%, top 10 = 44%, HHI 279 (baixo).
-- Maiores: CEMPES (8,1%), Instituto Jurídico P. e Cidadania e Saúde (7,2%), Fundação Educacional Severino Sombra (6,1%), Consórcio Saneando Maricá (6,0%). Em dois pedidos de CPI de 2026 o objeto cita a CEMPES e o Mumbucão.
+- Maiores: CEMPES (8,1%), Instituto Jurídico P. e Cidadania e Saúde (7,2%), Fundação Educacional Severino Sombra (6,1%), Consórcio Saneando Maricá (6,0%). Um pedido de CPI de 2026 (Chiquinho, PL) tem a CEMPES como alvo.
 - Limite: a base não traz aditivos (valor atualizado = valor inicial em todos). **O teste de 25% de acréscimo não pôde ser feito.**
 
 ## Próximos passos sugeridos
