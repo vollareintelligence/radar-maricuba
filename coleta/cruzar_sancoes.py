@@ -1,0 +1,106 @@
+"""Cruza os CNPJs contratados pela Prefeitura com as listas federais de punidas (CEIS e CNEP).
+
+Resultado = INDÍCIO A VERIFICAR, não irregularidade. Motivos:
+  - o alcance da sanção varia: inidoneidade vale para todos os entes; impedimento/suspensão
+    valem, em regra, só para o ente que sancionou (Lei 14.133, art. 156);
+  - multa (CNEP) não impede de contratar;
+  - o cadastro federal pode ter atraso.
+Só CNPJ (pessoa jurídica). CPF fica de fora de propósito (LGPD).
+
+Entrada: dados/brutos/prefeitura/contratos.csv e dados/cache/federal/{ceis,cnep}.csv
+Saída:   dados/consolidado/sancoes_cruzamento.json
+Uso:     python3 -I coleta/cruzar_sancoes.py
+"""
+import json
+import re
+import sys
+from datetime import date, datetime
+from pathlib import Path
+
+import pandas as pd
+
+RAIZ = Path(__file__).resolve().parent.parent
+FED = RAIZ / 'dados' / 'cache' / 'federal'
+SAIDA = RAIZ / 'dados' / 'consolidado' / 'sancoes_cruzamento.json'
+IMPEDITIVAS = ('inidoneidade', 'impedimento', 'suspens', 'proibi')  # categorias que podem impedir contratar
+
+
+def so_digitos(s):
+    return re.sub(r'\D', '', str(s or ''))
+
+
+def dt(s):
+    try:
+        return datetime.strptime(str(s).strip(), '%d/%m/%Y').date()
+    except ValueError:
+        return None
+
+
+def alcance(cat):
+    c = cat.lower()
+    if 'inidoneidade' in c:
+        return 'todos os entes (inidoneidade)'
+    if 'impedimento' in c or 'suspens' in c:
+        return 'em regra, só o ente que sancionou (a verificar)'
+    if 'proibi' in c:
+        return 'conforme decisão judicial (a verificar)'
+    return 'não impede contratar (ex.: multa)'
+
+
+def carregar():
+    partes = []
+    for nome in ('ceis', 'cnep'):
+        d = pd.read_csv(FED / f'{nome}.csv', sep=';', encoding='latin-1', dtype=str)
+        d['cnpj'] = d['CPF OU CNPJ DO SANCIONADO'].map(so_digitos)
+        partes.append(d[d.cnpj.str.len() == 14])
+    return pd.concat(partes, ignore_index=True)
+
+
+def main():
+    if not (FED / 'ceis.csv').exists() or not (FED / 'cnep.csv').exists():
+        print('ERRO: rode antes coleta/baixar_sancoes_federais.py', file=sys.stderr)
+        sys.exit(1)
+    s = carregar()
+    c = pd.read_csv(RAIZ / 'dados' / 'brutos' / 'prefeitura' / 'contratos.csv', low_memory=False)
+    c['cnpj'] = c.cpf_cnpj_como_exibido.map(so_digitos)
+    c = c[c.cnpj.str.len() == 14].copy()
+    c['ini'] = c.vigencia_inicio.map(dt)
+    achados = []
+    for cnpj, g in c.groupby('cnpj'):
+        ss = s[s.cnpj == cnpj]
+        if ss.empty:
+            continue
+        sancoes = []
+        for r in ss.itertuples():
+            cat = ss.loc[r.Index, 'CATEGORIA DA SANÇÃO']
+            ini, fim = dt(ss.loc[r.Index, 'DATA INÍCIO SANÇÃO']), dt(ss.loc[r.Index, 'DATA FINAL SANÇÃO'])
+            imped = any(t in str(cat).lower() for t in IMPEDITIVAS)
+            contratos_na_vigencia = [
+                {'ano': int(x.ano), 'numero': x.numero, 'valor': float(x.valor_atualizado or 0)}
+                for x in g.itertuples()
+                if imped and ini and x.ini and ini <= x.ini and (fim is None or x.ini <= fim)]
+            sancoes.append({'cadastro': ss.loc[r.Index, 'CADASTRO'], 'categoria': cat, 'alcance': alcance(str(cat)),
+                            'inicio': ss.loc[r.Index, 'DATA INÍCIO SANÇÃO'], 'fim': None if pd.isna(ss.loc[r.Index, 'DATA FINAL SANÇÃO']) else ss.loc[r.Index, 'DATA FINAL SANÇÃO'],
+                            'orgao_sancionador': ss.loc[r.Index, 'ÓRGÃO SANCIONADOR'], 'esfera': ss.loc[r.Index, 'ESFERA ÓRGÃO SANCIONADOR'], 'uf': None if pd.isna(ss.loc[r.Index, 'UF ÓRGÃO SANCIONADOR']) else ss.loc[r.Index, 'UF ÓRGÃO SANCIONADOR'],
+                            'contratos_assinados_durante_a_sancao': contratos_na_vigencia})
+        achados.append({'cnpj': cnpj, 'contratado': g.contratado.iloc[0], 'contratos': int(len(g)), 'valor_contratado': float(g.valor_atualizado.fillna(0).sum()),
+                        'sancoes': sancoes,
+                        'indicio_forte': any(x['contratos_assinados_durante_a_sancao'] for x in sancoes),
+                        'fonte': f'https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj={cnpj}'})
+    achados.sort(key=lambda a: (not a['indicio_forte'], -a['valor_contratado']))
+    saida = {
+        'geradoEm': date.today().isoformat(),
+        'natureza': 'INDÍCIOS A VERIFICAR NA FONTE PRIMÁRIA. Estar na lista não prova irregularidade: o alcance da sanção varia.',
+        'listas_federais_em': {n: (FED / f'{n}.data.txt').read_text(encoding='utf-8') if (FED / f'{n}.data.txt').exists() else None for n in ('ceis', 'cnep')},
+        'cnpjs_contratados': int(c.cnpj.nunique()),
+        'cnpjs_em_alguma_lista': len(achados),
+        'indicios_fortes': sum(a['indicio_forte'] for a in achados),
+        'regra': 'CNPJ contratado em contratos.csv que consta no CEIS/CNEP. "Indício forte" = o contrato começou dentro do período de uma sanção que pode impedir contratar (inidoneidade, impedimento, suspensão, proibição).',
+        'achados': achados,
+    }
+    SAIDA.write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding='utf-8')
+    print(f"SANCOES: {saida['cnpjs_contratados']} CNPJs contratados; {len(achados)} em alguma lista; {saida['indicios_fortes']} indícios fortes")
+
+
+if __name__ == '__main__':
+    main()
