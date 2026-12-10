@@ -82,11 +82,11 @@ def main():
                 for x in g.itertuples()
                 if imped and ini and x.ini and ini <= x.ini and (fim is None or x.ini <= fim)]
             texto, vincula = alcance(str(cat), ss.loc[r.Index, 'ÓRGÃO SANCIONADOR'])
-            sancoes.append({'cadastro': ss.loc[r.Index, 'CADASTRO'], 'categoria': cat, 'alcance': texto, 'vincula_marica': vincula,
-                            'inicio': ss.loc[r.Index, 'DATA INÍCIO SANÇÃO'], 'fim': None if pd.isna(ss.loc[r.Index, 'DATA FINAL SANÇÃO']) else ss.loc[r.Index, 'DATA FINAL SANÇÃO'],
-                            'orgao_sancionador': ss.loc[r.Index, 'ÓRGÃO SANCIONADOR'], 'esfera': ss.loc[r.Index, 'ESFERA ÓRGÃO SANCIONADOR'], 'uf': None if pd.isna(ss.loc[r.Index, 'UF ÓRGÃO SANCIONADOR']) else ss.loc[r.Index, 'UF ÓRGÃO SANCIONADOR'],
+            sancoes.append({'cadastro': ss.loc[r.Index, 'CADASTRO'], 'categoria': None if pd.isna(cat) else cat, 'alcance': texto, 'vincula_marica': vincula,
+                            'inicio': None if pd.isna(ss.loc[r.Index, 'DATA INÍCIO SANÇÃO']) else ss.loc[r.Index, 'DATA INÍCIO SANÇÃO'], 'fim': None if pd.isna(ss.loc[r.Index, 'DATA FINAL SANÇÃO']) else ss.loc[r.Index, 'DATA FINAL SANÇÃO'],
+                            'orgao_sancionador': None if pd.isna(ss.loc[r.Index, 'ÓRGÃO SANCIONADOR']) else ss.loc[r.Index, 'ÓRGÃO SANCIONADOR'], 'esfera': None if pd.isna(ss.loc[r.Index, 'ESFERA ÓRGÃO SANCIONADOR']) else ss.loc[r.Index, 'ESFERA ÓRGÃO SANCIONADOR'], 'uf': None if pd.isna(ss.loc[r.Index, 'UF ÓRGÃO SANCIONADOR']) else ss.loc[r.Index, 'UF ÓRGÃO SANCIONADOR'],
                             'contratos_assinados_durante_a_sancao': contratos_na_vigencia})
-        achados.append({'cnpj': cnpj, 'contratado': g.contratado.iloc[0], 'contratos': int(len(g)), 'valor_contratado': float(g.valor_atualizado.fillna(0).sum()),
+        achados.append({'cnpj': cnpj, 'contratado': None if pd.isna(g.contratado.iloc[0]) else g.contratado.iloc[0], 'contratos': int(len(g)), 'valor_contratado': float(g.valor_atualizado.fillna(0).sum()),
                         'sancoes': sancoes,
                         'indicio_forte': any(x['contratos_assinados_durante_a_sancao'] and x['vincula_marica'] == 'sim' for x in sancoes),
                         'alerta_outros_entes': any(x['contratos_assinados_durante_a_sancao'] and x['vincula_marica'] != 'sim' for x in sancoes),
