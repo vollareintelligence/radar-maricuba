@@ -36,15 +36,17 @@ def dt(s):
         return None
 
 
-def alcance(cat):
-    c = cat.lower()
+def alcance(cat, orgao):
+    """Devolve (texto, vincula_marica). Lei 14.133, art. 156: inidoneidade vale para todos os entes;
+    impedimento vale no ente que sancionou. Aqui só 'sim' quando a regra é clara; o resto é 'a verificar'."""
+    c, o = cat.lower(), str(orgao).lower()
     if 'inidoneidade' in c:
-        return 'todos os entes (inidoneidade)'
-    if 'impedimento' in c or 'suspens' in c:
-        return 'em regra, só o ente que sancionou (a verificar)'
-    if 'proibi' in c:
-        return 'conforme decisão judicial (a verificar)'
-    return 'não impede contratar (ex.: multa)'
+        return 'todos os entes (inidoneidade)', 'sim'
+    if 'impedimento' in c or 'suspens' in c or 'proibi' in c:
+        if 'maric' in o:
+            return 'sancionada pelo próprio município', 'sim'
+        return 'em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)', 'em regra não'
+    return 'não impede contratar (ex.: multa)', 'não'
 
 
 def carregar():
@@ -79,15 +81,17 @@ def main():
                 {'ano': int(x.ano), 'numero': x.numero, 'valor': float(x.valor_atualizado or 0)}
                 for x in g.itertuples()
                 if imped and ini and x.ini and ini <= x.ini and (fim is None or x.ini <= fim)]
-            sancoes.append({'cadastro': ss.loc[r.Index, 'CADASTRO'], 'categoria': cat, 'alcance': alcance(str(cat)),
+            texto, vincula = alcance(str(cat), ss.loc[r.Index, 'ÓRGÃO SANCIONADOR'])
+            sancoes.append({'cadastro': ss.loc[r.Index, 'CADASTRO'], 'categoria': cat, 'alcance': texto, 'vincula_marica': vincula,
                             'inicio': ss.loc[r.Index, 'DATA INÍCIO SANÇÃO'], 'fim': None if pd.isna(ss.loc[r.Index, 'DATA FINAL SANÇÃO']) else ss.loc[r.Index, 'DATA FINAL SANÇÃO'],
                             'orgao_sancionador': ss.loc[r.Index, 'ÓRGÃO SANCIONADOR'], 'esfera': ss.loc[r.Index, 'ESFERA ÓRGÃO SANCIONADOR'], 'uf': None if pd.isna(ss.loc[r.Index, 'UF ÓRGÃO SANCIONADOR']) else ss.loc[r.Index, 'UF ÓRGÃO SANCIONADOR'],
                             'contratos_assinados_durante_a_sancao': contratos_na_vigencia})
         achados.append({'cnpj': cnpj, 'contratado': g.contratado.iloc[0], 'contratos': int(len(g)), 'valor_contratado': float(g.valor_atualizado.fillna(0).sum()),
                         'sancoes': sancoes,
-                        'indicio_forte': any(x['contratos_assinados_durante_a_sancao'] for x in sancoes),
+                        'indicio_forte': any(x['contratos_assinados_durante_a_sancao'] and x['vincula_marica'] == 'sim' for x in sancoes),
+                        'alerta_outros_entes': any(x['contratos_assinados_durante_a_sancao'] and x['vincula_marica'] != 'sim' for x in sancoes),
                         'fonte': f'https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj={cnpj}'})
-    achados.sort(key=lambda a: (not a['indicio_forte'], -a['valor_contratado']))
+    achados.sort(key=lambda a: (not a['indicio_forte'], not a['alerta_outros_entes'], -a['valor_contratado']))
     saida = {
         'geradoEm': date.today().isoformat(),
         'natureza': 'INDÍCIOS A VERIFICAR NA FONTE PRIMÁRIA. Estar na lista não prova irregularidade: o alcance da sanção varia.',
@@ -95,11 +99,12 @@ def main():
         'cnpjs_contratados': int(c.cnpj.nunique()),
         'cnpjs_em_alguma_lista': len(achados),
         'indicios_fortes': sum(a['indicio_forte'] for a in achados),
-        'regra': 'CNPJ contratado em contratos.csv que consta no CEIS/CNEP. "Indício forte" = o contrato começou dentro do período de uma sanção que pode impedir contratar (inidoneidade, impedimento, suspensão, proibição).',
+        'alertas_outros_entes': sum(a['alerta_outros_entes'] and not a['indicio_forte'] for a in achados),
+        'regra': 'CNPJ contratado em contratos.csv que consta no CEIS/CNEP. "Indício forte" = o contrato começou dentro do período de uma sanção que, pela regra, vale para Maricá (inidoneidade, que vale para todos os entes, ou sanção aplicada pelo próprio município). "Alerta outros entes" = impedimento/suspensão aplicado por outro ente, que em regra não vincula Maricá; fica como informação.',
         'achados': achados,
     }
     SAIDA.write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding='utf-8')
-    print(f"SANCOES: {saida['cnpjs_contratados']} CNPJs contratados; {len(achados)} em alguma lista; {saida['indicios_fortes']} indícios fortes")
+    print(f"SANCOES: {saida['cnpjs_contratados']} CNPJs contratados; {len(achados)} em alguma lista; {saida['indicios_fortes']} indícios fortes; {saida['alertas_outros_entes']} alertas de outros entes")
 
 
 if __name__ == '__main__':
