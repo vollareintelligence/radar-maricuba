@@ -54,9 +54,26 @@ def linhas(p: Path) -> int:
     return sum(1 for _ in p.open(encoding='utf-8', errors='ignore')) - 1 if p.exists() else 0
 
 
+def cache_invalido(f: Path) -> bool:
+    """Cache de CSV que não vale reaproveitar: só cabeçalho (portal devolveu vazio) ou página HTML de erro.
+    Sem isso, uma rodada ruim 'envenena' o cache e as seguintes repetem o vazio por até 20 h."""
+    if f.suffix.lower() != '.csv' or not f.name.startswith(PREFIXOS_CACHE):
+        return False
+    try:
+        with f.open('rb') as fp:
+            ini = fp.read(2000).lstrip(b'\xef\xbb\xbf').lstrip().lower()
+        return ini.startswith((b'<!doctype', b'<html')) or linhas(f) < 1
+    except OSError:
+        return False
+
+
 def limpar_cache() -> None:
     if not CACHE.exists():
         return
+    for f in list(CACHE.iterdir()):
+        if f.is_file() and cache_invalido(f):
+            f.unlink()
+            print(f'Cache inválido removido (vazio ou HTML): {f.name}')
     agora, n = time.time(), 0
     for f in CACHE.iterdir():
         if not f.is_file() or not f.name.startswith(PREFIXOS_CACHE) or agora - f.stat().st_mtime < 20 * 3600:
