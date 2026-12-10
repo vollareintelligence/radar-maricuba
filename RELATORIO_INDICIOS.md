@@ -28,3 +28,9 @@ Gerado por `coleta/indicios.py` → `dados/consolidado/indicios.json`. Posição
 2. Pedir pela LAI: nome dos contratados das dispensas e os aditivos.
 3. Esclarecer o valor de R$ 3,08 bi com a Prefeitura antes de qualquer publicação.
 4. Decidir linguagem e formato no site (indício + metodologia + canal de resposta).
+
+## Sprint 2 — Contratados × listas federais de punidas (CEIS/CNEP, de 09/12/2026)
+- 1.345 CNPJs contratados pela Prefeitura; **85 constam em alguma lista**. A maioria é impedimento ou suspensão aplicado por outros entes (em regra não vincula Maricá): 19 "alertas de outros entes", só informativos.
+- **5 indícios fortes** (contrato com início de vigência dentro de sanção que, pela regra, vale para Maricá: declaração de inidoneidade, que alcança todos os entes): Monsaras (BA, 2 contratos, R$ 347 mil, 2024), Comodoro (BA, 1 contrato, R$ 26,6 mil, 2026), Vedasul (SC, R$ 6,6 mil, 2025), Soul (AM, R$ 779, 2026), Márcia Adriana de Sousa Supr. de Informática (Justiça Federal/SE, R$ 2.100, 2026). Soma de R$ 383 mil contratados.
+- **Leitura honesta:** valores pequenos, e o início da vigência do contrato não é necessariamente a data da assinatura. Pode não haver irregularidade (consulta prévia pode ter ocorrido, sanção pode ter sido registrada depois). O passo seguinte é o pedido LAI (`docs/lai/pedido-001-contratacoes.md`), não publicação.
+- Só CNPJ; CPF fica fora (LGPD). A rotina baixa as listas no PC a cada rodada (`baixar_sancoes_federais.py`) e refaz o cruzamento (`cruzar_sancoes.py`).
