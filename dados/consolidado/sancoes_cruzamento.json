@@ -2208,7 +2208,7 @@
      "inicio": "12/03/2025",
      "fim": "30/12/2026",
      "orgao_sancionador": "DEPARTAMENTO DE POLICIA RODOVIARIA FEDERAL/MJ",
-     "esfera": NaN,
+     "esfera": null,
      "uf": "SC",
      "contratos_assinados_durante_a_sancao": []
     },
@@ -3600,7 +3600,7 @@
      "inicio": "28/01/2025",
      "fim": "27/01/2027",
      "orgao_sancionador": "FUNDACAO UNIVERSIDADE DO RIO GRANDE - RS",
-     "esfera": NaN,
+     "esfera": null,
      "uf": "RS",
      "contratos_assinados_durante_a_sancao": []
     },
