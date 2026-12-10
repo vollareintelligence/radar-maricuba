@@ -15,9 +15,9 @@ git checkout -q Designer-Eleitoral 2>&1 | Out-Null
 git pull -q --ff-only origin Designer-Eleitoral 2>&1 | ForEach-Object { Log $_ }
 if ($LASTEXITCODE -ne 0) { Log 'FALHA: git pull'; exit 1 }
 
-# Camara e Prefeitura sao independentes: se uma falhar, a outra ainda publica.
+# Camara, Prefeitura e noticias do site da Camara sao independentes: se uma falhar, a outra ainda publica.
 $ok = 0
-foreach ($alvo in 'atualizar_camara.py', 'atualizar_prefeitura.py') {
+foreach ($alvo in 'atualizar_camara.py', 'atualizar_prefeitura.py', 'buscar_camara_noticias.py') {
   Log ">>> $alvo"
   & .\.venv\Scripts\python.exe -u "coleta\$alvo" *>&1 | ForEach-Object { Log $_ }
   if ($LASTEXITCODE -eq 0) { $ok++ } else { Log "FALHA: $alvo (dados anteriores mantidos)" }
