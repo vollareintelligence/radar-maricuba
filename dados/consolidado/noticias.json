@@ -1,11 +1,23 @@
 {
- "coletadoEm": "2026-12-11T03:42:59Z",
+ "coletadoEm": "2026-12-11T10:28:41Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
  "total": 48,
  "itens": [
+  {
+   "id": "a7623c6694",
+   "titulo": "Firjan SENAI conclui projeto que mapeou a biodiversidade das Ilhas Maricás e alcançou mais de 22 mil pessoas - Sistema Firjan",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPS1laaUhUSWFhYkJXeEVVZG01VjZRRXNBXzE3c1o5N0VPS3luUkdreU5vcG5NaWY3dklsV0dSVTc5SDNIMExaNFdCTkVDWnhuempKUWd1NXVRd2p4Sk50c3FxMWFOVlZBU3BtMFZhbTZCclJQa0c3NFIxMS1hOEo5UEtkTUNIZ0lhTEZsc0VLVjBsem95eWdLZUNtVnZTclF1V3ctTkpBSlFpY0FfQXptcURsb3IyQkZ6UVZRNlJTWFJYX1E2MWxIeWZyR3BDaDUzazRtWVlWZ3JxbnAzZjAtazJGUlMwZkxGVGt4OE9KbGtpcEVnZ0luNjNzalVCaS1kZjVySzZXMmIxT3NTanFMbw?oc=5",
+   "linkOriginal": "https://www.firjan.com.br/noticias/firjan-senai-conclui-projeto-que-mapeou-a-biodiversidade-das-ilhas-maricas-e-alcancou-mais-de-22-mil-pessoas-8AE48291A1F6FA0401A219996E9A7D49-00.htm",
+   "data": "2026-11-26",
+   "veiculo": "Sistema Firjan",
+   "dominioVeiculo": "https://www.firjan.com.br",
+   "temas": [
+    "foguetes"
+   ]
+  },
   {
    "id": "160fe05e11",
    "titulo": "Vereadora pede rede de esgoto e de água para rua do Parque Nanci, em Maricá - Maricá Info",
@@ -16,6 +28,18 @@
    "dominioVeiculo": "https://maricainfo.com",
    "temas": [
     "esgoto"
+   ]
+  },
+  {
+   "id": "67404629ab",
+   "titulo": "Plaza Maricá Shopping deve ser inaugurado em 2028 e terá cinema, hotel e cerca de 100 lojas - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaGU3N0w3SFlmU09aUmE0bG1GemNWYUs3ZkFmTlVCOU4wMmdjQ0VHd3oyem5PSXN2LVJWa1RCclNLSTNzal9xdGtKTkIyM05TSFVwalNhX0JkM05tY2dpX0FEaXpDUTdwenNXUnlmc3IwVU1HcXZCUDNUb0lKOFdDdFk1SmZvclFiVUY4dmgzY3FXSHR5NVozZ19PZm1nWER2c2RaeV8xdXA5SGVTR0RHT3dibmdNNTNYVVdULWs4WFE?oc=5",
+   "linkOriginal": "https://maricainfo.com/economia/plaza-marica-shopping-deve-ser-inaugurado-em-2028-e-tera-cinema-hotel-e-cerca-de-100-lojas/",
+   "data": "2026-11-06",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
+   "temas": [
+    "hoteis"
    ]
   },
   {
@@ -160,18 +184,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "aeroporto"
-   ]
-  },
-  {
-   "id": "2b485b5e9a",
-   "titulo": "Maraey, em Maricá (RJ), acelera obras da primeira fase com aporte de R$ 4,5 bilhões - Panrotas",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRnNfUFdzclZibTZ6eUtZT1ZPVXV4RUgzenc1RzF3Qld3WEN6WjNUcF93Z1lhdnhJSElqSmxiT0dSQld2R0tQUUQxUGpKd3poeWN0Qldjb0NjaFduZ1NRYnhFajlIeHp6YzVRRXlTUXMtSWpSWmx1WVBscFNUdE1yeDA3WldhWmUzc2pzb205TjN4U09Za25EbVozaXhuY2prUW9kdVNWd0NQMUVBZUZlclYyNGF1WkFPREwtZjE2aWM4NzN1VWRvNVVZLWF5bjFITnJXTno3YjMtb3Z0eFpUTDJhWk1uUQ?oc=5",
-   "linkOriginal": "https://www.panrotas.com.br/viagens-de-luxo/hotelaria/2026/06/maraey-em-marica-rj-acelera-obras-da-primeira-fase-com-aporte-de-r-45-bilhoes_229838.html",
-   "data": "2026-06-29",
-   "veiculo": "Panrotas",
-   "dominioVeiculo": "https://www.panrotas.com.br",
-   "temas": [
-    "hoteis"
    ]
   },
   {
@@ -475,18 +487,6 @@
    ]
   },
   {
-   "id": "9a7205a989",
-   "titulo": "Quaquá anuncia corredor VLT como um dos novos projetos para o aniversário de Maricá - Diário do Rio",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGhER0NGM0dVT09tMEludjl6c1JjaWRVUUNRTER4NXhrQUpQc0xEVHdLSFJyUVZLS0VIME1VekotRlFPZnY2emxfcHI1RmJIb0RHd1UtdFNxa0Z2TVgyR0k5TllUOHpQSkljYzBZYnVmaFpNU1hyckRfdzUtLVc5LUJUcUxnRkp6X2FFOGtlUkdDWjdHMkM1RjBfSkxuUTB5d2ZXakc3b1BIaTlFVjJneHFBcENWUzBRSEhHakN3WQ?oc=5",
-   "linkOriginal": "https://www.diariodorio.com/quaqua-anuncia-corredor-vlt-como-um-dos-novos-projetos-para-o-aniversario-de-marica/index.html",
-   "data": "2025-04-15",
-   "veiculo": "Diário do Rio",
-   "dominioVeiculo": "https://www.diariodorio.com",
-   "temas": [
-    "vlt"
-   ]
-  },
-  {
    "id": "9eca568e90",
    "titulo": "Maricá (RJ) inicia estudo para viabilidade do Teleférico na Pedra de Inoã - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMVNVTmVSY2tlVm1leXZrZEc2bkd3YzQ5SUZYMnE2ZjZ3VVMyUlo4d0RhRXJEY1NMUXlMVy1LVWpvTGh3WGc2c3Nmc21NLXBCWVR5ck9pOXVaMkJ6NV9mejdoc0ZZNzR3dloyX1dib1VNbWZfb3V5bkVJbEFWcFBYMlFXRUpyZ2Rlb2hsWVp5Y1VLcnBMdnJhM1J2RjBPOF9HQm5wT1NoQVRKTExHVXRYZUdrU3g?oc=5",
@@ -562,7 +562,7 @@
    "id": "a37fc0d0e1",
    "titulo": "Serviços do Voa Maricá entre os aeroportos de Maricá e Campinas-Viracopos estão suspensos devido a obras - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT1BhTkFXYnRjUW02RVh5RmU1U0RQdGVGWmZWYTVYWHg5VXRSZURVb2NOR0YwcVdxWnR4NXFGekF6djgySThQcjZLWTAwWUp2QTVnV2tXQ3g2RGNTMzlONGV4S250aldCc0tfcm1GeXJTaGV6WUdUTk8zZDdhUEIyOHBkelRkOUlNeFR5bkMxYU41c1BBQTZ2ZElMd0lFQ0lVRGJjVnpzNzloSTRFa1QtZ1ZiUVdjTHlwTFR1RmFCOFp3Z9IBwgFBVV95cUxPT1BhTkFXYnRjUW02RVh5RmU1U0RQdGVGWmZWYTVYWHg5VXRSZURVb2NOR0YwcVdxWnR4NXFGekF6djgySThQcjZLWTAwWUp2QTVnV2tXQ3g2RGNTMzlONGV4S250aldCc0tfcm1GeXJTaGV6WUdUTk8zZDdhUEIyOHBkelRkOUlNeFR5bkMxYU41c1BBQTZ2ZElMd0lFQ0lVRGJjVnpzNzloSTRFa1QtZ1ZiUVdjTHlwTFR1RmFCOFp3Zw?oc=5",
-   "linkOriginal": "https://aeroin.net/servicos-do-voa-marica-entre-os-aeroportos-de-marica-e-campinas-viracopos-estao-suspensos-devido-a-obras/",
+   "linkOriginal": null,
    "data": "2025-02-23",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -574,7 +574,7 @@
    "id": "338013801a",
    "titulo": "Cidade das Utopias: Novo governo de Maricá apresenta projeto futurístico de urbanização com mergulhão, teleféricos e VLT; confira! [vídeo] - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcGItN0N0X2JFN2JLWi1CemJrc1VHaFpSdVhNbkctOXBHdWRFNlgwenBQdGtVNEtjZUtla2ZmckIzSWpVZUdlZDZhNl9jSzFqWnN5NDhPQ2JFM1pob3o4Mmx6bkc1bElWVzd3MTNOdlNDeUNzM1dyQzFaZU9LRnN4YTZjV1kyTm8za2hKd3d4elQ0QnZjYUdrZlk5T0hKRVNnZ1VpQTBkank1a2ZIRUt3NkRZYm5GSkVxVXI2QVVtX2JFYjBfYk9zcUE1N0pqZGtFbnJGeHpXVVloMDZiTnIxTmtqc25VZG42Nk5abl9CbHg5OGw2RVdfTnA0U3FTSzgtQ0xsSE1R?oc=5",
-   "linkOriginal": "https://maricainfo.com/cidade-das-utopias/cidade-das-utopias-novo-governo-de-marica-apresenta-projeto-futuristico-de-urbanizacao-com-mergulhao-telefericos-e-vlt-confira-video/",
+   "linkOriginal": null,
    "data": "2025-01-03",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
