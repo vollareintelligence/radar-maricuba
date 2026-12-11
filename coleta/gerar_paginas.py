@@ -109,7 +109,7 @@ LOGO = ('<svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><cir
         '<circle cx="14.5" cy="14.5" r="7" fill="none" stroke="#F1E8D6" stroke-width="2.5"/><line x1="19.8" y1="19.8" x2="25.5" y2="25.5" stroke="#D93A1E" stroke-width="3.5" stroke-linecap="round"/></svg>')
 
 
-def pagina(titulo, desc, canon, og_img, corpo, ld=None):
+def pagina(titulo, desc, canon, og_img, corpo, ld=None, extra_head=''):
     ld_tag = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
     return f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -119,7 +119,7 @@ def pagina(titulo, desc, canon, og_img, corpo, ld=None):
 <meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}">
 <meta property="og:image" content="{e(og_img)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Ccircle cx='17' cy='17' r='16' fill='%23111111'/%3E%3Ccircle cx='14.5' cy='14.5' r='7.2' fill='none' stroke='%23F1E8D6' stroke-width='2.6'/%3E%3Cpath d='M12 11.5a4 4 0 0 1 4.5-.8' fill='none' stroke='%23D93A1E' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='20' y1='20' x2='26' y2='26' stroke='%23D93A1E' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
-<style>{CSS}</style>{ld_tag}</head><body>
+<style>{CSS}</style>{ld_tag}{extra_head}</head><body>
 <header class="top"><div class="w"><a class="brand" href="/">{LOGO}Lupa Maricá</a>
 <nav aria-label="Principal"><a href="/vereadores/">Vereadores</a><a class="x" href="/#prefeitura">Prefeitura</a><a class="x" href="/#obras">Obras</a></nav></div></header>
 <main class="w">{corpo}</main>
@@ -280,7 +280,7 @@ def pagina_lista(D, vs):
 
 def sitemap(D, vs):
     dia = D['meta']['atualizado']
-    urls = [('/', '1.0', 'daily'), ('/vereadores/', '0.9', 'daily')] + [(f'/{p}/', '0.9', 'daily') for p in SECOES] + [(f'/vereador/{v["slug"]}/', '0.8', 'daily') for v in vs] + [('/terreno/', '0.6', 'weekly')]
+    urls = [('/', '1.0', 'daily'), ('/vereadores/', '0.9', 'daily')] + [(f'/{p}/', '0.9', 'daily') for p in SECOES] + [(f'/vereador/{v["slug"]}/', '0.8', 'daily') for v in vs] + [('/terreno/', '0.6', 'weekly')] + ([('/indicios/', '0.8', 'daily')] if INDICIOS_PUBLICADO else [])
     corpo = ''.join(f'  <url>\n    <loc>{URL}{u}</loc>\n    <lastmod>{dia}</lastmod>\n    <changefreq>{c}</changefreq>\n    <priority>{p}</priority>\n  </url>\n' for u, p, c in urls)
     (SITE / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{corpo}</urlset>\n', encoding='utf-8')
 
@@ -308,6 +308,10 @@ def main():
     (SITE / 'vereadores').mkdir(exist_ok=True)
     (SITE / 'vereadores' / 'index.html').write_text(pagina_lista(D, vs), encoding='utf-8')
     gerar_secoes()
+    h = pagina_indicios(D)
+    if h:
+        (SITE / 'indicios').mkdir(exist_ok=True)
+        (SITE / 'indicios' / 'index.html').write_text(h, encoding='utf-8')
     sitemap(D, vs)
     print(f'PAGINAS: {len(vs)} vereadores + lista + sitemap ({len(vs) + 3 + len(SECOES)} URLs); imagens de prévia: {imgs or "puladas (sem Pillow)"}')
 
@@ -374,6 +378,109 @@ def gerar_secoes():
         (SITE / p).mkdir(exist_ok=True)
         (SITE / p / 'index.html').write_text(h, encoding='utf-8')
     print(f'SECOES: {", ".join("/" + p + "/" for p in SECOES)}')
+
+
+# ---------------------------------------------------------------------------
+# Página "Indícios" (/indicios/) — RASCUNHO: noindex e fora do sitemap até aprovação.
+# Linguagem: só números, regra e fonte. Indício não é acusação.
+# ---------------------------------------------------------------------------
+INDICIOS_PUBLICADO = False
+
+
+def mi(x):
+    return f'R$ {num(x / 1e6, 1)} mi' if x < 1e9 else f'R$ {num(x / 1e9, 2)} bi'
+
+
+def cnpj_fmt(c):
+    c = re.sub(r'\D', '', c)
+    return f'{c[:2]}.{c[2:5]}.{c[5:8]}/{c[8:12]}-{c[12:]}' if len(c) == 14 else c
+
+
+def humano(t):
+    """Tira nomes internos de arquivo/campo dos textos de regra."""
+    return (t.replace('vão para "valores_atipicos"', 'ficam à parte').replace('em contratos.csv', 'na base de contratos da Prefeitura')
+             .replace('CONTRATADO', 'contratado'))
+
+
+def periodo(sx):
+    return f'{sx["inicio"]} a {sx["fim"]}' if sx.get('fim') else f'desde {sx["inicio"]}, sem prazo'
+
+
+def pagina_indicios(D):
+    base = RAIZ / 'dados' / 'consolidado'
+    try:
+        I = json.loads((base / 'indicios.json').read_text(encoding='utf-8'))
+        S = json.loads((base / 'sancoes_cruzamento.json').read_text(encoding='utf-8'))
+    except FileNotFoundError:
+        return None
+    M = D['meta']
+    d, fr, co, ve = I['dispensas'], I['fracionamento'], I['concentracao'], I['vereadores']
+    anos = ''.join(f'<tr><td>{a}</td><td class="n">{num(x["atos"])}</td><td class="n">{mi(x["valor"])}</td>'
+                   f'<td class="n">{num(x["emergenciais_atos"])}</td><td class="n">{mi(x["emergenciais_valor"])}</td>'
+                   f'<td class="n">{num(x["inexigibilidade_atos"])}</td><td class="n">{mi(x["inexigibilidade_valor"])}</td></tr>'
+                   for a, x in sorted(d['por_ano'].items()))
+    emerg = ''.join(f'<li><b>{mi(x["valor"])}</b> · {x["ano"]} · {e(x["orgao"].split("-", 1)[-1].title())}<br>{e(x["objeto"][:180])}{"…" if len(x["objeto"]) > 180 else ""}<br>'
+                    f'<a href="{e(x["fonte"])}" target="_blank" rel="noopener">Ver no PNCP</a></li>' for x in d.get('emergenciais_maiores', [])[:5])
+    top = ''.join(f'<tr><td>{i}</td><td>{e(x["contratado"])}</td><td class="n">{x["contratos"]}</td><td class="n">{mi(x["valor"])}</td><td class="n">{num(x["participacao"] * 100, 1)}%</td></tr>'
+                  for i, x in enumerate(co['top10'], 1))
+    fortes = [a for a in S['achados'] if any(sx.get('vincula_marica') == 'sim' and sx.get('contratos_assinados_durante_a_sancao') for sx in a['sancoes'])]
+    linhas_s = ''
+    for a in sorted(fortes, key=lambda a: -a['valor_contratado']):
+        for sx in a['sancoes']:
+            if sx.get('vincula_marica') != 'sim' or not sx.get('contratos_assinados_durante_a_sancao'):
+                continue
+            cs = sx['contratos_assinados_durante_a_sancao']
+            nums = ', '.join(f'{c["numero"]}/{c["ano"]}' for c in cs)
+            linhas_s += (f'<tr><td><b>{e(a["contratado"])}</b><br><span class="note">CNPJ {cnpj_fmt(a["cnpj"])}</span></td>'
+                         f'<td>{e(sx["categoria"])}<br><span class="note">{e(sx["orgao_sancionador"])} ({e(sx.get("uf") or "")}) · {e(periodo(sx))} · {e(sx["cadastro"])}</span></td>'
+                         f'<td>{nums}</td><td class="n">{brl(sum(c["valor"] for c in cs))}</td></tr>')
+    soma_fortes = sum(c['valor'] for a in fortes for sx in a['sancoes'] if sx.get('vincula_marica') == 'sim' for c in sx.get('contratos_assinados_durante_a_sancao') or [])
+    autores = ''.join(f'<li>{e(n)}: <b>{q}</b></li>' for n, q in sorted(ve['fiscalizacao_por_autor'].items(), key=lambda t: -t[1]))
+    pc = ve['por_classe']
+    verif = ''.join(f'<li>{e(x["item"])}: <b>{brl(x["valor_na_fonte"])}</b>, {"confere com a fonte" if x["confere"] else "NÃO confere com a fonte"} '
+                    f'(<a href="{e(x["fonte"])}" target="_blank" rel="noopener">PNCP</a>, {data(x["verificado_em"])}). {e(x["leitura"])}</li>' for x in I.get('verificacoes', []))
+    ceis = S['listas_federais_em']['ceis']
+    corpo = f"""<p class="crumb"><a href="/">Início</a> › Indícios</p>
+<h1>Indícios a verificar</h1>
+<p class="sub">Cruzamentos de dados públicos que pedem explicação. <b>Indício não é acusação</b>: cada número tem a regra usada e a fonte oficial, e quem é citado tem direito de resposta.</p>
+<div class="card" style="margin:18px 0;border-color:var(--hot)"><b>Como ler esta página.</b> Um indício mostra que um dado foge do esperado pela regra descrita. Ele pode ter explicação legítima, e a Lupa Maricá não conclui que houve irregularidade. Quem decide são os órgãos de controle: Câmara, Tribunal de Contas e Ministério Público.</div>
+
+<section class="card" style="margin-bottom:18px"><h2>1. Contratações sem licitação</h2>
+<p class="note">{e(humano(d['regra']))}</p>
+<div class="scroll"><table><thead><tr><th>Ano</th><th class="n">Atos</th><th class="n">Valor</th><th class="n">Emergenciais</th><th class="n">Valor emerg.</th><th class="n">Inexigibilidades</th><th class="n">Valor inexig.</th></tr></thead><tbody>{anos}</tbody></table></div>
+<p><b>O que falta:</b> {num(d['sem_contratado']['atos'])} de {num(d['sem_contratado']['total'])} atos publicados não informam quem foi contratado. {e(d['sem_contratado']['nota'])} Outros {d['valores_zerados']} atos aparecem com valor zero.</p>
+<h3 style="margin:16px 0 6px">Maiores contratações emergenciais</h3><ul class="rec">{emerg}</ul></section>
+
+<section class="card" style="margin-bottom:18px"><h2>2. Possível fracionamento</h2>
+<p class="note">{e(humano(fr['regra']))} Limites de dispensa por valor: {brl(fr['limites']['2025'])} (2025) e {brl(fr['limites']['2026'])} (2026).</p>
+<p><b>Resultado: {fr['total_grupos']} grupo(s) encontrado(s)</b> com essa regra. Sem o nome do contratado (item 1), o teste ainda é incompleto.</p></section>
+
+<section class="card" style="margin-bottom:18px"><h2>3. Concentração de fornecedores</h2>
+<p class="note">{e(humano(co['regra']))}</p>
+<div class="kv"><div><b>{num(co['contratos'])}</b><span>contratos</span></div><div><b>{mi(co['valor_total'])}</b><span>valor contratado</span></div>
+<div><b>{num(co['participacao_top5'] * 100, 1)}%</b><span>com os 5 maiores</span></div><div><b>{num(co['hhi'])}</b><span>índice HHI (abaixo de 1.500 = baixa concentração)</span></div></div>
+<div class="scroll" style="margin-top:12px"><table><thead><tr><th>#</th><th>Contratado</th><th class="n">Contratos</th><th class="n">Valor</th><th class="n">Participação</th></tr></thead><tbody>{top}</tbody></table></div></section>
+
+<section class="card" style="margin-bottom:18px"><h2>4. Empresas com sanção vigente</h2>
+<p class="note">{e(humano(S['regra']))} Listas federais CEIS e CNEP (Portal da Transparência) de {ceis[6:]}/{ceis[4:6]}/{ceis[:4]}. Só CNPJ: pessoas físicas ficam de fora (LGPD).</p>
+<div class="kv"><div><b>{num(S['cnpjs_contratados'])}</b><span>CNPJs contratados</span></div><div><b>{S['cnpjs_em_alguma_lista']}</b><span>aparecem em alguma lista</span></div>
+<div><b>{S['indicios_fortes']}</b><span>contrato iniciado durante sanção que vale para Maricá</span></div><div><b>{S['alertas_outros_entes']}</b><span>sanções de outros entes (em regra não valem aqui)</span></div></div>
+<div class="scroll" style="margin-top:12px"><table><thead><tr><th>Empresa</th><th>Sanção</th><th>Contratos durante a sanção</th><th class="n">Valor</th></tr></thead><tbody>{linhas_s}</tbody></table></div>
+<p class="note">Soma dos contratos assinados durante a sanção: {brl(soma_fortes)}. Confira cada sanção no <a href="https://portaldatransparencia.gov.br/sancoes/consulta" target="_blank" rel="noopener">Portal da Transparência</a> pelo CNPJ. A sanção pode ter sido suspensa na Justiça depois da data da lista.</p></section>
+
+<section class="card" style="margin-bottom:18px"><h2>5. A Câmara fiscaliza?</h2>
+<p class="note">{e(humano(ve['regra']))}</p>
+<div class="kv"><div><b>{num(ve['total_proposicoes'])}</b><span>proposições em 2025 e 2026</span></div><div><b>{pc['fiscalizacao']}</b><span>de fiscalização ({num(pc['fiscalizacao'] / ve['total_proposicoes'] * 100, 1)}%)</span></div>
+<div><b>{num(pc['indicacao'])}</b><span>indicações</span></div><div><b>{num(pc['honraria'])}</b><span>honrarias</span></div></div>
+<p>Só <b>{ve['vereadores_com_fiscalizacao']} de {ve['vereadores_total']}</b> vereadores apresentaram algum pedido de fiscalização (o total inclui suplentes e quem passou pela Câmara no período):</p><ul>{autores}</ul></section>
+
+<section class="card" style="margin-bottom:18px"><h2>Verificações na fonte</h2><ul>{verif}</ul></section>
+
+<p class="note"><b>Direito de resposta:</b> empresa, órgão ou vereador citado pode pedir correção ou publicar sua explicação pelo <a href="{e(M.get('contatoErros') or '/')}">canal de correção</a>. Dados de {data(I['geradoEm'])} (contratações e Câmara) e {data(S['geradoEm'])} (sanções).</p>"""
+    head = '' if INDICIOS_PUBLICADO else '<meta name="robots" content="noindex,nofollow">'
+    return pagina('Indícios a verificar: contratações, sanções e fiscalização em Maricá | Lupa Maricá',
+                  'Cruzamentos de dados públicos de Maricá que pedem explicação: contratações sem licitação, concentração de fornecedores, empresas com sanção vigente e quanto a Câmara fiscaliza. Regra e fonte em cada número.',
+                  f'{URL}/indicios/', f'{URL}/img/og-lupa-marica.png', corpo, extra_head=head)
 
 
 if __name__ == '__main__':
