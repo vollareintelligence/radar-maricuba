@@ -848,7 +848,7 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
 
 <section id="vereadores"><div class="wrap">
   <h2>Os vereadores</h2>
-  <p class="lead">Toque em um nome para ver presença, motivo das ausências, pedidos feitos e votos, com os links para os documentos oficiais.</p>
+  <p class="lead">Toque em um nome para ver presença, motivo das ausências, pedidos feitos e votos, com os links para os documentos oficiais. Cada vereador também tem <a href="/vereadores/">página própria, com link para compartilhar</a>.</p>
   <div class="controls">
     <label class="sr" for="busca">Buscar vereador</label>
     <input type="search" id="busca" placeholder="Buscar por nome ou partido">
@@ -1289,6 +1289,7 @@ function drawProb(){
 }
 
 /* ---------- ficha ---------- */
+const slugV=n=>n.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const GN={bairro:'Indicações',cobranca:'Requerimentos',lei:'Leis e emendas',homenagem:'Homenagens',outros:'Outros'};
 const dlg=$('#dlg');
 function abrir(id){
@@ -1299,6 +1300,7 @@ function abrir(id){
     <div><h3 id="dlgNome">${esc(v.nome)}</h3><div class="note">${esc(v.civil)} · ${esc(v.partido)}${v.emExercicio?'':' · fora de exercício'}</div></div>
     <button class="btn close" id="dlgX" aria-label="Fechar ficha">Fechar</button></div>
   <div class="dlg-b">
+   <p style="margin:0"><a class="btn" href="/vereador/${slugV(v.nome)}/">Página completa e link para compartilhar →</a></p>
    ${(PF&&PF.vereadorSecretario&&PF.vereadorSecretario[v.id])?`<p class="note" style="margin:0"><span class="pill">nas duas fontes</span> Também consta como titular da <b>Secretaria de ${esc(PF.vereadorSecretario[v.id].org)}</b> no site da Prefeitura (consulta de 14/11/2026).</p>`:''}
    <div><h4>Presença</h4><div class="kv"><div><b>${fmt(v.pct,1)}%</b><span>presença efetiva</span></div><div><b>${v.sessoes}</b><span>sessões no período</span></div><div><b>${v.justificadas}</b><span>ausências justificadas</span></div><div><b>${v.faltas}</b><span>sem justificativa</span></div></div>
    <div style="margin-top:10px">${stackHtml(v)}</div>

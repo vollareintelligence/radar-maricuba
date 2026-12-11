@@ -1,0 +1,264 @@
+"""Gera páginas estáticas da Lupa Maricá a partir de site/dados.js.
+
+- site/vereadores/index.html ........ lista com link para cada vereador
+- site/vereador/<slug>/index.html ... uma página por vereador (link próprio, prévia para WhatsApp, Google)
+- site/sitemap.xml .................. home, 3D, lista e cada vereador
+
+HTML puro, sem JavaScript: abre rápido no celular e o Google lê tudo.
+Chamado no fim de build_dados.py; pode rodar sozinho: python coleta/gerar_paginas.py
+"""
+import html
+import json
+import re
+import unicodedata
+from pathlib import Path
+from urllib.parse import quote
+
+RAIZ = Path(__file__).resolve().parent.parent
+SITE = RAIZ / 'site'
+URL = 'https://lupamarica.com'
+GN = {'bairro': 'Indicações', 'cobranca': 'Requerimentos', 'lei': 'Leis e emendas', 'homenagem': 'Homenagens', 'outros': 'Outros'}
+MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
+PEQ = {'da', 'de', 'do', 'das', 'dos', 'e'}
+
+e = lambda s: html.escape(str(s if s is not None else ''), quote=True)
+
+
+def slug(nome: str) -> str:
+    s = unicodedata.normalize('NFKD', nome).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+
+def nome_bonito(n: str) -> str:
+    """Nomes que vêm em CAIXA ALTA do portal viram 'Luciano Rangel Junior'."""
+    if n != n.upper():
+        return n
+    return ' '.join(p.lower() if p.lower() in PEQ and i else p.capitalize() for i, p in enumerate(n.split()))
+
+
+def num(x, casas=0):
+    s = f'{x:,.{casas}f}'
+    return s.replace(',', 'X').replace('.', ',').replace('X', '.')
+
+
+def brl(x):
+    return 'R$ ' + num(x, 2)
+
+
+def data(d):
+    return '/'.join(reversed(d.split('-'))) if d else '—'
+
+
+def carregar():
+    txt = (SITE / 'dados.js').read_text(encoding='utf-8')
+    return json.loads(txt[txt.index('=') + 1:].rstrip().rstrip(';'))
+
+
+CSS = """
+@font-face{font-family:"Anton";src:url(/fonts/anton-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(/fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(/fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--ink:#111;--paper:#F1E8D6;--card:#FBF6EA;--muted-fg:#4A4338;--hot:#D93A1E;--hot-text:#B72E14;--line:#C9BDA6;--good:#1F7A4D;
+--c-pres:#111;--c-just:#8A7F6A;--c-lic:#6B6558;--c-falta:#D93A1E;--disp:"Anton","Impact","Arial Narrow",sans-serif;--body:"Atkinson Hyperlegible",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip}
+a{color:var(--hot-text)}a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.top{background:var(--ink);border-bottom:5px solid var(--hot)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--paper);text-decoration:none;font:400 22px var(--disp);text-transform:uppercase;letter-spacing:.02em}
+.top nav a{color:var(--paper);font-weight:700;font-size:14px;text-decoration:none;text-transform:uppercase;margin-left:18px}
+.w{max-width:1100px;margin:0 auto;padding:0 max(4vw,16px)}
+.crumb{font-size:14px;margin:22px 0 0;color:var(--muted-fg)}.crumb a{color:var(--muted-fg)}
+h1{font:400 clamp(40px,7vw,72px)/1 var(--disp);text-transform:uppercase;margin:6px 0 4px}
+h2{font:400 26px/1.1 var(--disp);text-transform:uppercase;margin:0 0 12px}
+.hero{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;align-items:end;margin:18px 0 26px}
+.hero img,.hero .ph{width:220px;height:260px;object-fit:cover;object-position:top;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--hot);background:#ddd;display:block}
+.sub{font-size:18px;color:var(--muted-fg);margin:0}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;border:1.5px solid var(--ink);background:var(--card);margin-right:6px}
+.pill.warn{border-color:#B45309;color:#8A3F05}
+.big{font:400 clamp(56px,9vw,96px)/1 var(--disp);margin:14px 0 0}.big small{font:700 16px var(--body);display:block;color:var(--muted-fg)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font:400 18px var(--disp);text-transform:uppercase;text-decoration:none;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);background:var(--hot);color:#fff}
+.btn.alt{background:var(--card);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:18px}
+.card{background:var(--card);border:2px solid var(--ink);padding:18px 20px}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.kv div{border-left:4px solid var(--ink);padding:2px 0 2px 10px}.kv b{display:block;font:400 32px/1.1 var(--disp)}.kv span{font-size:14px;color:var(--muted-fg)}
+.track{display:flex;height:16px;border:1.5px solid var(--ink);margin-top:14px}.track i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:8px}.legend span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:5px;vertical-align:-1px;background:var(--c)}
+.note{font-size:14.5px;color:var(--muted-fg)}
+ul.rec{list-style:none;margin:0;padding:0}ul.rec li{border-top:1px solid var(--line);padding:10px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.outros{display:flex;flex-wrap:wrap;gap:8px}.outros a{font-size:14px;color:var(--ink);background:var(--card);border:1.5px solid var(--ink);padding:5px 10px;text-decoration:none}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;margin:10px 0 30px}
+.lista a{display:block;background:var(--card);border:2px solid var(--ink);color:var(--ink);text-decoration:none;transition:transform .15s,box-shadow .15s}
+.lista a:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--hot)}
+.lista img,.lista .ph{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top;display:block;background:#ddd;border-bottom:2px solid var(--ink)}
+.lista .in{padding:10px 12px 12px}.lista b{display:block;font-size:17px;line-height:1.2}.lista span{font-size:13px;color:var(--muted-fg)}.lista strong{display:block;font:400 30px/1.1 var(--disp);margin-top:6px}
+footer{background:var(--ink);color:var(--paper);margin-top:40px;padding:26px 0;font-size:14px}footer a{color:var(--paper)}
+@media(max-width:700px){.lista{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.lista strong{font-size:24px}.lista b{font-size:15px}.hero{grid-template-columns:1fr}.hero img,.hero .ph{width:160px;height:190px}.grid{grid-template-columns:1fr}.top nav a.x{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+"""
+
+LOGO = ('<svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="#111" stroke="#F1E8D6" stroke-width="1.5" stroke-opacity=".28"/>'
+        '<circle cx="14.5" cy="14.5" r="7" fill="none" stroke="#F1E8D6" stroke-width="2.5"/><line x1="19.8" y1="19.8" x2="25.5" y2="25.5" stroke="#D93A1E" stroke-width="3.5" stroke-linecap="round"/></svg>')
+
+
+def pagina(titulo, desc, canon, og_img, corpo, ld=None):
+    ld_tag = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(titulo)}</title>
+<meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canon)}"><meta name="theme-color" content="#111111">
+<meta property="og:type" content="profile"><meta property="og:site_name" content="Lupa Maricá"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}">
+<meta property="og:image" content="{e(og_img)}"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Ccircle cx='17' cy='17' r='16' fill='%23111111'/%3E%3Ccircle cx='14.5' cy='14.5' r='7.2' fill='none' stroke='%23F1E8D6' stroke-width='2.6'/%3E%3Cpath d='M12 11.5a4 4 0 0 1 4.5-.8' fill='none' stroke='%23D93A1E' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='20' y1='20' x2='26' y2='26' stroke='%23D93A1E' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>{CSS}</style>{ld_tag}</head><body>
+<header class="top"><div class="w"><a class="brand" href="/">{LOGO}Lupa Maricá</a>
+<nav aria-label="Principal"><a href="/vereadores/">Vereadores</a><a class="x" href="/#prefeitura">Prefeitura</a><a class="x" href="/#obras">Obras</a></nav></div></header>
+<main class="w">{corpo}</main>
+<footer><div class="w">Lupa Maricá · dados públicos oficiais de Maricá (RJ), com fonte em cada número. Publicado pela Vollare Intelligence. <a href="/#metodo">Como lemos os dados</a>.</div></footer>
+</body></html>
+"""
+
+
+def placar_do(v, P):
+    linhas = []
+    for m in P.get('meses', []):
+        ordem = sorted(m['linhas'], key=lambda r: (not r.get('avaliado'), -(r.get('nota') or 0)))
+        aval = [r for r in ordem if r.get('avaliado')]
+        for r in ordem:
+            if r['id'] == v['id']:
+                pos = aval.index(r) + 1 if r.get('avaliado') else None
+                linhas.append((m, r, pos, len(aval)))
+    return linhas
+
+
+def pagina_vereador(v, D, todos):
+    M, P = D['meta'], D.get('placar') or {}
+    nome = nome_bonito(v['nome'])
+    url = f"{URL}/vereador/{v['slug']}/"
+    s = v['sessoes'] or 1
+    p, j, l = v['presencas'] / s * 100, v['justificadas'] / s * 100, (v.get('licenca') or 0) / s * 100
+    f = max(0.0, 100 - p - j - l)
+    foto = f'<img src="/{e(v["foto"])}" alt="Foto de {e(nome)}" width="220" height="260">' if v.get('foto') else '<span class="ph" aria-hidden="true"></span>'
+    estado = '' if v['emExercicio'] else ' <span class="pill warn">fora de exercício</span>'
+    texto_zap = f'{nome} ({v["partido"]}) teve {num(v["pct"], 1)}% de presença na Câmara de Maricá. Veja os dados oficiais: {url}'
+    mot = ''.join(f'<li>{e(k)}: <b>{n}</b></li>' for k, n in (v.get('motivos') or {}).items()) or '<li>Nenhuma ausência justificada.</li>'
+    fd = ', '.join(data(d) for d in v.get('faltasDatas') or [])
+    exec_pct = f"{num(v['simExec'] / v['votosExec'] * 100)}%" if v.get('votosExec') else '—'
+    rec = ''.join(
+        f'<li><b>{e(r["t"])}</b> · {e(r["d"])}<br>{e(r["e"])}{"…" if len(r["e"]) >= 160 else ""}<br>'
+        f'<a href="{e(r["u"])}" target="_blank" rel="noopener">Ver documento oficial</a></li>' for r in v.get('recentes') or [])
+    pl = placar_do(v, P)
+    pl_rows = ''.join(
+        f'<tr><td>{e(m["rotulo"])}</td><td class="n">{num(r["nota"], 1) + " pts" if r.get("avaliado") else "não avaliado"}</td>'
+        f'<td class="n">{f"{pos}º de {n}" if pos else "—"}</td><td class="n">{r["presencas"]} de {r["avaliaveis"]}</td>'
+        f'<td class="n">{r["leis"] + r["cobrancas"]}</td><td class="n">{r["indicacoes"]}</td></tr>' for m, r, pos, n in pl)
+    pl_html = (f'<section class="card" style="margin-bottom:18px"><h2>Placar do mês</h2><div class="scroll"><table><thead><tr><th>Mês</th><th class="n">Nota</th>'
+               f'<th class="n">Posição</th><th class="n">Presenças</th><th class="n">Leis e cobranças</th><th class="n">Indicações</th></tr></thead><tbody>{pl_rows}</tbody></table></div>'
+               f'<p class="note">Posição: 1º é a maior nota do mês entre os avaliados. A fórmula é a mesma para todos e está na <a href="/#placar">página inicial</a>. '
+               f'O placar mede só o que fica registrado no portal da Câmara.</p></section>') if pl_rows else ''
+    outros = ''.join(f'<a href="/vereador/{x["slug"]}/">{e(nome_bonito(x["nome"]))}</a>' for x in todos if x['id'] != v['id'])
+    resposta = f'<a href="{e(M["contatoErros"])}">canal de correção</a>' if M.get('contatoErros') else 'o canal de correção da página inicial'
+
+    corpo = f"""
+<p class="crumb"><a href="/">Início</a> › <a href="/vereadores/">Vereadores</a> › {e(nome)}</p>
+<section class="hero">{foto}<div>
+<h1>{e(nome)}</h1><p class="sub">{e(v.get('civil') or '')} · {e(v['partido'])}{estado}</p>
+<p class="big">{num(v['pct'], 1)}%<small>de presença efetiva em {v['sessoes']} sessões ({data(v['inicio'])} a {data(v['fim'])})</small></p>
+<div class="acts"><a class="btn" href="https://wa.me/?text={quote(texto_zap)}" target="_blank" rel="noopener">Compartilhar no WhatsApp</a>
+{f'<a class="btn alt" href="{e(v["ficha"])}" target="_blank" rel="noopener">Ficha na Câmara</a>' if v.get('ficha') else ''}</div></div></section>
+
+<div class="grid">
+<section class="card"><h2>Presença</h2>
+<div class="kv"><div><b>{v['presencas']}</b><span>presenças</span></div><div><b>{v['justificadas']}</b><span>ausências justificadas</span></div>
+<div><b>{v['faltas']}</b><span>sem justificativa</span></div>{f'<div><b>{v["licenca"]}</b><span>provável licença (a confirmar)</span></div>' if v.get('licenca') else ''}</div>
+<div class="track" role="img" aria-label="{v['presencas']} presenças, {v['justificadas']} justificadas, {v['faltas']} sem justificativa">
+<i style="width:{p:.2f}%;background:var(--c-pres)"></i><i style="width:{j:.2f}%;background:var(--c-just)"></i><i style="width:{l:.2f}%;background:var(--c-lic)"></i><i style="width:{f:.2f}%;background:var(--c-falta)"></i></div>
+<div class="legend"><span style="--c:var(--c-pres)">Presente</span><span style="--c:var(--c-just)">Justificada</span><span style="--c:var(--c-lic)">Provável licença</span><span style="--c:var(--c-falta)">Sem justificativa</span></div>
+{f'<p class="note"><b>Datas sem justificativa:</b> {fd}</p>' if fd else ''}</section>
+
+<section class="card"><h2>Motivos declarados</h2><ul style="margin:0;padding-left:20px">{mot}</ul>
+<p class="note">São declarações do próprio gabinete. A Lupa Maricá não verifica se são verdadeiras.</p></section>
+
+<section class="card"><h2>Documentos protocolados</h2><div class="kv">{''.join(f'<div><b>{num(v["props"].get(k, 0))}</b><span>{GN[k]}</span></div>' for k in GN)}</div>
+<p class="note">Total: {num(v['propsTotal'])} documentos no período.</p></section>
+
+<section class="card"><h2>Votos nominais</h2><div class="kv"><div><b>{num(v['votos'])}</b><span>votos registrados</span></div><div><b>{v['nao']}</b><span>votos "não"</span></div>
+<div><b>{v['abst']}</b><span>abstenções</span></div><div><b>{exec_pct}</b><span>"sim" em matérias do Executivo ({v['votosExec']})</span></div></div>
+<p class="note">Votar contra ou a favor do Executivo não é bom nem ruim por si só.</p></section>
+</div>
+
+{pl_html}
+{f'<section class="card" style="margin-bottom:18px"><h2>Documentos recentes</h2><ul class="rec">{rec}</ul></section>' if rec else ''}
+
+<p class="note">Fontes: <a href="{e(M['fonte'])}" target="_blank" rel="noopener">Área Pública do SICAM (Câmara de Maricá)</a>. Dados coletados até {data(M['coletaAte'])}; página atualizada em {data(M['atualizado'])}.
+<b>Direito de resposta:</b> se algum número estiver errado, use o {resposta} e corrigimos com a fonte.</p>
+
+<section style="margin:26px 0"><h2>Outros vereadores</h2><div class="outros">{outros}</div></section>
+"""
+    desc = (f'{nome} ({v["partido"]}), vereador(a) de Maricá: {num(v["pct"], 1)}% de presença em {v["sessoes"]} sessões, '
+            f'{v["faltas"]} falta(s) sem justificativa, {num(v["propsTotal"])} documentos e {num(v["votos"])} votos. Dados oficiais da Câmara.')
+    ld = {'@context': 'https://schema.org', '@type': 'Person', 'name': nome, 'url': url,
+          'affiliation': {'@type': 'GovernmentOrganization', 'name': 'Câmara Municipal de Maricá'},
+          'memberOf': {'@type': 'Organization', 'name': v['partido']}}
+    if v.get('foto'):
+        ld['image'] = f'{URL}/{v["foto"]}'
+    og = f'{URL}/{v["foto"]}' if v.get('foto') else f'{URL}/img/og-lupa-marica.png'
+    return pagina(f'{nome} ({v["partido"]}): presença, votos e documentos | Lupa Maricá', desc, url, og, corpo, ld)
+
+
+def pagina_lista(D, vs):
+    M = D['meta']
+    cards = ''.join(
+        f'<a href="/vereador/{v["slug"]}/">'
+        + (f'<img src="/{e(v["foto"])}" alt="" loading="lazy" width="180" height="180">' if v.get('foto') else '<span class="ph"></span>')
+        + f'<div class="in"><b>{e(nome_bonito(v["nome"]))}</b><span>{e(v["partido"])}{"" if v["emExercicio"] else " · fora de exercício"}</span>'
+        f'<strong>{num(v["pct"], 1)}%</strong><span>presença em {v["sessoes"]} sessões</span></div></a>' for v in vs)
+    ativos = sum(v['emExercicio'] for v in vs)
+    corpo = f"""<p class="crumb"><a href="/">Início</a> › Vereadores</p>
+<h1>Os vereadores de Maricá</h1>
+<p class="sub">{ativos} em exercício e {len(vs) - ativos} que passaram pela Câmara no período. Toque num nome para ver presença, votos e documentos, com link para compartilhar.</p>
+<div class="lista">{cards}</div>
+<p class="note">Fonte: <a href="{e(M['fonte'])}" target="_blank" rel="noopener">Área Pública do SICAM</a>. Dados até {data(M['coletaAte'])}.</p>"""
+    return pagina('Vereadores de Maricá: presença, votos e documentos | Lupa Maricá',
+                  f'Os {ativos} vereadores em exercício na Câmara Municipal de Maricá (RJ): presença, faltas, votos e documentos de cada um, com fonte oficial.',
+                  f'{URL}/vereadores/', f'{URL}/img/og-lupa-marica.png', corpo)
+
+
+def sitemap(D, vs):
+    dia = D['meta']['atualizado']
+    urls = [('/', '1.0', 'daily'), ('/vereadores/', '0.9', 'daily')] + [(f'/vereador/{v["slug"]}/', '0.8', 'daily') for v in vs] + [('/terreno/', '0.6', 'weekly')]
+    corpo = ''.join(f'  <url>\n    <loc>{URL}{u}</loc>\n    <lastmod>{dia}</lastmod>\n    <changefreq>{c}</changefreq>\n    <priority>{p}</priority>\n  </url>\n' for u, p, c in urls)
+    (SITE / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{corpo}</urlset>\n', encoding='utf-8')
+
+
+def main():
+    D = carregar()
+    vs = sorted(D['vereadores'], key=lambda v: (not v['emExercicio'], slug(v['nome'])))
+    for v in vs:
+        v['slug'] = v.get('slug') or slug(v['nome'])
+    assert len({v['slug'] for v in vs}) == len(vs), 'slugs repetidos'
+    base = SITE / 'vereador'
+    vivos = set()
+    for v in vs:
+        d = base / v['slug']
+        d.mkdir(parents=True, exist_ok=True)
+        (d / 'index.html').write_text(pagina_vereador(v, D, vs), encoding='utf-8')
+        vivos.add(v['slug'])
+    for d in base.iterdir():                      # vereador que saiu da base: remove a página antiga
+        if d.is_dir() and d.name not in vivos:
+            for f in d.iterdir():
+                f.unlink()
+            d.rmdir()
+    (SITE / 'vereadores').mkdir(exist_ok=True)
+    (SITE / 'vereadores' / 'index.html').write_text(pagina_lista(D, vs), encoding='utf-8')
+    sitemap(D, vs)
+    print(f'PAGINAS: {len(vs)} vereadores + lista + sitemap ({len(vs) + 3} URLs)')
+
+
+if __name__ == '__main__':
+    main()
