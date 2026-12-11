@@ -49,6 +49,10 @@ def data(d):
     return '/'.join(reversed(d.split('-'))) if d else '—'
 
 
+def faltas_txt(n):
+    return 'nenhuma falta sem justificativa' if not n else ('1 falta sem justificativa' if n == 1 else f'{n} faltas sem justificativa')
+
+
 def carregar():
     txt = (SITE / 'dados.js').read_text(encoding='utf-8')
     return json.loads(txt[txt.index('=') + 1:].rstrip().rstrip(';'))
@@ -113,7 +117,7 @@ def pagina(titulo, desc, canon, og_img, corpo, ld=None):
 <meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canon)}"><meta name="theme-color" content="#111111">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="Lupa Maricá"><meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}">
-<meta property="og:image" content="{e(og_img)}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="{e(og_img)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Ccircle cx='17' cy='17' r='16' fill='%23111111'/%3E%3Ccircle cx='14.5' cy='14.5' r='7.2' fill='none' stroke='%23F1E8D6' stroke-width='2.6'/%3E%3Cpath d='M12 11.5a4 4 0 0 1 4.5-.8' fill='none' stroke='%23D93A1E' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='20' y1='20' x2='26' y2='26' stroke='%23D93A1E' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>{CSS}</style>{ld_tag}</head><body>
 <header class="top"><div class="w"><a class="brand" href="/">{LOGO}Lupa Maricá</a>
@@ -122,6 +126,51 @@ def pagina(titulo, desc, canon, og_img, corpo, ld=None):
 <footer><div class="w">Lupa Maricá · dados públicos oficiais de Maricá (RJ), com fonte em cada número. Publicado pela Vollare Intelligence. <a href="/#metodo">Como lemos os dados</a>.</div></footer>
 </body></html>
 """
+
+
+FONTES = Path(__file__).resolve().parent / 'fonts'
+
+
+def og_imagem(v, M):
+    """Imagem de prévia 1200x630 (WhatsApp, Facebook, X). Só gera se o Pillow estiver instalado:
+    no GitHub Pages ele está, então a imagem sai a cada publicação; sem ele, a página continua igual."""
+    try:
+        from PIL import Image, ImageDraw, ImageFont, ImageOps
+    except ImportError:
+        return False
+    W, H = 1200, 630
+    paper, ink, hot = (241, 232, 214), (17, 17, 17), (217, 58, 30)
+    im = Image.new('RGB', (W, H), paper)
+    d = ImageDraw.Draw(im)
+    F = lambda n, s: ImageFont.truetype(str(FONTES / n), s)
+    foto = SITE / (v.get('foto') or '')
+    x0 = 60
+    if v.get('foto') and foto.is_file():
+        ft = ImageOps.fit(Image.open(foto).convert('RGB'), (380, 470), centering=(0.5, 0.15))
+        d.rectangle((60 + 14, 60 + 14, 60 + 380 + 14, 60 + 470 + 14), fill=hot)
+        im.paste(ft, (60, 60))
+        d.rectangle((60, 60, 60 + 380, 60 + 470), outline=ink, width=4)
+        x0 = 490
+    nome = nome_bonito(v['nome']).upper()
+    d.text((x0, 66), 'CÂMARA MUNICIPAL DE MARICÁ' if v['emExercicio'] else 'CÂMARA DE MARICÁ · FORA DE EXERCÍCIO', font=F('AtkinsonHyperlegible-Bold.ttf', 26), fill=hot)
+    tam = 84
+    while tam > 40 and d.textlength(nome, font=F('Anton-Regular.ttf', tam)) > W - x0 - 50:
+        tam -= 4
+    d.text((x0, 100), nome, font=F('Anton-Regular.ttf', tam), fill=ink)
+    y = 100 + int(tam * 1.25)
+    d.text((x0, y), v['partido'], font=F('AtkinsonHyperlegible-Bold.ttf', 30), fill=(74, 67, 56))
+    d.text((x0, y + 52), f"{num(v['pct'], 1)}%", font=F('Anton-Regular.ttf', 150), fill=ink)
+    d.text((x0, y + 250), f"de presença em {v['sessoes']} sessões", font=F('AtkinsonHyperlegible-Bold.ttf', 30), fill=ink)
+    d.text((x0, y + 290), f"{faltas_txt(v['faltas'])} · {num(v['propsTotal'])} documentos",
+           font=F('AtkinsonHyperlegible-Regular.ttf', 26), fill=(74, 67, 56))
+    d.rectangle((0, H - 58, W, H), fill=ink)
+    d.rectangle((0, H - 64, W, H - 58), fill=hot)
+    d.text((60, H - 46), 'LUPA MARICÁ', font=F('Anton-Regular.ttf', 32), fill=paper)
+    d.text((270, H - 41), f"lupamarica.com · dados oficiais da Câmara até {data(M['coletaAte'])}",
+           font=F('AtkinsonHyperlegible-Regular.ttf', 24), fill=paper)
+    (SITE / 'og').mkdir(exist_ok=True)
+    im.save(SITE / 'og' / f"{v['slug']}.jpg", 'JPEG', quality=84)
+    return True
 
 
 def placar_do(v, P):
@@ -200,14 +249,14 @@ def pagina_vereador(v, D, todos):
 
 <section style="margin:26px 0"><h2>Outros vereadores</h2><div class="outros">{outros}</div></section>
 """
-    desc = (f'{nome} ({v["partido"]}), vereador(a) de Maricá: {num(v["pct"], 1)}% de presença em {v["sessoes"]} sessões, '
-            f'{v["faltas"]} falta(s) sem justificativa, {num(v["propsTotal"])} documentos e {num(v["votos"])} votos. Dados oficiais da Câmara.')
+    desc = (f'{nome} ({v["partido"]}), na Câmara Municipal de Maricá: {num(v["pct"], 1)}% de presença em {v["sessoes"]} sessões, '
+            f'{faltas_txt(v["faltas"])}, {num(v["propsTotal"])} documentos e {num(v["votos"])} votos. Dados oficiais da Câmara.')
     ld = {'@context': 'https://schema.org', '@type': 'Person', 'name': nome, 'url': url,
           'affiliation': {'@type': 'GovernmentOrganization', 'name': 'Câmara Municipal de Maricá'},
           'memberOf': {'@type': 'Organization', 'name': v['partido']}}
     if v.get('foto'):
         ld['image'] = f'{URL}/{v["foto"]}'
-    og = f'{URL}/{v["foto"]}' if v.get('foto') else f'{URL}/img/og-lupa-marica.png'
+    og = f'{URL}/og/{v["slug"]}.jpg'
     return pagina(f'{nome} ({v["partido"]}): presença, votos e documentos | Lupa Maricá', desc, url, og, corpo, ld)
 
 
@@ -244,11 +293,13 @@ def main():
     assert len({v['slug'] for v in vs}) == len(vs), 'slugs repetidos'
     base = SITE / 'vereador'
     vivos = set()
+    imgs = 0
     for v in vs:
         d = base / v['slug']
         d.mkdir(parents=True, exist_ok=True)
         (d / 'index.html').write_text(pagina_vereador(v, D, vs), encoding='utf-8')
         vivos.add(v['slug'])
+        imgs += og_imagem(v, D['meta'])
     for d in base.iterdir():                      # vereador que saiu da base: remove a página antiga
         if d.is_dir() and d.name not in vivos:
             for f in d.iterdir():
@@ -257,7 +308,7 @@ def main():
     (SITE / 'vereadores').mkdir(exist_ok=True)
     (SITE / 'vereadores' / 'index.html').write_text(pagina_lista(D, vs), encoding='utf-8')
     sitemap(D, vs)
-    print(f'PAGINAS: {len(vs)} vereadores + lista + sitemap ({len(vs) + 3} URLs)')
+    print(f'PAGINAS: {len(vs)} vereadores + lista + sitemap ({len(vs) + 3} URLs); imagens de prévia: {imgs or "puladas (sem Pillow)"}')
 
 
 if __name__ == '__main__':
