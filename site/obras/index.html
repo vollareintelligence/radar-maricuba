@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<base href="/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obras de Maricá: mapa das obras e obras paralisadas | Lupa Maricá</title>
+<meta name="description" content="Mapa das obras públicas de Maricá, com as obras paralisadas, o motivo informado e a fonte oficial da Prefeitura. Veja também Maricá em 3D.">
+<meta name="keywords" content="Lupa Maricá, Prefeitura de Maricá, Câmara Municipal de Maricá, vereadores de Maricá, transparência Maricá, gastos públicos Maricá, obras paradas Maricá, gastômetro Maricá, dados abertos Maricá RJ, Cidadão Fiscalizador">
+<meta name="author" content="Vollare Intelligence">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://lupamarica.com/obras/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lupa Maricá">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Obras de Maricá: mapa das obras e obras paralisadas | Lupa Maricá">
+<meta property="og:description" content="Mapa das obras públicas de Maricá, com as obras paralisadas, o motivo informado e a fonte oficial da Prefeitura. Veja também Maricá em 3D.">
+<meta property="og:url" content="https://lupamarica.com/obras/">
+<meta property="og:image" content="https://lupamarica.com/img/og-lupa-marica.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lupa Maricá — Dados públicos em claro da Prefeitura e Câmara de Maricá (RJ)">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lupa Maricá — Prefeitura e Câmara de Maricá (RJ) em dados oficiais">
+<meta name="twitter:description" content="Gastômetro, placar dos 21 vereadores, empresas, obras paradas e Cidadão Fiscalizador. Fonte oficial em cada número.">
+<meta name="twitter:image" content="https://lupamarica.com/img/og-lupa-marica.png">
+
+<link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="vendor/MarkerCluster.css">
+<style>
+/* ===== LUPA MARICÁ — TEMA CARTAZ v5 (DESIGN.md / taste-design) ===== */
+@font-face{font-family:"Anton";src:url(fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  --ink:#111111;
+  --ink-soft:#1D1C1A;
+  --paper:#F1E8D6;
+  --card:#FBF6EA;
+  --muted:#E3D8C0;
+  --muted-fg:#4A4338;
+  --hot:#D93A1E;
+  --hot-text:#B72E14;
+  --hot-soft:#FFB199;
+  --good:#1F7A4D;
+  --warn:#B45309;
+  --primary:#111111;
+  --secondary:#2B2B2B;
+  --accent:#B72E14;
+  --on-accent:#FFFFFF;
+  --bg:#F1E8D6;
+  --fg:#111111;
+  --border:#111111;
+  --line:#C9BDA6;
+  --ring:#111111;
+  --radius:0px;
+  --c-pres:#111111;
+  --c-just:#8A7F6A;
+  --c-falta:#D93A1E;
+  --c-lic:#6B6558;
+  --disp:"Anton","Impact","Arial Narrow",sans-serif;
+  --body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,Menlo,Consolas,monospace;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px;overflow-x:clip}
+body{
+  margin:0;
+  font-family:var(--body);
+  font-size:17px;
+  line-height:1.58;
+  color:var(--fg);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:clip;
+}
+img,svg{max-width:100%}
+a{color:var(--hot-text);text-underline-offset:3px;text-decoration-thickness:1.5px}
+a:hover{color:var(--ink)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{
+  outline:3px solid var(--hot);
+  outline-offset:3px;
+}
+
+.skip{
+  position:absolute;left:-9999px;top:8px;
+  background:var(--ink);color:var(--paper);
+  padding:10px 16px;font-weight:700;z-index:3000;
+  border:2px solid var(--hot);text-decoration:none;
+}
+.skip:focus{left:8px}
+
+.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(16px,3vw,28px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== HEADER (STICKY, 1 LINHA NO PC, GAVETA NO MOBILE) ===== */
+header.top{
+  position:sticky;top:0;z-index:2000;
+  background:var(--ink);
+  color:var(--paper);
+  border-bottom:5px solid var(--hot);
+}
+header.top .wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;min-height:62px;
+}
+.brand{
+  font-family:var(--disp);font-weight:400;font-size:21px;
+  text-transform:uppercase;letter-spacing:.6px;
+  display:inline-flex;align-items:center;gap:10px;
+  color:var(--paper);text-decoration:none;white-space:nowrap;flex:none;
+}
+.brand:hover{color:#fff}
+.brand svg{flex:none}
+.menubtn{display:none}
+
+nav.menu{
+  display:flex;align-items:center;gap:2px;flex-wrap:nowrap;
+}
+nav.menu a{
+  color:#EDE3CD;text-decoration:none;
+  font-weight:700;font-size:13.5px;text-transform:uppercase;letter-spacing:.45px;
+  padding:8px 11px;min-height:44px;
+  display:inline-flex;align-items:center;white-space:nowrap;
+  border-bottom:3px solid transparent;
+  transition:background-color .15s var(--ease),color .15s var(--ease),border-color .15s var(--ease);
+}
+nav.menu a:hover{background:#23201C;color:#fff}
+nav.menu a[aria-current="true"]{color:#fff;border-bottom-color:var(--hot)}
+nav.menu a.mob-only{display:none}
+
+/* ===== HERO ASSIMÉTRICO (2 COLUNAS NO PC, EMPILHADO NO MOBILE) ===== */
+.hero{
+  background:var(--paper);
+  color:var(--ink);
+  padding:clamp(30px,5vw,56px) 0 clamp(54px,6vw,76px);
+  border-bottom:3px solid var(--ink);
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(300px,.85fr);
+  gap:clamp(24px,4vw,48px);
+  align-items:end;
+}
+.hero .kick{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--disp);letter-spacing:1.1px;font-size:14.5px;
+  color:var(--hot-text);margin:0 0 12px;text-transform:uppercase;
+}
+.hero .kick::before{
+  content:"";width:10px;height:10px;background:var(--hot);display:inline-block;flex:none;
+}
+.hero h1{
+  font-family:var(--disp);font-weight:400;text-transform:uppercase;
+  font-size:clamp(46px,8.2vw,106px);line-height:.92;
+  margin:0 0 20px;letter-spacing:0;max-width:none;
+}
+.hero h1 .a{display:block;color:var(--ink)}
+.hero h1 .a::before{content:".";color:var(--hot)}
+.hero h1 .b{
+  display:inline-block;background:var(--ink);color:var(--paper);
+  padding:.05em .18em .05em;margin-top:.06em;
+}
+.hero h1 .c{display:block;color:var(--hot);font-size:.58em;margin-top:.2em}
+
+.hero .escopo{
+  border-left:5px solid var(--hot);
+  padding:10px 14px;
+  background:var(--card);
+  margin:0 0 18px;
+  max-width:60ch;
+  font-size:16.5px;
+  line-height:1.5;
+  color:var(--ink);
+}
+.hero-actions{
+  display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;
+  margin-top:6px;
+}
+.cta-main{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:48px;padding:10px 22px;
+  background:var(--hot);color:#111;
+  font-family:var(--disp);font-size:20px;text-transform:uppercase;letter-spacing:.6px;
+  text-decoration:none;border:2px solid var(--ink);
+  box-shadow:4px 4px 0 var(--ink);
+  transition:transform .15s var(--ease),box-shadow .15s var(--ease),background-color .15s var(--ease);
+}
+.cta-main:hover{background:var(--ink);color:var(--paper);transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--hot)}
+.cta-main:active{transform:translate(1px,1px);box-shadow:2px 2px 0 var(--ink)}
+.cta-ghost{
+  display:inline-flex;align-items:center;min-height:44px;padding:6px 4px;
+  font-weight:700;font-size:15.5px;color:var(--ink);text-decoration:underline;
+}
+.cta-ghost:hover{color:var(--hot-text)}
+
+.hero-panel{
+  background:var(--ink);color:var(--paper);
+  padding:clamp(20px,2.5vw,28px);
+  border:3px solid var(--ink);
+  box-shadow:7px 7px 0 var(--hot);
+  display:flex;flex-direction:column;gap:14px;
+}
+.hero-panel .hp-tag{
+  font-family:var(--disp);font-size:13.5px;letter-spacing:1px;
+  text-transform:uppercase;color:var(--hot-soft);margin:0;
+}
+.bignum{
+  display:flex;flex-direction:column;gap:6px;
+  margin:0;padding:0;border:0;
+}
+.bignum b{
+  font-family:var(--disp);font-weight:400;
+  font-size:clamp(44px,5.6vw,72px);line-height:.98;
+  color:var(--paper);font-variant-numeric:tabular-nums;
+}
+.bignum span{
+  font-weight:700;text-transform:uppercase;letter-spacing:.45px;
+  font-size:13.5px;color:#D8CDB4;line-height:1.35;
+}
+.hero-panel .hp-rule{
+  border-top:1px solid rgba(241,232,214,.22);
+  padding-top:12px;margin:0;
+  font-size:14.5px;line-height:1.48;color:#E5DAC3;
+}
+.hero-panel .stamp{
+  font-size:13px;color:#B8AC96;margin:0;
+  font-variant-numeric:tabular-nums;
+}
+.atalhos{display:none}
+
+/* ===== FAIXA DE KPIS (SOBREPOSTA AO RODAPÉ DO HERO) ===== */
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:14px;
+  margin-top:-36px;
+  position:relative;z-index:2;
+}
+.stat{
+  background:var(--ink);color:var(--paper);
+  border:2px solid var(--ink);border-radius:0;
+  padding:16px 18px;
+  box-shadow:5px 5px 0 var(--hot);
+}
+.stat b{
+  display:block;font-family:var(--disp);font-weight:400;
+  font-size:clamp(30px,4vw,44px);line-height:1.05;
+  color:var(--paper);letter-spacing:.3px;
+  font-variant-numeric:tabular-nums;
+}
+.stat span{display:block;margin-top:4px;color:#D8CDB4;font-size:14.5px;line-height:1.3}
+
+/* ===== SEÇÕES & TIPOGRAFIA EDITORIAL ===== */
+section{padding:clamp(44px,6vw,72px) 0 10px}
+section>.wrap>h2{
+  font-family:var(--disp);font-weight:400;text-transform:uppercase;
+  font-size:clamp(32px,5.2vw,60px);line-height:.98;
+  color:var(--ink);margin:0 0 12px;letter-spacing:.2px;
+}
+section>.wrap>h2::before{content:".";color:var(--hot)}
+.lead,.sub{color:var(--muted-fg);max-width:66ch;margin:0 0 20px;font-size:17px}
+.sh{
+  font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.4px;
+  font-size:clamp(22px,3vw,28px);margin:28px 0 12px;color:var(--ink);
+}
+.note{font-size:14.5px;color:var(--muted-fg)}
+.source{font-size:13.5px;color:var(--muted-fg);margin-top:12px;line-height:1.45}
+
+/* ===== CARDS & CONTAINERS (SEM RUÍDO EXCESSIVO DE SOMBRAS) ===== */
+.card{
+  background:var(--card);
+  border:2px solid var(--ink);
+  border-radius:0;
+  padding:clamp(16px,2.2vw,22px);
+}
+.explain{
+  background:var(--ink);color:var(--paper);
+  border:0;border-left:7px solid var(--hot);border-radius:0;
+  padding:14px 16px;font-size:15.5px;line-height:1.5;margin-bottom:16px;
+}
+.explain a{color:var(--hot-soft)}
+.pill{
+  display:inline-block;font-size:12.5px;font-weight:700;
+  padding:3px 9px;border-radius:0;
+  background:var(--ink);color:var(--paper);white-space:nowrap;
+}
+.pill.warn{background:#FEF3C7;color:#7C2D12;border:1px solid #7C2D12}
+
+/* ===== CONTROLES, FILTROS E INPUTS ===== */
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.btn{
+  font:inherit;font-weight:700;font-size:15px;
+  min-height:44px;padding:8px 14px;border-radius:0;
+  border:2px solid var(--ink);background:var(--card);color:var(--ink);
+  cursor:pointer;
+  transition:background-color .15s var(--ease),color .15s var(--ease),transform .12s var(--ease);
+}
+.seg button:hover,.btn:hover{background:var(--hot);color:#111}
+.seg button:active,.btn:active{transform:translateY(1px)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.btn.primary{background:var(--hot);color:#111;border-color:var(--ink)}
+input[type=search],select{
+  font:inherit;font-weight:700;font-size:15.5px;
+  min-height:44px;padding:8px 12px;border-radius:0;
+  border:2px solid var(--ink);background:var(--card);color:var(--ink);
+  max-width:100%;
+}
+input[type=search]:focus,select:focus{background:#fff}
+label.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;font-size:15.5px}
+label.chk input{width:20px;height:20px;accent-color:var(--hot)}
+
+/* ===== GASTÔMETRO ===== */
+#gastometro{
+  background:var(--ink);color:var(--paper);
+  border-bottom:4px solid var(--hot);
+  margin-top:clamp(36px,5vw,56px);
+  padding:clamp(40px,5.5vw,64px) 0 clamp(44px,5.5vw,64px);
+}
+#gastometro>.wrap>h2{color:var(--paper)}
+#gastometro .gk{
+  font-family:var(--disp);letter-spacing:1.1px;text-transform:uppercase;
+  color:var(--hot-soft);margin:0 0 6px;font-size:14.5px;
+}
+#gastometro .gintro{max-width:64ch;font-size:17.5px;margin:0 0 22px;color:#E5DAC3}
+#gastometro .gcards,.gcards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;
+}
+#gastometro .gc,.gc{
+  background:var(--paper);color:var(--ink);
+  padding:18px 18px 16px;
+  border:2px solid var(--ink);
+  box-shadow:6px 6px 0 var(--hot);
+}
+.gc h3{
+  font-family:var(--disp);font-weight:400;text-transform:uppercase;
+  letter-spacing:.5px;font-size:21px;margin:0 0 4px;color:var(--ink);
+}
+.gc .gsub{font-size:14px;margin:0 0 10px;color:var(--muted-fg)}
+.gc .gnum{
+  font-family:var(--disp);font-weight:400;color:var(--hot-text);
+  font-size:clamp(28px,4.5vw,40px);line-height:1.05;
+  font-variant-numeric:tabular-nums;word-break:break-word;
+}
+.gc .gtaxa{font-weight:700;font-size:15px;margin:8px 0 3px;font-variant-numeric:tabular-nums}
+.gc .gmor{font-size:14.5px;margin:0 0 10px;color:var(--secondary);font-variant-numeric:tabular-nums}
+.gc .gfonte{font-size:13px;margin:0}
+.gc .gfonte a{color:var(--hot-text)}
+#gastometro .gentrega{
+  margin-top:22px;border:2px solid rgba(241,232,214,.45);
+  padding:18px;background:rgba(255,255,255,.03);
+}
+#gastometro .gentrega h3{
+  font-family:var(--disp);font-weight:400;text-transform:uppercase;
+  font-size:21px;margin:0 0 10px;color:var(--paper);letter-spacing:.4px;
+}
+#gastometro .gentrega .gl{display:flex;flex-wrap:wrap;gap:14px 32px}
+#gastometro .gentrega .gl div{min-width:130px}
+#gastometro .gentrega b{
+  display:block;font-family:var(--disp);font-weight:400;
+  font-size:32px;line-height:1.05;color:#fff;font-variant-numeric:tabular-nums;
+}
+#gastometro .gentrega span{font-size:14px;color:#D8CDB4}
+#gastometro .gsl{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:9px}
+#gastometro .gsl li{
+  display:grid;grid-template-columns:minmax(130px,32%) 1fr auto;
+  gap:10px;align-items:center;font-size:14.5px;font-variant-numeric:tabular-nums;
+}
+#gastometro .gsb{background:rgba(241,232,214,.16);height:14px}
+#gastometro .gsb i{display:block;height:100%;background:var(--hot)}
+#gastometro .gnota{max-width:72ch;font-size:14.5px;margin:18px 0 0;color:#DDD2BC;line-height:1.5}
+#gastometro .gnota a{color:var(--hot-soft)}
+#gastometro .gnota details{margin-top:8px}
+#gastometro .gnota summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--paper)}
+
+/* ===== BARRAS & RANKINGS ===== */
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.bar-row{display:grid;grid-template-columns:minmax(150px,270px) 1fr;gap:12px;align-items:center}
+.bar-row .who{
+  display:flex;align-items:center;gap:10px;min-width:0;
+  background:none;border:0;padding:0;font:inherit;color:var(--ink);
+  cursor:pointer;text-align:left;min-height:44px;
+}
+.bar-row .who:hover .nm{text-decoration:underline;color:var(--hot-text)}
+.nm{font-weight:700;line-height:1.2}
+.rk{width:28px;text-align:right;color:var(--muted-fg);flex:none;font-variant-numeric:tabular-nums;font-weight:700}
+.avatar{
+  width:36px;height:36px;border-radius:50%;object-fit:cover;
+  background:var(--muted);flex:none;display:grid;place-items:center;
+  font-size:13px;font-weight:700;color:var(--secondary);border:1.5px solid var(--ink);
+}
+.track{position:relative;height:24px;background:var(--muted);border-radius:0;overflow:hidden;display:flex}
+.seg-pres{background:var(--c-pres)}
+.seg-just{background:repeating-linear-gradient(45deg,var(--c-just) 0 6px,#A89E8A 6px 12px)}
+.seg-falta{background:var(--c-falta)}
+.seg-lic{background:repeating-linear-gradient(135deg,var(--c-lic) 0 4px,#9C9486 4px 8px)}
+.seg-one{background:var(--hot-text)}
+.val{font-variant-numeric:tabular-nums;font-weight:700;margin-left:8px;color:var(--ink);white-space:nowrap}
+.bar-row .tr{display:flex;align-items:center;min-width:0}
+.bar-row .tr .track{flex:1}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin:6px 0 14px;font-size:14.5px}
+.legend i{display:inline-block;width:18px;height:12px;margin-right:6px;vertical-align:-1px}
+
+/* ===== TABELAS ===== */
+.tscroll{overflow-x:auto;border:2px solid var(--ink);border-radius:0;background:var(--card);-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--muted);color:var(--ink);font-weight:700;position:sticky;top:0;border-bottom:2px solid var(--ink)}
+tbody tr:hover{background:rgba(217,58,30,.05)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+
+/* ===== CARDS DE VEREADORES ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:16px}
+.vcard{
+  display:flex;flex-direction:column;
+  background:var(--card);border:2px solid var(--ink);border-radius:0;
+  overflow:hidden;cursor:pointer;text-align:left;font:inherit;padding:0;color:inherit;
+  transition:transform .15s var(--ease),box-shadow .15s var(--ease);
+}
+.vcard:hover{box-shadow:5px 5px 0 var(--hot);transform:translate(-2px,-2px)}
+.vcard:active{transform:translate(0,0);box-shadow:2px 2px 0 var(--ink)}
+.vcard img,.vcard .ph{
+  width:100%;aspect-ratio:1/1;object-fit:cover;
+  background:var(--muted);display:grid;place-items:center;
+  font-size:40px;font-weight:700;color:var(--secondary);
+  border-bottom:2px solid var(--ink);
+}
+.vcard .in{padding:12px 14px 14px}
+.vcard h3{margin:0;font-size:18px;color:var(--ink);line-height:1.2}
+.vcard .sub{font-size:13.5px;color:var(--muted-fg);margin:2px 0 0}
+.vcard .big{
+  font-family:var(--disp);font-weight:400;font-size:32px;line-height:1.05;
+  color:var(--ink);margin-top:8px;font-variant-numeric:tabular-nums;
+}
+
+/* ===== MODAL FICHA DO VEREADOR (UNIFICADO NO TEMA CARTAZ) ===== */
+dialog{
+  border:3px solid var(--ink);border-radius:0;padding:0;
+  max-width:780px;width:calc(100% - 20px);max-height:92dvh;
+  background:var(--paper);color:var(--ink);
+  box-shadow:10px 10px 0 var(--hot);
+}
+dialog::backdrop{background:rgba(17,17,17,.72)}
+.dlg-h{
+  display:flex;gap:14px;align-items:center;
+  padding:16px 20px;border-bottom:3px solid var(--ink);
+  position:sticky;top:0;background:var(--ink);color:var(--paper);z-index:2;
+}
+.dlg-h img,.dlg-h .ph{
+  width:68px;height:68px;border-radius:50%;object-fit:cover;
+  background:var(--muted);color:var(--ink);border:3px solid var(--paper);
+  display:grid;place-items:center;font-weight:700;font-size:22px;flex:none;
+}
+.dlg-h h3{margin:0;font-family:var(--disp);font-weight:400;font-size:26px;text-transform:uppercase;letter-spacing:.4px}
+.dlg-h .sub{color:#D8CDB4;margin:2px 0 0;font-size:14px}
+.dlg-h .close{margin-left:auto;min-width:44px;background:var(--hot);color:#111;border-color:var(--paper)}
+.dlg-h .close:hover{background:var(--paper);color:var(--ink)}
+.dlg-b{padding:18px 20px 26px;display:grid;gap:18px}
+.dlg-b h4{
+  margin:0 0 8px;font-family:var(--disp);font-weight:400;
+  text-transform:uppercase;font-size:20px;color:var(--ink);letter-spacing:.3px;
+}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.kv div{background:var(--card);border:2px solid var(--ink);border-radius:0;padding:10px 12px}
+.kv b{display:block;font-family:var(--disp);font-weight:400;font-size:26px;line-height:1.05;color:var(--ink);font-variant-numeric:tabular-nums}
+.kv span{font-size:13px;color:var(--muted-fg)}
+ul.rec{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.rec li{background:var(--card);border:1.5px solid var(--ink);border-radius:0;padding:10px 12px;font-size:15px}
+
+/* ===== MEU RANKING & PÓDIO DO MÊS ===== */
+.sliders{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:14px}
+.sl label{display:flex;justify-content:space-between;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.sl input[type=range]{width:100%;height:44px;accent-color:var(--hot)}
+
+.pod{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:end;gap:10px;max-width:840px;margin:20px auto 8px}
+.pod .lug{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+.pod .face{width:112px;height:112px;border-radius:50%;object-fit:cover;border:4px solid var(--ink);background:var(--muted);display:block}
+.pod .p1 .face{width:144px;height:144px}
+.pod .nm{font-weight:700;font-size:18px;line-height:1.15;margin:8px 0 0;overflow-wrap:anywhere}
+.pod .pt{font-size:13px;color:var(--muted-fg)}
+.pod .mt{font-size:13px;line-height:1.35;margin:4px 0 8px;color:var(--fg)}
+.pod .mt b.cu{color:var(--hot-text)}
+.pod .ver{
+  font:inherit;font-weight:700;font-size:14px;
+  background:var(--ink);color:var(--paper);border:2px solid var(--ink);
+  padding:8px 12px;cursor:pointer;min-height:44px;margin-bottom:6px;
+  transition:background-color .15s var(--ease),color .15s var(--ease);
+}
+.pod .ver:hover,.pod .ver:focus-visible{background:var(--hot);color:#111}
+.pod .of{font-size:12px;margin-bottom:8px}
+.pod .deg{
+  width:100%;color:#fff;font-family:var(--disp);
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+  padding-top:10px;border:3px solid var(--ink);border-bottom:0;
+}
+.pod .deg .n{font-size:56px;line-height:1;font-variant-numeric:tabular-nums}
+.pod .deg .sc{font-size:20px;font-variant-numeric:tabular-nums}
+.pod.ruim .deg{background:var(--hot)}
+.pod.bom .deg{background:var(--good)}
+.pod .p1 .deg{height:190px}.pod .p2 .deg{height:140px}.pod .p3 .deg{height:100px}
+.pod-base{max-width:840px;margin:0 auto;height:14px;background:var(--ink)}
+
+.pl-pod{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:14px 0}
+.pl-c{background:var(--card);border:3px solid var(--ink);padding:14px;position:relative}
+.pl-c.ruim{box-shadow:6px 6px 0 var(--hot)}.pl-c.bom{box-shadow:6px 6px 0 var(--good)}
+.pl-c .pos{position:absolute;top:-16px;left:12px;background:var(--ink);color:#fff;font-family:var(--disp);font-size:22px;padding:2px 10px}
+.pl-c img,.pl-c .ph{width:72px;height:72px;object-fit:cover;border-radius:50%;float:right;margin-left:8px;border:2px solid var(--ink)}
+.pl-c h3{margin:8px 0 2px;font-size:22px}
+.pl-c .nt{font-family:var(--disp);font-size:44px;line-height:1;font-variant-numeric:tabular-nums}
+.pl-c ul{margin:8px 0 0;padding-left:18px;font-size:15px}
+.pl-c .cu{font-weight:700;color:var(--hot-text)}
+.pl-h{font-family:var(--disp);text-transform:uppercase;font-size:26px;margin:24px 0 4px}
+.pl-t{width:100%;border-collapse:collapse;font-size:14px}
+.pl-t th,.pl-t td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:right;font-variant-numeric:tabular-nums}
+.pl-t th:nth-child(-n+2),.pl-t td:nth-child(-n+2){text-align:left}
+.formula{font-family:var(--mono);font-size:13.5px;background:var(--muted);border:1.5px solid var(--ink);padding:12px;overflow-x:auto;white-space:pre-wrap}
+
+/* ===== GRÁFICOS ===== */
+.chart{width:100%;height:auto;display:block}
+.chart text{font-family:inherit;font-size:12px;fill:var(--muted-fg)}
+.vtabs{display:flex;gap:4px;flex-wrap:wrap}
+.vbars{display:flex;align-items:flex-end;gap:4px;height:150px;border-bottom:2px solid var(--ink)}
+.vbars div{flex:1;background:var(--hot-text);min-width:6px;position:relative}
+.vbars div.nov{background:repeating-linear-gradient(45deg,#8A7F6A 0 5px,#C9BDA6 5px 10px)}
+.vlab{display:flex;gap:4px;font-size:11px;color:var(--muted-fg);margin-top:4px;font-variant-numeric:tabular-nums}
+.vlab span{flex:1;text-align:center;min-width:6px;overflow:hidden}
+
+/* ===== PREFEITURA (FAIXA ESCURA) ===== */
+#prefeitura{
+  background:var(--ink);color:var(--paper);
+  margin-top:clamp(44px,6vw,68px);
+  padding:clamp(44px,6vw,68px) 0 clamp(48px,6vw,72px);
+  border-top:5px solid var(--hot);
+  border-bottom:5px solid var(--hot);
+}
+#prefeitura>.wrap>h2{color:var(--paper)}
+#prefeitura .sh{color:var(--paper)}
+#prefeitura .lead,#prefeitura .sub,#prefeitura .note,#prefeitura .source{color:#D8CDB4}
+#prefeitura a{color:var(--hot-soft)}
+#prefeitura .card,#prefeitura details,#prefeitura .stat{color:var(--ink)}
+#prefeitura .stat{background:var(--paper);box-shadow:5px 5px 0 var(--hot)}
+#prefeitura .stat b{color:var(--ink)}
+#prefeitura .stat span{color:var(--muted-fg)}
+#prefeitura .card a,#prefeitura details a{color:var(--hot-text)}
+#prefeitura .card .note,#prefeitura .card .source,#prefeitura details .note,#prefeitura details .source{color:var(--muted-fg)}
+#prefeitura .explain{background:#1D1B18;border-left:7px solid var(--hot)}
+.big3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:12px 0 18px}
+.big3 .stat b{font-size:clamp(24px,3.2vw,32px)}
+
+/* ===== PROMESSAS & NATAL (UNIFICADOS NO TEMA CARTAZ) ===== */
+.prom-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:0 0 18px}
+.prom-top img{width:132px;height:auto;border:3px solid var(--ink);border-radius:0;box-shadow:5px 5px 0 var(--hot)}
+.prom-top p{flex:1;min-width:240px;margin:0}
+.plist{
+  list-style:none;padding:0;margin:0 0 20px;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px 16px;
+}
+.plist li{
+  background:var(--card);border:2px solid var(--ink);border-radius:0;
+  padding:10px 12px;display:flex;gap:10px;align-items:baseline;
+}
+.plist .ic{font-size:1.15em}
+.plist a{font-weight:700;color:var(--ink)}
+.plist small{display:block;color:var(--muted-fg);font-size:13.5px}
+.plist .leg{grid-column:1/-1;background:none;border:0;padding:0;font-size:15px}
+.prom-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.pcard{
+  background:var(--card);border:2px solid var(--ink);border-radius:0;
+  padding:16px;display:flex;flex-direction:column;gap:10px;
+}
+.pcard h3{margin:0;font-size:18px;line-height:1.25;color:var(--ink)}
+.pq{display:flex;align-items:center;gap:12px}
+.pq b{font-family:var(--disp);font-size:3.1em;line-height:.9;color:var(--hot-text);font-variant-numeric:tabular-nums}
+.pq span{font-weight:700;font-size:1.08em}
+.pcard.parcial .pq b{color:#8A5A00}
+.pcard.prazo .pq b{color:#475569}
+.pcard .dito{background:var(--paper);border-left:4px solid var(--ink);border-radius:0;padding:8px 10px;font-size:15px}
+.pcard .imp{font-size:14px;border-top:1px dashed var(--ink);padding-top:8px;margin:0}
+.pcard .imp small{color:var(--muted-fg)}
+.pcard .quando{font-size:13.5px;color:var(--muted-fg)}
+
+/* ===== EMPRESAS ===== */
+#empresas .explain{margin:0 0 16px}
+#empresas .stats{margin-top:8px}
+details.emp{
+  background:var(--card);border:2px solid var(--ink);border-radius:0;
+  padding:12px 14px;margin:8px 0;
+}
+details.emp>summary{cursor:pointer;min-height:44px;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+details.emp .rk{display:inline-block;min-width:28px;color:var(--muted-fg);font-weight:700}
+#buscaEmp{width:100%;max-width:440px}
+
+/* ===== OBRAS & MAPA ===== */
+#obras>.wrap>h2{background:var(--hot);display:inline-block;padding:.05em .22em .01em;color:var(--ink)}
+#obras>.wrap>h2::before{color:var(--ink)}
+.cols{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}
+.mapbox{height:480px;border-radius:0;border:2px solid var(--ink);overflow:hidden;background:var(--muted)}
+.mapfb{width:100%;height:100%;display:block}
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:8px;max-height:480px;overflow:auto}
+.olist li button{
+  width:100%;text-align:left;font:inherit;font-size:15px;
+  background:var(--paper);border:2px solid var(--ink);border-radius:0;
+  padding:10px 12px;cursor:pointer;min-height:44px;
+  transition:background-color .12s var(--ease);
+}
+.olist li button:hover,.olist li button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.olist li button[aria-pressed="true"] .num,.olist li button:hover .num{background:var(--hot);color:#111}
+.num{
+  display:inline-grid;place-items:center;min-width:26px;height:26px;
+  background:var(--ink);color:var(--paper);font-size:13px;font-weight:700;margin-right:8px;
+}
+.leaflet-container{font-family:var(--body)}
+.leaflet-popup-content{font-family:var(--body);font-size:14px;line-height:1.4}
+.leaflet-popup-content b{font-size:15px}
+.mk{display:flex;align-items:center;justify-content:center;width:28px;height:28px;font:700 14px/1 var(--disp);border:2px solid #111;box-shadow:0 0 0 2px #fff}
+.mk.concluida{background:#1E8E3E;color:#fff;border-radius:50%}
+.mk.andamento{background:#1F6FB5;color:#fff;border-radius:2px;transform:rotate(45deg)}
+.mk.andamento span{transform:rotate(-45deg)}
+.mk.paralisada{background:#F2B200;color:#111;border-radius:0}
+.mk.problema{background:#D32F2F;color:#fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+.mk.problema span{transform:rotate(45deg)}
+.mk.problema.apx{background:#fff;color:#D32F2F;border-color:#D32F2F}
+.mk.relato{background:#6A1B9A;color:#fff;border-radius:50%}.sw.relato{background:#6A1B9A}
+.sw{display:inline-block;width:18px;height:18px;border:2px solid #111;vertical-align:-4px;margin-right:6px}
+.sw.concluida{background:#1E8E3E;border-radius:50%}
+.sw.andamento{background:#1F6FB5;border-radius:2px;transform:rotate(45deg) scale(.8)}
+.sw.paralisada{background:#F2B200}
+.sw.problema{background:#D32F2F;border-radius:50% 50% 50% 0;transform:rotate(-45deg) scale(.9)}
+.cl{display:flex;align-items:center;justify-content:center;width:38px;height:38px;background:#111;color:#F1E8D6;font:400 17px/1 var(--disp);border:3px solid #F1E8D6;box-shadow:0 0 0 2px #111}
+.cl.par{border-color:#F2B200}.cl.pr{border-color:#D32F2F}
+.mapdica{display:none;margin:8px 0 0}
+
+/* ===== EM BREVE & METODOLOGIA ===== */
+.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.soon .card h3{margin:0 0 6px;font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:22px;color:var(--ink)}
+details.card summary,#metodo details summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;display:flex;align-items:center}
+#metodo details{border-top:1px solid var(--line);padding-top:6px}
+#metodo details:first-child{border-top:0;padding-top:0}
+details.mcol{border-top:2px solid var(--paper);padding:4px 0}
+#empresas details.mcol{border-top-color:var(--ink)}
+details.mcol>summary{
+  font-family:var(--disp);font-size:24px;text-transform:uppercase;
+  min-height:52px;display:flex;align-items:center;cursor:pointer;
+}
+#prefeitura details.mcol>summary{color:var(--paper)}
+details.mcol[open]>summary{margin-bottom:10px}
+
+/* ===== FOOTER (2 COLUNAS NO PC, 1 NO MOBILE) ===== */
+footer{
+  margin-top:clamp(48px,6vw,76px);
+  background:var(--ink);color:#D8CDB4;
+  border-top:6px solid var(--hot);
+  padding:clamp(32px,4.5vw,48px) 0 clamp(36px,5vw,52px);
+  font-size:15px;
+}
+.foot-grid{
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr);
+  gap:24px 36px;
+  align-items:start;
+}
+footer a{color:var(--hot-soft)}
+footer h2{
+  font-family:var(--disp);font-weight:400;text-transform:uppercase;
+  letter-spacing:.5px;color:#fff;font-size:24px;margin:0 0 10px;
+}
+footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
+
+/* ===== RESPONSIVO TABLET & MOBILE ===== */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:22px}
+  .cols{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media (max-width:860px){
+  header.top .wrap{flex-wrap:wrap;min-height:58px;gap:8px;padding-top:6px;padding-bottom:6px}
+  .brand{font-size:16px;gap:8px;min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis}
+  .brand svg{width:26px;height:26px}
+  .menubtn{
+    display:inline-flex;align-items:center;justify-content:center;flex:none;
+    min-height:44px;padding:0 13px;
+    font-family:var(--disp);font-size:16px;text-transform:uppercase;letter-spacing:.5px;
+    background:var(--hot);color:#111;border:2px solid var(--paper);cursor:pointer;
+  }
+  nav.menu{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding-bottom:10px}
+  header.top.open nav.menu{display:flex}
+  nav.menu a{min-height:46px;border-top:1px solid #2E2B26;border-bottom:0;font-size:15px;padding:10px 6px}
+  nav.menu a.mob-only{display:inline-flex}
+  .foot-grid{grid-template-columns:1fr}
+}
+
+@media (max-width:720px){
+  body{font-size:16px}
+  .hero{padding:24px 0 46px}
+  .hero h1{font-size:clamp(42px,14vw,76px)}
+  .hero-actions{display:none}
+  .atalhos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 4px}
+  .atalhos a{
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    min-height:54px;padding:8px 10px;
+    background:var(--ink);color:var(--paper);
+    font-family:var(--disp);font-size:18px;line-height:1.1;text-transform:uppercase;
+    text-decoration:none;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--hot);
+  }
+  .atalhos a.zap{background:var(--hot);color:#111;grid-column:1/-1}
+  .stats{margin-top:-26px;gap:10px}
+  .stat{padding:12px 14px}
+  .mapbox{height:400px}
+  .mapdica{display:block}
+  .olist{max-height:360px}
+  .bar-row{grid-template-columns:1fr;gap:4px}
+  .nm{white-space:normal}
+  .note,.source,small,.nm,.kick,td,th,label{font-size:14px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+}
+
+@media (max-width:560px){
+  #gastometro .gsl li{grid-template-columns:1fr auto}
+  #gastometro .gsb{grid-column:1/3;order:3}
+  .pod .mt,.pod .pt,.pod .of{display:none}
+  .pod .face{width:72px;height:72px;border-width:3px}
+  .pod .p1 .face{width:92px;height:92px}
+  .pod .nm{font-size:14px}
+  .pod .deg .n{font-size:40px}
+  .pod .deg .sc{font-size:15px}
+  .pod .p1 .deg{height:150px}.pod .p2 .deg{height:110px}.pod .p3 .deg{height:80px}
+  .pod .ver{font-size:12.5px;padding:6px 8px;min-height:44px}
+}
+
+@media (max-width:380px){
+  .stats{grid-template-columns:1fr}
+  .atalhos{grid-template-columns:1fr}
+}
+
+/* ===== CIDADÃO FISCALIZADOR (PC + MOBILE) ===== */
+#cidadao{border-top:3px solid var(--ink);margin-top:clamp(36px,5vw,56px)}
+#cidadao .cf-kick{font-family:var(--disp);letter-spacing:1.1px;text-transform:uppercase;color:var(--hot-text);margin:0 0 6px;font-size:14.5px}
+.cf-layout{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:24px;align-items:start}
+.cf-form-card{background:var(--card);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--hot);padding:clamp(16px,2.4vw,24px)}
+.cf-form-card h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:26px;margin:0 0 6px;line-height:1}
+.cf-field{margin-top:12px}
+.cf-field label{display:block;font-weight:700;font-size:14.5px;margin:0 0 4px;color:var(--ink)}
+.cf-field input[type=text],.cf-field input[type=tel],.cf-field select,.cf-field textarea{
+  width:100%;font:inherit;font-size:15.5px;min-height:44px;padding:8px 12px;
+  border:2px solid var(--ink);border-radius:0;background:#fff;color:var(--ink);
+}
+.cf-field textarea{min-height:92px;resize:vertical}
+.cf-row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cf-gps-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:8px}
+.cf-gps-info{font-size:13.5px;color:var(--muted-fg)}
+.cf-preview{margin-top:10px;display:flex;align-items:center;gap:12px;background:var(--paper);border:1.5px solid var(--ink);padding:8px}
+.cf-preview[hidden],.cf-msg[hidden],#cfPrivWrap[hidden]{display:none}
+.cf-preview img{width:68px;height:68px;object-fit:cover;border:1.5px solid var(--ink);flex:none}
+.cf-preview span{font-size:13.5px;color:var(--muted-fg)}
+.cf-priv-box{background:var(--paper);border-left:5px solid var(--ink);padding:10px 12px;margin-top:12px}
+.cf-priv-box p{margin:6px 0 0;font-size:13.5px;color:var(--muted-fg)}
+.cf-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cf-msg{margin-top:12px;padding:12px 14px;border:2px solid var(--ink);background:var(--paper);font-size:15px}
+.cf-msg.ok{background:#DCFCE7;border-color:var(--good);color:#14532D}
+.cf-msg.warn{background:#FEF3C7;border-color:#92400E;color:#78350F}
+.cf-msg.err{background:#FEE2E2;border-color:#991B1B;color:#991B1B}
+.cf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.cf-card{background:var(--card);border:2px solid var(--ink);display:flex;flex-direction:column}
+.cf-card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;background:var(--ink);color:var(--paper)}
+.cf-proto{font-family:var(--disp);font-size:20px;letter-spacing:.6px}
+.cf-st{font-size:12px;font-weight:700;text-transform:uppercase;padding:3px 8px}
+.cf-st-aprovado{background:var(--hot);color:#111}
+.cf-st-andamento{background:#1F6FB5;color:#fff}
+.cf-st-resolvido{background:var(--good);color:#fff}
+.cf-imgwrap{display:block;border-bottom:2px solid var(--ink);background:var(--muted)}
+.cf-imgwrap img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.cf-card-body{padding:14px;display:flex;flex-direction:column;gap:8px}
+.cf-meta{font-size:13px;font-weight:700;text-transform:uppercase;color:var(--muted-fg)}
+.cf-card-body h3{margin:0;font-size:19px;line-height:1.2;color:var(--ink)}
+.cf-loc{margin:0;font-size:14.5px;color:var(--ink)}
+.cf-desc{margin:0;font-size:15px;color:var(--secondary);line-height:1.45}
+.cf-resp{background:var(--paper);border-left:4px solid var(--ink);padding:8px 10px;font-size:14px}
+.cf-resp-ver{border-left-color:var(--good)}
+@media (max-width:960px){.cf-layout{grid-template-columns:1fr}}
+@media (max-width:560px){.cf-row2{grid-template-columns:1fr}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Ccircle cx='17' cy='17' r='16' fill='%23111111'/%3E%3Ccircle cx='14.5' cy='14.5' r='7.2' fill='none' stroke='%23F1E8D6' stroke-width='2.6'/%3E%3Cpath d='M12 11.5a4 4 0 0 1 4.5-.8' fill='none' stroke='%23D93A1E' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='20' y1='20' x2='26' y2='26' stroke='%23D93A1E' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E"><style id="so-secao">main>.hero,#stats{display:none}#gastometro,#vereadores,#placar,#rankings,#meu-ranking,#tempo,#problemas,#prefeitura,#promessas,#natal,#empresas,#cidadao,#em-breve{display:none}.crumb-sec{padding:18px 0 0;font-size:14px}.crumb-sec a{color:inherit}</style></head>
+<body data-pagina="obras">
+<a class="skip" href="/obras/#principal">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/obras/#principal"><svg width="32" height="32" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="#111" stroke="#F1E8D6" stroke-width="1.5" stroke-opacity=".28"/><circle cx="14.5" cy="14.5" r="7" fill="none" stroke="#F1E8D6" stroke-width="2.5"/><path d="M12.2 11.8a3.8 3.8 0 0 1 4.3-.7" fill="none" stroke="#D93A1E" stroke-width="2" stroke-linecap="round"/><line x1="19.8" y1="19.8" x2="25.5" y2="25.5" stroke="#D93A1E" stroke-width="3.5" stroke-linecap="round"/></svg>Lupa Maricá</a>
+  <button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuNav">Menu</button>
+  <nav class="menu" id="menuNav" aria-label="Seções">
+    <a href="/#gastometro">Gastômetro</a>
+    <a href="/#vereadores">Vereadores</a>
+    <a href="/#placar">Placar</a>
+    <a href="/camara/#rankings" class="mob-only">Rankings</a>
+    <a href="/camara/#meu-ranking" class="mob-only">Meu Ranking</a>
+    <a href="/camara/#tempo" class="mob-only">Ao longo do tempo</a>
+    <a href="/camara/#problemas" class="mob-only">Problemas nos bairros</a>
+    <a href="/prefeitura/">Prefeitura</a>
+    <a href="/promessas/">Promessas</a>
+    <a href="/prefeitura/#natal" class="mob-only">Natal</a>
+    <a href="/prefeitura/#empresas">Empresas</a>
+    <a href="/obras/">Obras</a>
+    <a href="/#cidadao">Fiscalize</a>
+    <a href="/obras/#metodo" class="mob-only">Como lemos os dados</a>
+  </nav>
+</div></header>
+
+<main id="principal"><div class="wrap crumb-sec"><a href="/">Início</a> › Obras</div>
+<div class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="kick">Maricá · Rio de Janeiro · Prefeitura e Câmara · dados oficiais</p>
+      <h1><span class="a">Lupa</span><span class="b">Maricá</span><span class="c" style="font-size:.46em">Dados públicos em claro</span></h1>
+      <p class="escopo"><b>Todos os dados são de Maricá (RJ):</b> quanto a Prefeitura pagou, a quem pagou e o que fazem os 21 vereadores da Câmara Municipal — direto dos portais oficiais de transparência, com fonte em cada número.</p>
+      <div class="hero-actions">
+        <a class="cta-main" href="/#gastometro">Explorar o Gastômetro</a>
+        <a class="cta-ghost" href="/#cidadao">Cidadão Fiscalizador</a>
+      </div>
+    </div>
+    <aside class="hero-panel" aria-label="Destaque financeiro oficial">
+      <p class="hp-tag">Dinheiro público em Maricá</p>
+      <div class="bignum" id="bignum" hidden><b id="heroBig"></b><span>pagos pela Prefeitura em 2025 e 2026 (até 14/11)</span></div>
+      <p class="hp-rule">A Lupa Maricá mostra fatos e não faz acusação. A mesma régua vale para todos.</p>
+      <div class="stamp" id="stamp"></div>
+    </aside>
+  </div>
+  <div class="atalhos" aria-label="Atalhos"><a href="/#gastometro">Gastômetro</a><a href="/#cidadao">Cidadão Fiscalizador</a><a href="/#vereadores">Meu vereador</a><a href="/prefeitura/">Para onde vai o dinheiro</a><a href="/prefeitura/#empresas">Quem mais recebe</a><a href="/obras/">Mapa das obras</a><a id="zap" class="zap" href="#" target="_blank" rel="noopener">Compartilhar no WhatsApp</a></div>
+</div></div>
+<div class="wrap"><div class="stats" id="stats" aria-label="Resumo da base"></div></div>
+
+<section id="gastometro"><div class="wrap">
+  <p class="gk">Quanto custa à cidade</p>
+  <h2>Gastômetro</h2>
+  <p class="gintro">Os contadores abaixo somam o que a Prefeitura e a Câmara de Maricá pagaram desde 1º de janeiro de 2025 e seguem crescendo no ritmo médio dos pagamentos. Ao lado, o que a Câmara entregou no mesmo período. Os números são fatos com fonte; a leitura é de quem vota.</p>
+  <div class="gcards" id="gcards" aria-label="Contadores de gasto"></div>
+  <div class="gentrega gsec" id="gsec"></div>
+  <div class="gentrega" id="gentrega"></div>
+  <div class="gnota" id="gnota"></div>
+</div></section>
+
+<section id="vereadores"><div class="wrap">
+  <h2>Os vereadores</h2>
+  <p class="lead">Toque em um nome para ver presença, motivo das ausências, pedidos feitos e votos, com os links para os documentos oficiais. Cada vereador também tem <a href="/vereadores/">página própria, com link para compartilhar</a>.</p>
+  <div class="controls">
+    <label class="sr" for="busca">Buscar vereador</label>
+    <input type="search" id="busca" placeholder="Buscar por nome ou partido">
+    <label class="chk"><input type="checkbox" id="chkTodos"> Incluir quem não está em exercício agora</label>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="source">Fotos e partidos: <a href="https://marica.rj.leg.br" target="_blank" rel="noopener">site oficial da Câmara de Maricá</a>. O partido é o atual, não o de 2024.</p>
+</div></section>
+
+<section id="placar"><div class="wrap">
+  <h2>Placar do mês: quem rendeu menos pelo mesmo salário</h2>
+  <p class="lead">Os 21 vereadores recebem o mesmo salário. O placar mede o que cada um entregou no mês por esse dinheiro: presença em plenário, projetos de lei e cobranças ao Executivo, indicações para os bairros e faltas sem justificativa. Mesma régua para todos, fórmula aberta logo abaixo.</p>
+  <div class="controls"><label for="plMes" style="font-weight:700">Mês</label> <select id="plMes"></select></div>
+  <div id="plBox"></div>
+</div></section>
+
+<section id="rankings"><div class="wrap">
+  <h2>Rankings por indicador</h2>
+  <p class="lead">Não existe uma nota única, porque ela esconderia escolhas. Aqui cada indicador aparece separado, e você inverte a ordem quando quiser. Quem tem poucas sessões no período fica separado ao final, para não distorcer a comparação.</p>
+  <div class="controls">
+    <div class="seg" id="segInd" role="group" aria-label="Indicador"></div>
+  </div>
+  <div class="controls">
+    <button class="btn" id="btnOrd" aria-pressed="false"></button>
+    <button class="btn" id="btnTab" aria-pressed="false">Ver como tabela</button>
+    <label class="chk"><input type="checkbox" id="chkTodos2"> Incluir quem não está em exercício agora</label>
+  </div>
+  <div class="card">
+    <p id="indDesc" style="margin:0 0 8px;font-weight:700;color:var(--primary)"></p>
+    <p id="indNota" class="note" style="margin:0 0 12px"></p>
+    <div class="legend" id="legend"></div>
+    <div id="rankOut"></div>
+    <p class="source" id="indFonte"></p>
+  </div>
+</div></section>
+
+<section id="meu-ranking"><div class="wrap">
+  <h2>Meu Ranking</h2>
+  <p class="lead">Cada pessoa valoriza uma coisa. Ajuste os pesos e veja o resultado. A fórmula é pública e aparece abaixo. A Lupa Maricá não impõe um peso a ninguém.</p>
+  <div class="card">
+    <div class="sliders" id="sliders"></div>
+    <div id="meuOut"></div>
+    <details style="margin-top:14px"><summary>Ver a fórmula</summary>
+      <div class="formula" id="formula"></div>
+    </details>
+  </div>
+</div></section>
+
+<section id="tempo"><div class="wrap">
+  <h2>Pedidos ao longo do tempo</h2>
+  <p class="lead">Quantidade mensal de documentos protocolados por todos os vereadores, por tipo.</p>
+  <div class="card">
+    <div class="controls"><button class="btn" id="btnTab2" aria-pressed="false">Ver como tabela</button></div>
+    <div id="tempoOut"></div>
+    <p class="source">Fonte: <a href="https://marica.sicam.app/areapublica" target="_blank" rel="noopener">Área Pública do SICAM (Câmara de Maricá)</a>, processos legislativos.</p>
+  </div>
+</div></section>
+
+<section id="problemas"><div class="wrap">
+  <h2>Problemas que não somem</h2>
+  <p class="lead">Ruas com 3 ou mais pedidos do mesmo tipo (asfalto, iluminação, trânsito etc.) protocolados por vereadores. Muitos pedidos repetidos mostram que o problema persiste. Isso não prova quem agiu ou deixou de agir.</p>
+  <div class="card">
+    <div id="probBars"></div>
+    <details style="margin-top:14px"><summary>Ver a lista completa (até 40 ruas)</summary><div id="probTab" style="margin-top:10px"></div></details>
+    <p class="source">A mesma rua às vezes aparece com grafias diferentes nos documentos. O agrupamento usa o nome escrito, então alguns problemas podem estar divididos em mais de uma linha.</p>
+  </div>
+</div></section>
+
+
+<section id="prefeitura"><div class="wrap">
+  <h2>Prefeitura: para onde vai o dinheiro</h2>
+  <p class="lead">Dados do portal da transparência da Prefeitura, em linguagem simples. Os valores de 2026 vão até a data da consulta e não são comparáveis a um ano fechado.</p>
+  <div class="explain"><b>Como ler:</b> <i>empenhado</i> é o valor que a Prefeitura reservou para um gasto. <i>Liquidado</i> é o serviço ou produto já entregue e conferido. <i>Pago</i> é o dinheiro que realmente saiu. A Lupa Maricá usa o <b>pago</b> nos gráficos.</div>
+  <div class="big3" id="pTot"></div>
+  <div class="controls"><div class="seg" id="pAno" role="group" aria-label="Ano"></div></div>
+
+  <h3 class="sh">Por órgão</h3>
+  <div class="card"><div id="pInst"></div><p class="source">Fonte: <a href="https://transparencia.marica.rj.gov.br/e-cidade/despesas/padrao" target="_blank" rel="noopener">Despesas por instituição, portal da Prefeitura</a>. A Prefeitura e suas empresas, fundos e institutos aparecem separados, como no portal.</p></div>
+
+  <h3 class="sh">Em que se gasta</h3>
+  <div class="card"><div id="pElem"></div><p class="source">Fonte: <a href="https://transparencia.marica.rj.gov.br/e-cidade/despesas/padrao" target="_blank" rel="noopener">Despesas por elemento de despesa</a>. "Contratos de gestão" são repasses a organizações que gerem serviços públicos, como saúde.</p></div>
+
+  <h3 class="sh">Quem recebe</h3>
+  <div class="card"><div id="pCred"></div></div>
+
+  <h3 class="sh">Folha de pagamento</h3>
+  <div class="card"><div id="pFolha"></div></div>
+
+  <h3 class="sh">Secretarias e secretários</h3>
+  <div class="card"><div class="controls"><label class="sr" for="buscaSec">Buscar secretaria ou secretário</label><input type="search" id="buscaSec" placeholder="Buscar secretaria ou nome"></div><div id="pSec"></div>
+  <p class="source">Fonte: <a href="https://www.marica.rj.gov.br/secretarias/" target="_blank" rel="noopener">marica.rj.gov.br/secretarias</a>, consulta de 14/11/2026. A Lupa Maricá copia o que está publicado, sem checar nomeações.</p></div>
+
+  <h3 class="sh">Empresas sancionadas pela Prefeitura</h3>
+  <div class="card"><div id="pSanc"></div><p class="note" role="status"><b>Atenção:</b> a página oficial desta lista saiu do ar no portal da Prefeitura em dezembro de 2026. Os registros acima foram coletados em 14/11/2026 e podem estar desatualizados; sanções aplicadas ou encerradas depois dessa data não aparecem aqui. Para conferir a situação atual, consulte a Prefeitura ou o <a href="https://portaldatransparencia.gov.br/sancoes/consulta" target="_blank" rel="noopener">Portal da Transparência federal (CEIS/CNEP)</a>.</p><p class="source">Lista publicada pela própria Prefeitura. Fonte: <a href="https://transparencia.marica.rj.gov.br/sancoes-administrativas-aplicadas-pela-prefeitura-de-marica/sancoes-administrativas-aplicadas-pela-prefeitura-de-marica/links-e-arquivos" target="_blank" rel="noopener">Sanções administrativas aplicadas</a>.</p></div>
+</div></section>
+
+<section id="promessas"><div class="wrap">
+  <h2>Cadê? As promessas do prefeito</h2>
+  <p class="sub">O que o prefeito Washington Quaquá disse em público para o mandato 2025–2028 e o que encontramos de registro nos contratos e obras da Prefeitura de Maricá. Onde não achamos nada, a pergunta fica: cadê?</p>
+  <div id="promBox"></div>
+</div></section>
+
+<section id="natal"><div class="wrap">
+  <h2>Natal Brasilidade: quanto custou e quanto está previsto</h2>
+  <p class="sub">Contratos da Codemar com a Skena para o Natal de 2025 e de 2026, e o que o portal registra como pago. São fatos com fonte. A Lupa Maricá não diz se o gasto foi bom ou ruim.</p>
+  <div id="natalBox"></div>
+</div></section>
+
+<section id="empresas"><div class="wrap">
+  <h2>Empresas que mais receberam da Prefeitura</h2>
+  <p class="sub">As 100 maiores recebedoras privadas em 2025 e 2026, cruzadas com os contratos e sanções publicados pela Prefeitura. Cada ficha mostra fatos com fonte. A Lupa Maricá não diz se o gasto foi bom ou ruim: isso é com você.</p>
+  <div class="explain"><b>Como ler:</b> "sem contrato na lista" quer dizer que o CNPJ não aparece na relação de contratos publicada no portal. Pode haver contrato anterior a 2025 fora da lista, ou a despesa pode ter outra forma de contratação. Não é, por si só, sinal de irregularidade.</div>
+  <div id="eStats" class="stats"></div>
+  <div class="row" style="margin:12px 0"><input id="buscaEmp" type="search" placeholder="Buscar empresa ou CNPJ" aria-label="Buscar empresa ou CNPJ"></div>
+  <div id="eLista"></div>
+  <p class="source">Fontes: <a href="https://transparencia.marica.rj.gov.br/e-cidade/despesas/padrao" target="_blank" rel="noopener">despesas por credor</a>, <a href="https://transparencia.marica.rj.gov.br/e-cidade/contratos/padrao" target="_blank" rel="noopener">contratos</a> e <a href="https://transparencia.marica.rj.gov.br/sancoes-administrativas-aplicadas-pela-prefeitura-de-marica/sancoes-administrativas-aplicadas-pela-prefeitura-de-marica/links-e-arquivos" target="_blank" rel="noopener">sanções</a>, portal da Prefeitura. Cruzamento por CNPJ feito pela Lupa Maricá. Valores de "contratado" são o valor publicado do contrato, que pode durar vários anos; não é o que foi pago.</p>
+</div></section>
+<section id="obras"><div class="wrap">
+  <h2>Mapa das obras de Maricá</h2>
+  <p class="lead">Todas as obras que a Prefeitura publica com localização: concluídas, em andamento e paralisadas. A situação é a que o próprio órgão declara. Toque num ponto para ver o que é, onde fica e a fonte oficial.</p>
+  <a class="card terreno3d" href="terreno/" aria-label="Abrir Maricá em 3D: obras paralisadas sobre o relevo da cidade">
+    <img src="terreno/capa.webp" width="640" height="300" loading="lazy" alt="Maquete 3D de Maricá vista do mar, com a serra, as lagoas e a orla">
+    <span><b>Novo: Maricá em 3D</b>As obras paralisadas sobre o relevo da cidade, com passeio guiado. Compare o satélite de 2016 com o mapa de hoje. <u>Abrir o mapa 3D →</u></span>
+  </a>
+  <style>.terreno3d{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:center;padding:12px;margin:14px 0;text-decoration:none;color:inherit}.terreno3d img{width:100%;height:auto;border-radius:6px;display:block}.terreno3d b{display:block;font-size:1.15em;margin-bottom:4px}.terreno3d u{display:inline-block;margin-top:8px;color:var(--hot);font-weight:700}.terreno3d:focus-visible{outline:3px solid var(--hot);outline-offset:2px}@media(max-width:600px){.terreno3d{grid-template-columns:1fr}}</style>
+  <div class="big3" id="oTot"></div>
+  <div class="controls"><div class="seg" id="oSit" role="group" aria-label="Filtrar o mapa por situação"></div></div>
+  <div class="legend" id="oLeg" style="margin:0 0 10px"></div>
+  <p class="note" style="margin:0 0 10px">Filtrar as paralisadas por motivo declarado:</p>
+  <div class="controls"><div class="seg" id="oGrupo" role="group" aria-label="Filtrar paralisadas por motivo"></div></div>
+  <div class="cols">
+    <div class="card" style="padding:12px"><div class="mapbox" id="mapa" role="region" aria-label="Mapa das obras de Maricá por situação"></div></div>
+    <div class="card"><ul class="olist" id="oLista"></ul></div>
+  </div>
+  <div class="card" style="margin-top:14px"><h3 class="sh" style="margin-top:0">Motivos declarados, por grupo</h3><div id="oMot"></div>
+  <p class="source">Os grupos são da Lupa Maricá (regras iguais para todas as obras); o texto original de cada obra aparece na lista. Fonte: <a id="oFonte" target="_blank" rel="noopener">Obras paralisadas, portal da Prefeitura</a>.</p></div>
+  <div class="card" style="margin-top:14px"><h3 class="sh" style="margin-top:0">Todas as obras acompanhadas pela Prefeitura</h3><div id="oAcomp"></div></div>
+</div></section>
+
+<section id="explore"><div class="wrap">
+  <h2>Explore a Lupa Maricá</h2>
+  <p class="lead">Cada assunto tem a sua página, com link próprio para compartilhar.</p>
+  <style>.exp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:14px}@media(max-width:600px){.exp{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.exp a{padding:12px}.exp b{font-size:21px}.exp span{font-size:13.5px}}.exp a{display:block;background:var(--card);border:2px solid var(--ink);padding:18px 18px 16px;color:var(--ink);text-decoration:none;transition:transform .15s var(--ease),box-shadow .15s var(--ease)}.exp a:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--hot)}.exp a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}.exp b{display:block;font:400 26px/1.1 var(--disp);text-transform:uppercase;margin-bottom:6px}.exp span{font-size:15px;color:var(--muted-fg)}.exp u{display:inline-block;margin-top:10px;color:var(--hot-text);font-weight:700;text-decoration:none}</style>
+  <div class="exp">
+    <a href="/prefeitura/"><b>Prefeitura</b><span>Para onde vai o dinheiro, as empresas que mais recebem e o Natal Brasilidade.</span><br><u>Abrir →</u></a>
+    <a href="/obras/"><b>Obras</b><span>Mapa das obras e das obras paralisadas, com o motivo informado. Inclui Maricá em 3D.</span><br><u>Abrir →</u></a>
+    <a href="/promessas/"><b>Promessas</b><span>As promessas do prefeito, uma a uma, com a situação e a fonte.</span><br><u>Abrir →</u></a>
+    <a href="/camara/"><b>Câmara</b><span>Rankings por indicador, o seu ranking, pedidos ao longo do tempo e problemas nos bairros.</span><br><u>Abrir →</u></a>
+    <a href="/vereadores/"><b>Vereadores</b><span>Uma página para cada vereador, com presença, votos e documentos.</span><br><u>Abrir →</u></a>
+  </div>
+</div></section>
+<section id="cidadao"><div class="wrap">
+  <p class="cf-kick">Participação popular · sigilo garantido</p>
+  <h2>Cidadão Fiscalizador</h2>
+  <p class="lead">Viu um problema na sua rua, posto de saúde, hospital, escola ou obra em Maricá? Envie o relato com foto de forma anônima ou identificada. Seus dados pessoais <b>nunca são publicados</b>: no portal entram apenas o protocolo, a foto, o local e o problema, com espaço aberto para a Prefeitura responder ou um vereador agir.</p>
+
+  <div class="cf-layout">
+    <div class="cf-form-card">
+      <h3>Reportar um problema</h3>
+      <p class="note" style="margin:0 0 8px">Todo relato passa por conferência antes de ir ao ar. Não envie fotos com rostos de pessoas ou placas de veículos.</p>
+      <form id="cfForm" novalidate>
+        <div class="cf-hp" aria-hidden="true"><label for="cfWebsite">Site</label><input id="cfWebsite" type="text" tabindex="-1" autocomplete="off"></div>
+
+        <div class="cf-field">
+          <label for="cfCat">Tipo do problema *</label>
+          <select id="cfCat" required>
+            <option value="Buraco / Asfalto">Buraco / Asfalto</option>
+            <option value="Iluminação pública">Iluminação pública</option>
+            <option value="Saúde (Hospital / Posto)">Saúde (Hospital / Posto)</option>
+            <option value="Educação (Escola / Creche)">Educação (Escola / Creche)</option>
+            <option value="Água / Esgoto / Drenagem">Água / Esgoto / Drenagem</option>
+            <option value="Obra parada ou inacabada">Obra parada ou inacabada</option>
+            <option value="Transporte / Trânsito">Transporte / Trânsito</option>
+            <option value="Lixo / Limpeza urbana">Lixo / Limpeza urbana</option>
+            <option value="Outro problema público">Outro problema público</option>
+          </select>
+        </div>
+
+        <div class="cf-field">
+          <label for="cfTitulo">Título do problema *</label>
+          <input id="cfTitulo" type="text" maxlength="120" required placeholder="Ex.: Buraco fundo na pista principal">
+        </div>
+
+        <div class="cf-row2">
+          <div class="cf-field">
+            <label for="cfBairro">Bairro *</label>
+            <input id="cfBairro" type="text" maxlength="80" required placeholder="Ex.: Itaipuaçu, Centro, Inoã...">
+          </div>
+          <div class="cf-field">
+            <label for="cfLocal">Rua ou local *</label>
+            <input id="cfLocal" type="text" maxlength="160" required placeholder="Ex.: Rua 34 ou Hospital Conde Modesto">
+          </div>
+        </div>
+
+        <div class="cf-gps-row">
+          <button class="btn" id="cfGps" type="button" style="font-size:14px">Usar minha localização (GPS)</button>
+          <span class="cf-gps-info" id="cfGpsInfo">Opcional — ajuda a localizar o ponto exato.</span>
+        </div>
+
+        <div class="cf-field">
+          <label for="cfDesc">Descreva o que está acontecendo *</label>
+          <textarea id="cfDesc" maxlength="1200" required placeholder="Conte há quanto tempo o problema existe e como afeta os moradores..."></textarea>
+        </div>
+
+        <div class="cf-field">
+          <label>Foto do local (opcional, recomendada)</label>
+          <div class="cf-photo-btns" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px">
+            <label for="cfCam" class="btn primary" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;margin:0;cursor:pointer;flex:1;min-width:170px">Tirar foto do problema</label>
+            <label for="cfFoto" class="btn" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;margin:0;cursor:pointer;flex:1;min-width:170px">Escolher da galeria / PC</label>
+          </div>
+          <input id="cfCam" type="file" accept="image/*" capture="environment" class="sr">
+          <input id="cfFoto" type="file" accept="image/*" class="sr">
+          <div class="cf-preview" id="cfPreview" hidden></div>
+        </div>
+
+        <div class="cf-priv-box">
+          <label class="chk" style="margin:0"><input type="checkbox" id="cfAnon" checked> <b>Enviar de forma anônima</b></label>
+          <p>Se quiser deixar seu contato para nossa equipe retornar, desmarque acima. <b>Nome e WhatsApp são sigilosos e nunca aparecem no site.</b></p>
+          <div id="cfPrivWrap" hidden>
+            <div class="cf-field">
+              <label for="cfNome">Seu nome (privado — só a equipe vê)</label>
+              <input id="cfNome" type="text" maxlength="120" placeholder="Opcional">
+            </div>
+            <div class="cf-field">
+              <label for="cfZap">Seu WhatsApp (privado — só a equipe vê)</label>
+              <input id="cfZap" type="tel" maxlength="40" placeholder="(21) 99999-9999">
+            </div>
+          </div>
+        </div>
+
+        <div id="cfMsg" class="cf-msg" hidden></div>
+        <div style="margin-top:16px">
+          <button class="cta-main" id="cfSubmit" type="submit" style="width:100%;cursor:pointer">Enviar relato para conferência</button>
+        </div>
+      </form>
+    </div>
+
+    <div>
+      <h3 class="sh" style="margin-top:0">Problemas registrados pela população</h3>
+      <div class="controls">
+        <div class="seg" id="cfTabs" role="group" aria-label="Filtrar relatos por situação">
+          <button type="button" data-cfst="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-cfst="aprovado" aria-pressed="false">Aguardando solução</button>
+          <button type="button" data-cfst="andamento" aria-pressed="false">Em andamento</button>
+          <button type="button" data-cfst="resolvido" aria-pressed="false">Resolvidos</button>
+        </div>
+      </div>
+      <div class="controls">
+        <label class="sr" for="cfBusca">Buscar relato por bairro, rua ou protocolo</label>
+        <input type="search" id="cfBusca" placeholder="Buscar por bairro, rua ou protocolo (#LM-...)" style="width:100%;max-width:440px">
+      </div>
+      <div id="cfFeed"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="em-breve"><div class="wrap">
+  <h2>O que vem a seguir</h2>
+  <div class="soon">
+    <div class="card"><h3>Mais da Prefeitura</h3><p class="note" style="margin:0">Empenhos detalhados por fornecedor, dispensas, resultados de licitações e contratos. Em coleta.</p></div>
+    <div class="card"><h3>Alertas no WhatsApp</h3><p class="note" style="margin:0">Notificações rápidas de novos gastos, atualizações do Placar do Mês e andamento dos relatos do Cidadão Fiscalizador.</p></div>
+  </div>
+</div></section>
+
+<section id="metodo"><div class="wrap">
+  <h2>Como lemos os dados</h2>
+  <div class="card" style="display:grid;gap:12px">
+    <details open><summary>De onde vêm os números</summary>
+      <p class="note">Tudo vem da Área Pública do SICAM da Câmara de Maricá (presenças, sessões, proposições e votações nominais) e do site oficial da Câmara (fotos, partidos). Nada foi estimado sem aviso. Valores calculados por nós trazem o rótulo "calculado".</p></details>
+    <details><summary>Presença: o que conta como falta</summary>
+      <p class="note">Contamos sessões ordinárias e extraordinárias do período em que o parlamentar tinha mandato ativo. A ausência é <b>justificada</b> quando o próprio gabinete protocolou um documento de justificativa citando a data. A Lupa Maricá mostra o motivo declarado, mas não consegue verificar se ele é verdadeiro. Sequências de 4 ou mais sessões seguidas sem presença e sem justificativa aparecem como <b>provável licença, a confirmar</b>. Justificativas que citam datas sem sessão registrada no portal ficam de fora da conta.</p></details>
+    <details><summary>Tipos de pedido</summary>
+      <p class="note"><b>Indicações</b>: pedidos de obra ou serviço enviados ao Executivo, em geral sobre bairros e ruas. <b>Requerimentos</b>: pedidos de informação, audiência, CPI e similares. <b>Leis</b>: projetos de lei, emendas e propostas de resolução. Homenagens (moções, títulos, honra ao mérito) e justificativas de ausência não entram nos rankings de atuação.</p></details>
+    <details><summary>Limites desta versão</summary>
+      <p class="note">Quantidade não mede qualidade nem resultado. Um vereador com poucos pedidos pode ter feito poucos pedidos mais efetivos. Mandatos mais curtos têm menos sessões e por isso vão separados. Se você encontrar erro, use o botão "Reportar erro" na ficha do vereador.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="foot-grid">
+  <svg viewBox="0 0 320 124" role="img" aria-label="Lupa Maricá — Dados públicos oficiais" style="display:block;width:min(260px,100%);height:auto;background:#F1E8D6;padding:12px 14px;border:3px solid #111;box-shadow:6px 6px 0 #D93A1E">
+    <title>Lupa Maricá — Dados públicos oficiais</title>
+    <circle cx="48" cy="54" r="30" fill="#111"/>
+    <circle cx="44" cy="50" r="14" fill="none" stroke="#F1E8D6" stroke-width="4.5"/>
+    <path d="M39 45a8 8 0 0 1 9-1.5" fill="none" stroke="#D93A1E" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="55" y1="61" x2="67" y2="73" stroke="#D93A1E" stroke-width="6" stroke-linecap="round"/>
+    <text x="92" y="58" font-family="Anton,Impact,sans-serif" font-size="44" fill="#111" letter-spacing="1">LUPA</text>
+    <text x="190" y="58" font-family="Anton,Impact,sans-serif" font-size="44" fill="#D93A1E" letter-spacing="1">MARICÁ</text>
+    <rect x="92" y="68" width="214" height="4" fill="#111"/>
+    <text x="92" y="92" font-family="Atkinson Hyperlegible,system-ui,sans-serif" font-size="14" font-weight="700" fill="#4A4338" letter-spacing=".8">DADOS PÚBLICOS OFICIAIS</text>
+  </svg>
+  <div>
+    <h2>Quem faz a Lupa Maricá</h2>
+    <p>Projeto da <b>Vollare Intelligence</b>. A Vollare não presta serviços para nenhum parlamentar ou órgão público presente nesta base. As regras são públicas, a mesma régua vale para todos e cada número leva à fonte oficial.</p>
+    <p>Dados públicos de <a href="https://marica.sicam.app/areapublica" target="_blank" rel="noopener">marica.sicam.app</a> e <a href="https://marica.rj.leg.br" target="_blank" rel="noopener">marica.rj.leg.br</a>. Última atualização: <span id="rodAt"></span>.</p>
+    <p id="rodErro"></p>
+  </div>
+</div></div></footer>
+
+<dialog id="dlg" aria-labelledby="dlgNome"></dialog>
+
+<script src="vendor/leaflet.js"></script><script src="vendor/leaflet.markercluster.js"></script>
+<script src="dados.js"></script>
+<script>
+(function(){
+const D=window.DADOS,V=D.vereadores,M=D.meta;
+const $=s=>document.querySelector(s);
+const fmt=(n,d=0)=>Number(n).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dt=iso=>{const [y,m,d]=iso.split('-');return d+'/'+m+'/'+y};
+const MIN_SESS=50;
+const ini=n=>n.split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
+const av=(v,cls)=>v.foto?`<img class="${cls||'avatar'}" src="${esc(v.foto)}" alt="" loading="lazy">`:`<span class="${cls==='x'?'ph':'avatar'}">${esc(ini(v.nome))}</span>`;
+const per100=(v,k)=>v.sessoes?v.props[k]/v.sessoes*100:0;
+const contra=v=>v.votosExec?(v.votosExec-v.simExec)/v.votosExec*100:0;
+
+$('#stamp').textContent='Atualizado em '+dt(M.atualizado)+' · documentos até '+dt(M.coletaAte);
+$('#rodAt').textContent=dt(M.atualizado);
+$('#rodErro').innerHTML=M.contatoErros?`Encontrou um erro? <a href="${esc(M.contatoErros)}">Fale com a gente</a>.`:'Canal para reportar erros: em ativação no lançamento.';
+const emEx=V.filter(v=>v.emExercicio).length;
+$('#stats').innerHTML=[[emEx,'vereadores em exercício'],[M.sessoes,'sessões analisadas'],[fmt(M.proposicoes),'documentos legislativos'],[fmt(M.votosNominais),'votos nominais lidos']]
+ .map(([n,l])=>`<div class="stat"><b>${typeof n==='number'?fmt(n):n}</b><span>${l}</span></div>`).join('');
+
+/* ---------- cards ---------- */
+let incluirTodos=false;
+function lista(){return V.filter(v=>incluirTodos||v.emExercicio)}
+function drawGrid(){
+  const q=$('#busca').value.trim().toLowerCase();
+  const arr=lista().filter(v=>!q||(v.nome+' '+v.civil+' '+v.partido).toLowerCase().includes(q));
+  $('#grid').innerHTML=arr.map(v=>`<button class="vcard" data-id="${v.id}" aria-label="${esc(v.nome)}, abrir ficha">
+    ${v.foto?`<img src="${esc(v.foto)}" alt="Foto de ${esc(v.nome)}" loading="lazy">`:`<div class="ph" aria-hidden="true">${esc(ini(v.nome))}</div>`}
+    <div class="in"><h3>${esc(v.nome)}</h3><div class="sub">${esc(v.partido)}${v.emExercicio?'':' · fora de exercício'}</div>
+    <div class="big">${fmt(v.pct,1)}%</div><div class="sub">presença em ${v.sessoes} sessões</div></div></button>`).join('')||'<p class="note">Nenhum vereador encontrado.</p>';
+}
+$('#busca').addEventListener('input',drawGrid);
+function setTodos(x){incluirTodos=x;$('#chkTodos').checked=x;$('#chkTodos2').checked=x;drawGrid();drawRank();drawMeu()}
+$('#chkTodos').addEventListener('change',e=>setTodos(e.target.checked));
+$('#chkTodos2').addEventListener('change',e=>setTodos(e.target.checked));
+document.addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b&&!b.closest('dialog'))abrir(+b.dataset.id)});
+
+/* ---------- placar do mês ---------- */
+(function(){
+ const P=D.placar;if(!P||!P.meses||!P.meses.length){document.getElementById('placar').style.display='none';return}
+ const V={};D.vereadores.forEach(v=>V[v.id]=v);
+ const br=n=>n==null?'—':'R$ '+n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+ const nt=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:1});
+ const sel=document.getElementById('plMes');sel.innerHTML=P.meses.map((m,i)=>`<option value="${i}">${m.rotulo} (${m.sessoes} sessões)</option>`).join('');
+ function foto(v){return v&&v.foto?`<img src="${esc(v.foto)}" alt="Foto de ${esc(v.nome)}" loading="lazy">`:`<span class="ph"></span>`}
+ function lugar(r,pos){const v=V[r.id]||{};
+  const met=`${r.presencas} de ${r.avaliaveis} sessões · ${r.leis+r.cobrancas} lei(s)/cobrança(s)${r.faltas?` · <b>${r.faltas} falta(s) sem justificativa</b>`:''}<br><b class="cu">${r.presencas?br(r.custoPorPresenca)+' por presença':'nenhuma presença'}</b>`;
+  return `<div class="lug p${pos}">${v.foto?`<img class="face" src="${esc(v.foto)}" alt="Foto de ${esc(r.nome)}" loading="lazy">`:`<span class="face"></span>`}
+   <p class="nm">${esc(r.nome)}</p><span class="pt">${esc(v.partido||'')}</span><p class="mt">${met}</p>
+   <button class="ver" data-id="${r.id}" aria-label="Ver os dados de ${esc(r.nome)}">Ver os dados</button>
+   ${v.ficha?`<a class="of" href="${esc(v.ficha)}" target="_blank" rel="noopener">ficha na Câmara</a>`:'<span class="of">&nbsp;</span>'}
+   <div class="deg"><span class="n">${pos}º</span><span class="sc">${nt(r.nota)} pts</span></div></div>`}
+ function podio(arr,cls){return `<div class="pod ${cls}">${lugar(arr[1],2)}${lugar(arr[0],1)}${lugar(arr[2],3)}</div><div class="pod-base"></div>`}
+ function draw(){const m=P.meses[+sel.value];const L={};m.linhas.forEach(r=>L[r.id]=r);
+  const menos=m.menos.map(i=>L[i]),mais=m.mais.map(i=>L[i]);
+  document.getElementById('plBox').innerHTML=
+  `<p class="pl-h" style="color:var(--hot-text,#B72E14)">Os 3 menos eficientes de ${m.rotulo}</p>${podio(menos,'ruim')}<p class="note" style="text-align:center">1º lugar = menor nota do mês. Toque em <b>Ver os dados</b> para conferir presenças, justificativas e propostas, com os links oficiais.</p>
+   <p class="pl-h" style="color:#1F7A4D">Os 3 mais eficientes de ${m.rotulo}</p>${podio(mais,'bom')}
+   <details class="card"><summary><b>Ver os ${m.linhas.length} vereadores do mês</b></summary><div style="overflow-x:auto"><table class="pl-t"><thead><tr><th>#</th><th>Vereador</th><th>Nota</th><th>Presenças</th><th>Sessões</th><th>Sem justif.</th><th>Leis/cobranças</th><th>Indicações</th><th>R$ por presença</th></tr></thead><tbody>${
+    m.linhas.slice().sort((a,b)=>(b.avaliado-a.avaliado)||((b.nota||0)-(a.nota||0))).map((r,i)=>`<tr><td>${r.avaliado?i+1:'—'}</td><td>${esc(r.nome)}</td><td>${r.avaliado?nt(r.nota):'não avaliado'}</td><td>${r.presencas}</td><td>${r.avaliaveis}</td><td>${r.faltas}</td><td>${r.leis+r.cobrancas}</td><td>${r.indicacoes}</td><td>${r.avaliado?br(r.custoPorPresenca):'—'}</td></tr>`).join('')}</tbody></table></div></details>
+   <details class="card" style="margin-top:10px"><summary><b>Como a nota é calculada</b></summary><div class="formula">Nota de 0 a 100 no mês, a mesma para os 21:
+  Presença em plenário ....... até 50 = 50 × presenças ÷ sessões avaliadas
+  Leis e cobranças ........... até 30 = 15 por projeto de lei, emenda, resolução ou requerimento ao Executivo (máx. 2)
+  Indicações para bairros .... até 20 =  2 por indicação (máx. 10)
+  Falta sem justificativa .... −5 cada
+  Homenagens (moções, títulos, honra ao mérito) não pontuam.
+
+Sessões avaliadas: presença, falta sem justificativa e ausência justificada por compromisso político ou outro motivo.
+Ausência justificada por saúde ou família e provável licença não contam, nem a favor nem contra.
+Só entram meses fechados com pelo menos ${P.regras.minSessoesMes} sessões, e só vereadores com pelo menos ${P.regras.minSessoesVereador} sessões avaliadas no mês.
+Desempate: menos presenças, depois menos leis e cobranças.
+Custo: salário de ${br(P.subsidio)} por mês, igual para os 21. Assessores e gabinete não entram, porque a Câmara não publica esse custo por vereador.</div></details>
+   <p class="note" style="margin-top:12px">O placar mede só o que fica registrado no portal da Câmara. Não mede trabalho fora do plenário, como atendimento nos bairros. É um retrato do mês, não uma avaliação do mandato inteiro.</p>
+   <p class="source">Fontes: <a href="${esc(P.fonte)}" target="_blank" rel="noopener">SICAM, área pública da Câmara de Maricá</a> (presenças, justificativas e proposições) e <a href="${esc(P.fonteSubsidio)}" target="_blank" rel="noopener">folha da Câmara</a> (salário). Última sessão coletada: ${P.ultimaSessao.split('-').reverse().join('/')}. <b>Direito de resposta:</b> vereador, se algum número estiver errado ou faltar contexto, <a href="${esc(D.meta.contatoErros)}" target="_blank" rel="noopener">envie sua resposta</a> e ela é publicada aqui, com a fonte.</p>`}
+ sel.addEventListener('change',draw);draw();
+})();
+/* ---------- rankings ---------- */
+const IND=[
+ {k:'pres',nome:'Presença',desc:'Presença efetiva nas sessões',nota:'Percentual de sessões ordinárias e extraordinárias em que o vereador estava presente, no período em que tinha mandato ativo. Ausência com justificativa do gabinete não conta como presença.',val:v=>v.pct,fmt:v=>fmt(v,1)+'%',stack:true,fonte:'Fonte: presenças e sessões na Área Pública do SICAM.'},
+ {k:'just',nome:'Ausências justificadas',desc:'Sessões com ausência justificada pelo gabinete',nota:'Percentual das sessões em que houve justificativa protocolada pelo gabinete. É o motivo declarado, e a Lupa Maricá não consegue verificá-lo.',val:v=>v.sessoes?v.justificadas/v.sessoes*100:0,fmt:v=>fmt(v,1)+'%',fonte:'Fonte: documentos "Justificativa de Ausência" no SICAM.'},
+ {k:'bairro',nome:'Indicações',desc:'Indicações (pedidos de obra e serviço) a cada 100 sessões',nota:'Pedidos enviados ao Executivo, em geral sobre ruas e bairros. Calculado: total de indicações ÷ sessões × 100, para comparar quem tem períodos diferentes.',val:v=>per100(v,'bairro'),fmt:v=>fmt(v,1),fonte:'Fonte: proposições do tipo Indicação no SICAM. Taxa calculada pela Lupa Maricá.'},
+ {k:'cobranca',nome:'Requerimentos',desc:'Requerimentos (informação, audiência, CPI) a cada 100 sessões',nota:'Pedidos de informação, audiência e instrumentos de fiscalização. Os números são pequenos, então diferenças de 1 ou 2 documentos mudam muito a posição.',val:v=>per100(v,'cobranca'),fmt:v=>fmt(v,1),fonte:'Fonte: proposições do tipo Requerimento no SICAM. Taxa calculada pela Lupa Maricá.'},
+ {k:'lei',nome:'Propostas de lei',desc:'Propostas de lei e emendas a cada 100 sessões',nota:'Projetos de lei, emendas, indicações legislativas e propostas de resolução. Homenagens ficam de fora.',val:v=>per100(v,'lei'),fmt:v=>fmt(v,1),fonte:'Fonte: proposições legislativas no SICAM. Taxa calculada pela Lupa Maricá.'},
+ {k:'contra',nome:'Votos contra o Executivo',desc:'Votos que não foram "sim" em projetos do Executivo',nota:'Percentual dos votos em matérias do Executivo que não foram "sim" (inclui "não" e abstenção). Votar contra ou a favor não é bom nem ruim por si só.',val:contra,fmt:v=>fmt(v,1)+'%',fonte:'Fonte: votações nominais no SICAM. Percentual calculado pela Lupa Maricá.'}
+];
+let ind=IND[0],asc=false,tabela=false;
+$('#segInd').innerHTML=IND.map(i=>`<button data-ind="${i.k}" aria-pressed="${i===ind}">${esc(i.nome)}</button>`).join('');
+$('#segInd').addEventListener('click',e=>{const b=e.target.closest('[data-ind]');if(!b)return;ind=IND.find(i=>i.k===b.dataset.ind);[...$('#segInd').children].forEach(x=>x.setAttribute('aria-pressed',x===b));drawRank()});
+function setOrd(){$('#btnOrd').textContent=asc?'Ordem: menor para maior':'Ordem: maior para menor'}
+$('#btnOrd').addEventListener('click',()=>{asc=!asc;setOrd();drawRank()});setOrd();
+$('#btnTab').addEventListener('click',e=>{tabela=!tabela;e.target.setAttribute('aria-pressed',tabela);e.target.textContent=tabela?'Ver como gráfico':'Ver como tabela';drawRank()});
+
+function barRow(v,i,html,valTxt){return `<li class="bar-row"><button class="who" data-id="${v.id}" aria-label="Abrir ficha de ${esc(v.nome)}"><span class="rk">${i}</span>${av(v)}<span class="nm">${esc(v.nome)}</span></button><div class="tr">${html}<span class="val">${valTxt}</span></div></li>`}
+function stackHtml(v){const s=v.sessoes||1;const p=v.presencas/s*100,j=v.justificadas/s*100,l=(v.licenca||0)/s*100,f=Math.max(0,100-p-j-l);
+ return `<div class="track" role="img" aria-label="${esc(v.nome)}: ${v.presencas} presenças, ${v.justificadas} justificadas, ${v.faltas} sem justificativa"><div class="seg-pres" style="width:${p}%"></div><div class="seg-just" style="width:${j}%"></div><div class="seg-lic" style="width:${l}%"></div><div class="seg-falta" style="width:${f}%"></div></div>`}
+function drawRank(){
+  $('#indDesc').textContent=ind.desc;$('#indNota').textContent=ind.nota;$('#indFonte').innerHTML=esc(ind.fonte)+' <a href="'+esc(M.fonte)+'" target="_blank" rel="noopener">Abrir a fonte oficial</a>.';
+  $('#legend').innerHTML=ind.stack?`<span><i style="background:var(--c-pres)"></i>Presente</span><span><i class="seg-just"></i>Ausência justificada</span><span><i class="seg-lic"></i>Provável licença (a confirmar)</span><span><i style="background:var(--c-falta)"></i>Ausência sem justificativa</span>`:'';
+  const todos=lista(),main=todos.filter(v=>v.sessoes>=MIN_SESS),poucas=todos.filter(v=>v.sessoes<MIN_SESS);
+  const ord=(a)=>[...a].sort((x,y)=>asc?ind.val(x)-ind.val(y):ind.val(y)-ind.val(x));
+  const A=ord(main),B=ord(poucas);
+  if(tabela){
+    const rows=[...A,...B].map((v,i)=>`<tr><td class="n">${i<A.length?i+1:'—'}</td><td><button class="who" style="min-height:0" data-id="${v.id}">${esc(v.nome)}</button> <span class="pill">${esc(v.partido)}</span>${v.sessoes<MIN_SESS?' <span class="pill warn">poucas sessões</span>':''}</td><td class="n">${v.sessoes}</td><td class="n">${v.presencas}</td><td class="n">${v.justificadas}</td><td class="n">${v.faltas}</td><td class="n">${v.props.bairro}</td><td class="n">${v.props.cobranca}</td><td class="n">${v.props.lei}</td><td class="n"><b>${ind.fmt(ind.val(v))}</b></td></tr>`).join('');
+    $('#rankOut').innerHTML=`<div class="tscroll"><table><thead><tr><th class="n">#</th><th>Vereador</th><th class="n">Sessões</th><th class="n">Presenças</th><th class="n">Justif.</th><th class="n">Sem justif.</th><th class="n">Indicações</th><th class="n">Requerim.</th><th class="n">Leis</th><th class="n">${esc(ind.nome)}</th></tr></thead><tbody>${rows}</tbody></table></div>`;return;
+  }
+  const max=Math.max(1,...[...A,...B].map(ind.val));
+  const mk=(arr,off)=>arr.map((v,i)=>barRow(v,off?'—':i+1,ind.stack?stackHtml(v):`<div class="track"><div class="seg-one" style="width:${Math.max(0.5,ind.val(v)/max*100)}%"></div></div>`,ind.fmt(ind.val(v)))).join('');
+  $('#rankOut').innerHTML=`<ol class="bars" style="padding:0">${mk(A,false)}</ol>`+(B.length?`<h3 style="font-size:16px;margin:22px 0 8px">Poucas sessões no período (menos de ${MIN_SESS}) <span class="pill warn">comparação limitada</span></h3><ol class="bars" style="padding:0">${mk(B,true)}</ol>`:'');
+}
+
+/* ---------- meu ranking ---------- */
+const PESOS=[{k:'pres',n:'Presença efetiva',w:5},{k:'bairro',n:'Indicações',w:5},{k:'lei',n:'Propostas de lei',w:5},{k:'cobranca',n:'Requerimentos',w:5},{k:'contra',n:'Votos contra o Executivo',w:0}];
+$('#sliders').innerHTML=PESOS.map(p=>`<div class="sl"><label for="w_${p.k}">${p.n}<span id="o_${p.k}">${p.w}</span></label><input type="range" id="w_${p.k}" min="0" max="10" step="1" value="${p.w}" data-w="${p.k}"></div>`).join('');
+$('#sliders').addEventListener('input',e=>{const k=e.target.dataset.w;if(!k)return;PESOS.find(p=>p.k===k).w=+e.target.value;$('#o_'+k).textContent=e.target.value;drawMeu()});
+$('#formula').textContent='nota(v) = Σ peso_i × (valor_i(v) ÷ maior_valor_i) ÷ Σ peso_i × 100\n\nvalor_i: presença % · indicações, leis e requerimentos por 100 sessões · votos contra o Executivo %\nmaior_valor_i: maior valor do indicador entre os vereadores com ao menos '+MIN_SESS+' sessões no período mostrado\nPesos 0 a 10. Peso 0 tira o indicador da conta. Quem tem menos de '+MIN_SESS+' sessões não entra na ordem.';
+function drawMeu(){
+  const arr=lista().filter(v=>v.sessoes>=MIN_SESS);
+  const S=PESOS.reduce((a,p)=>a+p.w,0);
+  if(!S){$('#meuOut').innerHTML='<p class="note">Aumente o peso de pelo menos um indicador.</p>';return}
+  const get={pres:v=>v.pct,bairro:v=>per100(v,'bairro'),lei:v=>per100(v,'lei'),cobranca:v=>per100(v,'cobranca'),contra};
+  const mx={};PESOS.forEach(p=>{mx[p.k]=Math.max(1e-9,...arr.map(get[p.k]))});
+  const sc=arr.map(v=>({v,s:PESOS.reduce((a,p)=>a+p.w*get[p.k](v)/mx[p.k],0)/S*100})).sort((a,b)=>b.s-a.s);
+  $('#meuOut').innerHTML=`<ol class="bars" style="padding:0">${sc.map((r,i)=>barRow(r.v,i+1,`<div class="track"><div class="seg-one" style="width:${Math.max(0.5,r.s)}%"></div></div>`,fmt(r.s,0))).join('')}</ol><p class="source">Nota de 0 a 100, calculada pela Lupa Maricá com os pesos acima. É uma ferramenta de comparação pessoal, não uma avaliação oficial.</p>`;
+}
+
+/* ---------- gráfico mensal ---------- */
+const SER=[{k:'bairro',n:'Indicações',dash:'',c:'#0369A1'},{k:'lei',n:'Leis e emendas',dash:'7 4',c:'#0F172A'},{k:'homenagem',n:'Homenagens',dash:'2 4',c:'#B45309'},{k:'cobranca',n:'Requerimentos',dash:'10 3 2 3',c:'#6B7280'}];
+let tab2=false;
+$('#btnTab2').addEventListener('click',e=>{tab2=!tab2;e.target.setAttribute('aria-pressed',tab2);e.target.textContent=tab2?'Ver como gráfico':'Ver como tabela';drawTempo()});
+function drawTempo(){
+  const m=D.mensal;
+  if(tab2){$('#tempoOut').innerHTML=`<div class="tscroll" style="max-height:420px"><table><thead><tr><th>Mês</th>${SER.map(s=>`<th class="n">${s.n}</th>`).join('')}</tr></thead><tbody>${m.map(r=>`<tr><td>${r.m}</td>${SER.map(s=>`<td class="n">${r[s.k]}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;return}
+  const W=900,H=320,L=44,R=12,T=14,Bm=36,mx=Math.max(...m.flatMap(r=>SER.map(s=>r[s.k])),1),x=i=>L+i*(W-L-R)/Math.max(1,m.length-1),y=v=>T+(H-T-Bm)*(1-v/mx);
+  const ticks=[0,.25,.5,.75,1].map(t=>Math.round(mx*t));
+  const lines=SER.map(s=>`<polyline fill="none" stroke="${s.c}" stroke-width="2.4" stroke-dasharray="${s.dash}" points="${m.map((r,i)=>x(i)+','+y(r[s.k])).join(' ')}"/>`).join('');
+  const lab=m.map((r,i)=>i%3===0?`<text x="${x(i)}" y="${H-12}" text-anchor="middle">${r.m.slice(5)}/${r.m.slice(2,4)}</text>`:'').join('');
+  $('#tempoOut').innerHTML=`<div class="legend">${SER.map(s=>`<span><svg width="34" height="10" aria-hidden="true"><line x1="0" y1="5" x2="34" y2="5" stroke="${s.c}" stroke-width="3" stroke-dasharray="${s.dash}"/></svg> ${s.n}</span>`).join('')}</div>
+  <svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Documentos por mês, por tipo. Use o botão Ver como tabela para os valores exatos.">${ticks.map(t=>`<line x1="${L}" x2="${W-R}" y1="${y(t)}" y2="${y(t)}" stroke="#E2E8F0"/><text x="${L-6}" y="${y(t)+4}" text-anchor="end">${t}</text>`).join('')}${lines}${lab}</svg>`;
+}
+
+/* ---------- problemas ---------- */
+const TEMA={asfalto:'Asfalto e buracos',iluminacao:'Iluminação',transito:'Trânsito e sinalização',limpeza:'Limpeza e mato',outros:'Outros'};
+function drawProb(){
+  const P=D.problemas,top=P.slice(0,12),mx=Math.max(...top.map(p=>p.n));
+  $('#probBars').innerHTML=`<ol class="bars" style="padding:0">${top.map((p,i)=>`<li class="bar-row"><div class="who" style="cursor:default"><span class="rk">${i+1}</span><span class="nm" title="${esc(p.rua)}">${esc(p.rua)}</span></div><div class="tr"><div class="track"><div class="seg-one" style="width:${p.n/mx*100}%"></div></div><span class="val">${p.n}</span></div></li>`).join('')}</ol><p class="note" style="margin-top:10px">Cada barra é o número de pedidos para a rua sobre o mesmo tema. Passe pela lista abaixo para ver o bairro, o tema e o período.</p>`;
+  $('#probTab').innerHTML=`<div class="tscroll" style="max-height:420px"><table><thead><tr><th>Rua</th><th>Bairro</th><th>Tema</th><th class="n">Pedidos</th><th class="n">Vereadores</th><th>Período</th></tr></thead><tbody>${P.map(p=>`<tr><td>${esc(p.rua)}</td><td>${esc(p.macro||'não informado')}</td><td>${esc(TEMA[p.tema]||p.tema)}</td><td class="n">${p.n}</td><td class="n">${p.autores}</td><td>${dt(p.d0)} a ${dt(p.d1)}</td></tr>`).join('')}</tbody></table></div>`;
+}
+
+/* ---------- ficha ---------- */
+const slugV=n=>n.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const GN={bairro:'Indicações',cobranca:'Requerimentos',lei:'Leis e emendas',homenagem:'Homenagens',outros:'Outros'};
+const dlg=$('#dlg');
+function abrir(id){
+  const v=V.find(x=>x.id===id);if(!v)return;
+  const mot=Object.entries(v.motivos||{}).map(([k,n])=>`<li>${esc(k)}: <b>${n}</b></li>`).join('')||'<li>Nenhuma ausência justificada.</li>';
+  const fd=(v.faltasDatas||[]).map(dt).join(', ');
+  dlg.innerHTML=`<div class="dlg-h">${v.foto?`<img src="${esc(v.foto)}" alt="Foto de ${esc(v.nome)}">`:`<div class="ph" aria-hidden="true">${esc(ini(v.nome))}</div>`}
+    <div><h3 id="dlgNome">${esc(v.nome)}</h3><div class="note">${esc(v.civil)} · ${esc(v.partido)}${v.emExercicio?'':' · fora de exercício'}</div></div>
+    <button class="btn close" id="dlgX" aria-label="Fechar ficha">Fechar</button></div>
+  <div class="dlg-b">
+   <p style="margin:0"><a class="btn" href="/vereador/${slugV(v.nome)}/">Página completa e link para compartilhar →</a></p>
+   ${(PF&&PF.vereadorSecretario&&PF.vereadorSecretario[v.id])?`<p class="note" style="margin:0"><span class="pill">nas duas fontes</span> Também consta como titular da <b>Secretaria de ${esc(PF.vereadorSecretario[v.id].org)}</b> no site da Prefeitura (consulta de 14/11/2026).</p>`:''}
+   <div><h4>Presença</h4><div class="kv"><div><b>${fmt(v.pct,1)}%</b><span>presença efetiva</span></div><div><b>${v.sessoes}</b><span>sessões no período</span></div><div><b>${v.justificadas}</b><span>ausências justificadas</span></div><div><b>${v.faltas}</b><span>sem justificativa</span></div></div>
+   <div style="margin-top:10px">${stackHtml(v)}</div>
+   ${v.licenca?`<p class="note"><span class="pill warn">a confirmar</span> ${v.licenca} sessões seguidas sem presença e sem justificativa. Pode ser licença. O portal não informa.</p>`:''}
+   <p class="note">Período considerado: ${dt(v.inicio)} a ${dt(v.fim)}.</p></div>
+   <div><h4>Motivos declarados pelo gabinete</h4><ul style="margin:0;padding-left:20px">${mot}</ul><p class="note">São declarações do próprio gabinete. A Lupa Maricá não verifica se são verdadeiras.</p>${fd?`<p class="note"><b>Datas sem justificativa:</b> ${fd}</p>`:''}</div>
+   <div><h4>Documentos protocolados</h4><div class="kv">${Object.keys(GN).map(k=>`<div><b>${v.props[k]}</b><span>${GN[k]}</span></div>`).join('')}</div></div>
+   <div><h4>Votos nominais</h4><div class="kv"><div><b>${fmt(v.votos)}</b><span>votos registrados</span></div><div><b>${v.nao}</b><span>votos "não"</span></div><div><b>${v.abst}</b><span>abstenções</span></div><div><b>${v.votosExec?fmt(v.simExec/v.votosExec*100,0)+'%':'—'}</b><span>"sim" em matérias do Executivo (${v.votosExec})</span></div></div></div>
+   ${v.recentes.length?`<div><h4>Documentos recentes (indicações, requerimentos e leis)</h4><ul class="rec">${v.recentes.map(r=>`<li><b>${esc(r.t)}</b> · ${esc(r.d)}<br>${esc(r.e)}${r.e.length>=160?'…':''}<br><a href="${esc(r.u)}" target="_blank" rel="noopener">Ver documento oficial</a></li>`).join('')}</ul></div>`:''}
+   <p class="source">Fontes: <a href="${esc(M.fonte)}" target="_blank" rel="noopener">Área Pública do SICAM</a>${v.ficha?` · <a href="${esc(v.ficha)}" target="_blank" rel="noopener">Ficha na Câmara</a>`:''}. ${M.contatoErros?`<a href="${esc(M.contatoErros)}">Reportar erro</a>`:'Reportar erro: canal em ativação no lançamento.'}</p>
+  </div>`;
+  dlg.showModal();$('#dlgX').addEventListener('click',()=>dlg.close());dlg.scrollTop=0;
+}
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+
+/* ================= PREFEITURA ================= */
+const PF=D.prefeitura;
+const brl=mi=>mi==null?'—':(mi>=1000?'R$ '+fmt(mi/1000,2)+' bi':'R$ '+fmt(mi,1)+' mi');
+function hbars(items,valKey,labFn,extra){
+  const mx=Math.max(1e-9,...items.map(i=>i[valKey]));
+  return `<ol class="bars" style="padding:0">${items.map((i,k)=>`<li class="bar-row"><div class="who" style="cursor:default"><span class="rk">${k+1}</span><span class="nm">${esc(labFn(i))}</span></div><div class="tr"><div class="track"><div class="seg-one" style="width:${Math.max(0.4,i[valKey]/mx*100)}%"></div></div><span class="val">${brl(i[valKey])}</span></div></li>`).join('')}</ol>`;
+}
+function tbl(head,rows){return `<div class="tscroll" style="max-height:380px"><table><thead><tr>${head.map(x=>`<th${x[1]?' class="n"':''}>${x[0]}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td${head[i][1]?' class="n"':''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
+let pAno=2026;
+function drawPref(){
+  if(!PF){return}
+  const dd=PF.despesas[pAno],T=dd.total;
+  $('#pAno').innerHTML=[2025,2026].map(a=>`<button data-pa="${a}" aria-pressed="${a===pAno}">${a}${a===2026?' (até 14/11)':''}</button>`).join('');
+  $('#pTot').innerHTML=[['Pago',T.pago],['Liquidado',T.liquidado],['Empenhado',T.empenhado]].map(([l,v])=>`<div class="stat"><b>${brl(v)}</b><span>${l} em ${pAno}</span></div>`).join('');
+  $('#pInst').innerHTML=hbars(dd.instituicoes,'pago',i=>i.nome)+`<details style="margin-top:10px"><summary>Ver como tabela</summary>${tbl([['Órgão'],['Empenhado',1],['Pago',1]],dd.instituicoes.map(i=>[esc(i.nome),brl(i.empenhado),brl(i.pago)]))}</details>`;
+  $('#pElem').innerHTML=hbars(dd.elementos,'pago',i=>i.nome)+`<details style="margin-top:10px"><summary>Ver como tabela</summary>${tbl([['Tipo de gasto'],['Empenhado',1],['Pago',1]],dd.elementos.map(i=>[esc(i.nome),brl(i.empenhado),brl(i.pago)]))}</details>`;
+  const c=dd.porClasse,tot=c.ente.pago+c.encargos.pago+c.outros.pago;
+  const pc=k=>c[k].pago/tot*100;
+  $('#pCred').innerHTML=`<p class="note" style="margin-top:0">Quem recebeu o dinheiro pago em ${pAno}, em três grupos. O primeiro e o segundo não são fornecedores: são transferências entre órgãos do próprio município e encargos obrigatórios.</p>
+   <div class="track" role="img" aria-label="Divisão do pago por tipo de credor" style="height:34px"><div class="seg-lic" style="width:${pc('ente')}%"></div><div class="seg-just" style="width:${pc('encargos')}%"></div><div class="seg-pres" style="width:${pc('outros')}%"></div></div>
+   <div class="legend" style="margin-top:8px"><span><i class="seg-lic"></i>Órgãos do município e previdência: <b>${brl(c.ente.pago)}</b> (${fmt(pc('ente'),0)}%)</span><span><i class="seg-just"></i>Encargos e tributos (INSS, PIS/PASEP, Receita): <b>${brl(c.encargos.pago)}</b> (${fmt(pc('encargos'),0)}%)</span><span><i style="background:var(--c-pres)"></i>Empresas, associações, institutos e demais credores: <b>${brl(c.outros.pago)}</b> (${fmt(pc('outros'),0)}%)</span></div>
+   <h4 style="margin:16px 0 6px;color:var(--primary)">Maiores credores do terceiro grupo (${dd.credoresN.toLocaleString('pt-BR')} credores no ano)</h4>
+   ${hbars(dd.topOutros.slice(0,15),'pago',i=>i.nome)}
+   <p class="note">Os 20 maiores deste grupo concentram <b>${fmt(dd.top20OutrosPct,0)}%</b> do valor pago a ele. Concentração não indica irregularidade; mostra onde está o dinheiro.</p>
+   <details><summary>Ver os 30 maiores, com CNPJ</summary>${tbl([['Credor'],['CNPJ'],['Empenhado',1],['Pago',1]],dd.topOutros.map(i=>[esc(i.nome),esc(i.doc),brl(i.empenhado),brl(i.pago)]))}</details>
+   <p class="source">Fonte: <a href="https://transparencia.marica.rj.gov.br/e-cidade/despesas/padrao" target="_blank" rel="noopener">Despesas por credor, portal da Prefeitura</a>. O agrupamento em três tipos é da Lupa Maricá, por nome do credor, com a mesma regra para todos. "Calculado".</p>`;
+}
+$('#pAno').addEventListener('click',e=>{const b=e.target.closest('[data-pa]');if(!b)return;pAno=+b.dataset.pa;drawPref()});
+
+function drawFolha(){
+  if(!PF)return;const F=PF.folha,m=F.mensal;
+  const mxv=Math.max(...m.map(x=>x.vinculosAtivos)),lab=x=>String(x.mes).padStart(2,'0')+'/'+String(x.ano).slice(2);
+  const comVal=m.filter(x=>x.bruto!=null),mxb=Math.max(...comVal.map(x=>x.bruto));
+  $('#pFolha').innerHTML=`<p class="note" style="margin-top:0">${esc(F.aviso)}</p>
+  <h4 style="margin:10px 0 6px;color:var(--primary)">Vínculos ativos por mês (matrículas)</h4>
+  <div class="vbars" role="img" aria-label="Vínculos ativos por mês">${m.map(x=>`<div class="${x.bruto==null?'nov':''}" title="${lab(x)}: ${x.vinculosAtivos}" style="height:${(x.vinculosAtivos/mxv*100)}%"></div>`).join('')}</div>
+  <div class="vlab">${m.map((x,i)=>`<span>${i%3===0?lab(x):''}</span>`).join('')}</div>
+  <p class="note">De ${fmt(m[0].vinculosAtivos)} em ${lab(m[0])} a ${fmt(m[m.length-1].vinculosAtivos)} em ${lab(m[m.length-1])}. Uma pessoa com duas matrículas conta duas vezes. Barras hachuradas: meses sem valores publicados.</p>
+  <h4 style="margin:16px 0 6px;color:var(--primary)">Folha bruta mensal (meses com valores publicados)</h4>
+  <div class="vbars">${comVal.map(x=>`<div title="${lab(x)}: ${brl(x.bruto)}" style="height:${x.bruto/mxb*100}%"></div>`).join('')}</div>
+  <div class="vlab">${comVal.map(x=>`<span>${lab(x)}</span>`).join('')}</div>
+  <p class="note">${comVal.map(x=>lab(x)+': '+brl(x.bruto)).join(' · ')}</p>
+  <details><summary>Maiores lotações em ${esc(F.mesRef)} (por folha bruta)</summary>${tbl([['Lotação'],['Vínculos',1],['Folha bruta',1]],F.lotacoes.map(l=>[esc(l.nome),fmt(l.vinculos),brl(l.bruto)]))}</details>
+  <p class="source">Fonte: <a href="https://transparencia.marica.rj.gov.br/e-cidade/servidores" target="_blank" rel="noopener">Folha de pagamento de servidores, portal da Prefeitura</a>. A Lupa Maricá mostra totais e cargos de direção. Não publica nomes de servidores de base.</p>`;
+}
+function drawSec(){
+  if(!PF)return;const q=($('#buscaSec').value||'').toLowerCase();
+  const rows=PF.secretarias.filter(s=>!q||(s.org+' '+s.titular).toLowerCase().includes(q));
+  const vs=Object.values(PF.vereadorSecretario||{}).map(s=>({v:{nome:s.nome},s}));
+  $('#pSec').innerHTML=(vs.length&&!q?`<div class="explain" style="margin-bottom:12px"><b>Nas duas fontes oficiais:</b> ${vs.length} nomes que aparecem como vereadores na Câmara também constam como titulares de secretaria no site da Prefeitura: ${vs.map(x=>`<b>${esc(x.v.nome)}</b> (${esc(x.s.org)})`).join(', ')}. A correspondência é pelo nome civil completo. A Lupa Maricá não afirma se há licença do mandato.</div>`:'')+tbl([['Secretaria ou órgão'],['Titular como publicado'],['Cargo']],rows.map(s=>[esc(s.org),esc(s.titular),esc(s.cargo)]));
+}
+$('#buscaSec').addEventListener('input',drawSec);
+function drawSanc(){
+  if(!PF)return;
+  $('#pSanc').innerHTML=tbl([['Empresa ou entidade'],['CNPJ'],['Tipo de sanção'],['Início'],['Fim'],['Contrato']],PF.sancoes.map(s=>[esc(s.nome),esc(s.doc),esc(s.tipo),esc(s.inicio),esc(s.fim),esc(s.contrato)]));
+}
+
+/* ================= OBRAS ================= */
+let oFilt='todos',oMap=null,oLayer=null,oSel=null;
+function drawObras(){
+  if(!PF)return;const O=PF.obras,A=O.paralisadas;
+  $('#oFonte').href=O.fonte;
+  const nAnd=O.acompanhamento.filter(x=>x.sit==='Em andamento').reduce((a,x)=>a+x.n,0);
+  $('#oTot').innerHTML=[[A.length,'obras paralisadas (lista oficial de '+O.dataLista+')'],[O.semPrevisao,'sem previsão de reinício'],[A.length,'com coordenadas oficiais'],[O.acompanhamentoTotal,'obras acompanhadas no total']].map(([n,l])=>`<div class="stat"><b>${fmt(n)}</b><span>${l}</span></div>`).join('');
+  const grupos=Object.keys(O.motivosGrupo);
+  $('#oGrupo').innerHTML=[['todos','Todas ('+A.length+')'],...grupos.map(g=>[g,g+' ('+O.motivosGrupo[g]+')'])].map(([k,l])=>`<button data-og="${esc(k)}" aria-pressed="${k===oFilt}">${esc(l)}</button>`).join('');
+  const arr=A.map((o,i)=>({...o,n:i+1})).filter(o=>oFilt==='todos'||o.grupo===oFilt);
+  $('#oLista').innerHTML=arr.map(o=>`<li><button data-os="${o.os}" aria-pressed="${oSel===o.os}"><span class="num">${o.n}</span><b>${esc(o.bairro)}</b> · ${esc(o.objeto)}<br><span class="note">${esc(o.local)}</span><br><span class="note"><b>Motivo declarado:</b> ${esc(o.motivo)}<br><b>Início da obra:</b> ${esc(o.inicio)} · <b>Reinício:</b> ${esc(o.reinicio==='SEM PREVISÃO'?'sem previsão':o.reinicio)} · OS ${o.os}</span></button></li>`).join('')||'<li class="note">Nenhuma obra neste grupo.</li>';
+  drawMapa(arr);
+  const mx=Math.max(...Object.values(O.motivosGrupo));
+  $('#oMot').innerHTML=`<ol class="bars" style="padding:0">${Object.entries(O.motivosGrupo).sort((a,b)=>b[1]-a[1]).map(([g,n])=>`<li class="bar-row"><div class="who" style="cursor:default"><span class="nm">${esc(g)}</span></div><div class="tr"><div class="track"><div class="seg-one" style="width:${n/mx*100}%"></div></div><span class="val">${n}</span></div></li>`).join('')}</ol>`;
+  const sits=['Concluída','Em andamento','Paralisada','Outra situação'],tipos=[...new Set(O.acompanhamento.map(x=>x.tipo_execucao))];
+  $('#oAcomp').innerHTML=tbl([['Execução'],...sits.map(s=>[s,1]),['Total',1]],tipos.map(t=>{const r=sits.map(s=>(O.acompanhamento.find(x=>x.tipo_execucao===t&&x.sit===s)||{n:0}).n);return [esc(t),...r.map(x=>fmt(x)),fmt(r.reduce((a,b)=>a+b,0))]}))+`<p class="source">Fonte: <a href="https://transparencia.marica.rj.gov.br/obras" target="_blank" rel="noopener">Acompanhamento de obras, portal da Prefeitura</a>. A lista de paralisadas é de ${O.dataLista}; o portal registra atualização manual em ${O.atualizacaoPortal}. Situações são as declaradas pelo órgão.</p>`;
+}
+let mSit='todas';
+const SYM={concluida:'✓',andamento:'●',paralisada:'!'},SITNOME={concluida:'Concluída',andamento:'Em andamento',paralisada:'Paralisada'};
+function popObra(o){return `<b>${esc(o.bairro||'Maricá')}</b><br>${esc(o.obj||'Obra')}<br><span class="note">${esc(o.local)}</span><br><b>${SITNOME[o.sit]}</b> (como declarado pela Prefeitura: ${esc(o.situacaoOriginal)})${o.pct?'<br>Executado: '+esc(o.pct)+'%':''}${o.empresa?'<br>Executor: '+esc(o.empresa):''}${o.inicio?'<br>Início: '+esc(o.inicio):''}${o.prev?' · Previsão: '+esc(o.prev):''}${o.motivo?'<br><b>Motivo declarado:</b> '+esc(o.motivo):''}${o.reinicio?'<br>Reinício: '+esc(o.reinicio==='SEM PREVISÃO'?'sem previsão':o.reinicio):''}<br><a href="${esc(o.fonte)}" target="_blank" rel="noopener">Fonte oficial</a>`}
+const RLMAP=()=>(window.LUPA_RELATOS||[]).filter(r=>r.lat!=null&&r.lng!=null);
+const RLST={aprovado:'Aguardando solução',andamento:'Em andamento',resolvido:'Resolvido'};
+function popRel(r){return `<b>#${esc(r.protocolo)}</b> · ${esc(RLST[r.status]||r.status)}<br><b>${esc(r.titulo)}</b><br>${esc(r.categoria)}<br><span class="note">${esc(r.bairro)} — ${esc(r.local_referencia)}</span>${r.foto_url?`<br><img src="${esc(r.foto_url)}" alt="Foto do relato ${esc(r.protocolo)}" style="max-width:180px;margin-top:6px;border:2px solid #111">`:''}${r.resposta_prefeitura?`<br><b>Resposta da Prefeitura:</b> ${esc(r.resposta_prefeitura)}`:''}<br><span class="note">Relato de morador, conferido pela equipe da Lupa Maricá antes de entrar no mapa.</span>`}
+window.lupaRedrawMapa=()=>{try{drawSit();drawObras()}catch(e){}};
+const PMAP=()=>(window.DADOS.problemasMapa||[]).filter(x=>x.lat!=null&&x.lng!=null);
+const TEMA2=Object.assign({drenagem:'Drenagem',saude:'Saúde',esgoto:'Esgoto'},TEMA);
+function popProb(x){const ap=x.precisao!=='rua';const f=d=>d.split('-').reverse().join('/');
+  const ln=x.ids.slice(0,12).map(i=>`<a href="https://marica.sicam.app/areapublica/processo/${esc(String(i).replace('/','-'))}" target="_blank" rel="noopener">${esc(i)}</a>`).join(' · ');
+  return `<b>${esc(x.rua)}</b>${x.macro?'<br>'+esc(x.macro):''}<br>${esc(TEMA2[x.tema]||x.tema)}<br><b>${x.n} pedidos de ${x.autores} vereador${x.autores>1?'es':''}</b> entre ${f(x.d0)} e ${f(x.d1)}.${ap?'<br><span class="note">Posição aproximada: a rua não foi localizada, o ponto marca o centro do bairro.</span>':''}<br><span class="note">Processos (SICAM): ${ln}${x.ids.length>12?' e mais '+(x.ids.length-12):''}</span><br><span class="note">Posição: ${esc(x.fonte)}</span>`}
+function drawMapa(arr){
+  const box=$('#mapa'),M=PF.obrasMapa;if(!M)return;
+  const num={};arr.forEach(o=>num[String(o.os)]=o.n);
+  const gOK=new Set(PF.obras.paralisadas.filter(o=>oFilt==='todos'||o.grupo===oFilt).map(o=>String(o.os)));
+  const vis=M.obras.filter(o=>(mSit==='todas'||o.sit===mSit)&&(o.sit!=='paralisada'||oFilt==='todos'||gOK.has(o.id)));
+  const lab=o=>o.sit==='paralisada'&&num[o.id]?num[o.id]:SYM[o.sit];
+  if(window.L){
+    if(!oMap){oMap=L.map(box,{scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:false}).setView([-22.92,-42.82],11);(location.protocol==='file:'?L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:18,attribution:'Tiles © Esri, © OpenStreetMap contributors'}):L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'})).addTo(oMap);oLayer=(L.markerClusterGroup?L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:38,spiderfyOnMaxZoom:true,iconCreateFunction:c=>{const n=c.getChildCount(),ks=c.getAllChildMarkers(),par=ks.some(x=>x.options.sit==='paralisada'),pr=!par&&ks.some(x=>x.options.sit==='problema');return L.divIcon({className:'',html:`<span class="cl${par?' par':pr?' pr':''}">${n}</span>`,iconSize:[38,38]})}}):L.layerGroup()).addTo(oMap)}
+    oLayer.clearLayers();const pts=[];
+    vis.forEach(o=>{const m=L.marker([o.lat,o.lng],{icon:L.divIcon({className:'',html:`<span class="mk ${o.sit}"><span>${lab(o)}</span></span>`,iconSize:[28,28],iconAnchor:[14,14]}),title:`${SITNOME[o.sit]}: ${o.bairro}`,keyboard:true,sit:o.sit,zIndexOffset:o.sit==='paralisada'?1000:o.sit==='andamento'?500:0}).addTo(oLayer);m.bindPopup(popObra(o));m.on('click',()=>{if(o.sit==='paralisada'){oSel=+o.id;markSel()}});pts.push([o.lat,o.lng]);o._m=m});
+    if(mSit==='todas'||mSit==='problema')PMAP().forEach(x=>{const ap=x.precisao!=='rua';const m=L.marker([x.lat,x.lng],{icon:L.divIcon({className:'',html:`<span class="mk problema${ap?' apx':''}"><span>${x.n}</span></span>`,iconSize:[28,28],iconAnchor:[14,14]}),title:`Pedidos repetidos: ${x.rua}${ap?' (posição aproximada)':''}`,keyboard:true,sit:'problema',zIndexOffset:800}).addTo(oLayer);m.bindPopup(popProb(x));pts.push([x.lat,x.lng])});
+    if(mSit==='todas'||mSit==='relato')RLMAP().forEach(r=>{const m=L.marker([r.lat,r.lng],{icon:L.divIcon({className:'',html:`<span class="mk relato"><span>●</span></span>`,iconSize:[28,28],iconAnchor:[14,14]}),title:`Relato dos moradores: ${r.categoria} em ${r.bairro}`,keyboard:true,sit:'relato',zIndexOffset:900}).addTo(oLayer);m.bindPopup(popRel(r));pts.push([r.lat,r.lng])});
+    setTimeout(()=>{oMap.invalidateSize();if(pts.length)oMap.fitBounds(pts,{padding:[30,30],maxZoom:14})},60);return;
+  }
+  const all=M.obras,la=all.map(o=>o.lat),lo=all.map(o=>o.lng);
+  const x0=Math.min(...lo),x1=Math.max(...lo),y0=Math.min(...la),y1=Math.max(...la),W=620,Hh=460,pad=30,k=Math.min((W-2*pad)/(x1-x0),(Hh-2*pad)/(y1-y0));
+  const col={concluida:'#1E8E3E',andamento:'#1F6FB5',paralisada:'#F2B200'};
+  box.innerHTML=`<svg class="mapfb" viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Posição das obras, sem fundo de mapa"><rect width="${W}" height="${Hh}" fill="#EEF2F6"/>${vis.map(o=>{const x=pad+(o.lng-x0)*k,y=Hh-pad-(o.lat-y0)*k;return `<g><circle cx="${x}" cy="${y}" r="9" fill="${col[o.sit]}" stroke="#111" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" fill="${o.sit==='paralisada'?'#111':'#fff'}" font-size="10" font-weight="700">${lab(o)}</text></g>`}).join('')}<text x="12" y="${Hh-10}" font-size="12" fill="#475569">Mapa interativo indisponível sem internet. Posições em escala.</text></svg>`;
+}
+function drawSit(){
+  const M=PF.obrasMapa;if(!M)return;const c=M.contagem;
+  $('#oSit').innerHTML=[['todas','Todas ('+M.obras.length+')'],['concluida','Concluídas ('+(c.concluida||0)+')'],['andamento','Em andamento ('+(c.andamento||0)+')'],['paralisada','Paralisadas ('+(c.paralisada||0)+')'],['problema','Pedidos repetidos ('+PMAP().length+')']].concat(RLMAP().length?[['relato','Relatos dos moradores ('+RLMAP().length+')']]:[]).map(([k,l])=>`<button data-ms="${k}" aria-pressed="${k===mSit}">${l}</button>`).join('');
+  $('#oLeg').innerHTML=`<span><i class="sw concluida"></i>✓ Concluída</span><span><i class="sw andamento"></i>● Em andamento</span><span><i class="sw paralisada"></i>! Paralisada (número = lista ao lado)</span><span><i class="sw problema"></i>Número = pedidos sobre o mesmo tema na mesma rua (3 ou mais). Marca vazada: posição aproximada (bairro)</span>${RLMAP().length?'<span><i class="sw relato"></i>Relato de morador conferido pela equipe</span>':''}`;
+  $('#oSit').onclick=e=>{const b=e.target.closest('[data-ms]');if(!b)return;mSit=b.dataset.ms;drawSit();drawObras()};
+}
+function markSel(){document.querySelectorAll('#oLista button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.os===oSel));const b=document.querySelector(`#oLista button[data-os="${oSel}"]`);if(b)b.scrollIntoView({block:'nearest'})}
+$('#oGrupo').addEventListener('click',e=>{const b=e.target.closest('[data-og]');if(!b)return;oFilt=b.dataset.og;drawObras()});
+$('#oLista').addEventListener('click',e=>{const b=e.target.closest('[data-os]');if(!b)return;oSel=+b.dataset.os;markSel();const o=PF.obras.paralisadas.find(x=>x.os===oSel);if(oMap&&o){oMap.setView([o.lat,o.lng],15);const m=(PF.obrasMapa.obras.find(x=>x.id===String(oSel))||{})._m;if(m){if(oLayer.zoomToShowLayer)oLayer.zoomToShowLayer(m,()=>m.openPopup());else m.openPopup()}}});
+
+/* ================= EMPRESAS ================= */
+function drawEmp(){
+  const E=PF&&PF.empresas;if(!E)return;const cb=E.cobertura,q=($('#buscaEmp').value||'').toLowerCase().replace(/[.\/-]/g,'');
+  $('#eStats').innerHTML=[['R$ '+fmt(cb.pagoPrivado,2)+' bi','pago a credores privados em 2025 e 2026'],[fmt(cb.top100Pct,0)+'%','do valor está nas 100 maiores'],[fmt(cb.contratosN),'contratos na lista da Prefeitura'],[cb.top100SemContrato,'das 100 maiores não aparecem na lista de contratos']].map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
+  const rows=E.empresas.map((e,i)=>({e,i})).filter(({e})=>!q||(e.nome+' '+e.cnpj).toLowerCase().replace(/[.\/-]/g,'').includes(q));
+  const mx=Math.max(...E.empresas.map(e=>e.pago));
+  $('#eLista').innerHTML=rows.slice(0,q?100:25).map(({e,i})=>`<details class="emp"><summary><span class="rk">${i+1}</span> <b>${esc(e.nome)}</b> <span class="note">· R$ ${fmt(e.pago,1)} mi pagos${e.nContratos?'':' · sem contrato na lista'}${e.sancoes.length?' · consta sanção':''}</span><span class="track" style="display:block;margin-top:6px"><span class="seg-one" style="display:block;width:${Math.max(0.5,e.pago/mx*100)}%;height:100%"></span></span></summary>
+   <p class="note" style="margin:8px 0">CNPJ ${esc(e.cnpj)} · Pago em 2025: R$ ${fmt(e.pago25,1)} mi · Pago em 2026 (até 14/11): R$ ${fmt(e.pago26,1)} mi · ${e.nContratos} contrato(s) na lista${e.nContratos?', somando R$ '+fmt(e.contratado,1)+' mi de valor publicado':''}.</p>
+   ${e.tipos.length?`<p class="note" style="margin:4px 0">Tipos (classificação da Lupa Maricá pelo texto do objeto): ${e.tipos.map(esc).join(', ')}</p>`:''}
+   ${e.contratos.length?tbl([['Contrato'],['Objeto'],['Vigência'],['Valor',1]],e.contratos.map(c=>[`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.id)}</a>`,esc(c.obj)+(c.obj.length>=240?'…':''),esc(c.ini)+' a '+esc(c.fim),'R$ '+fmt(c.v,2)+' mi'])):''}
+   ${e.nContratos>6?`<p class="note">Mostrando os 6 maiores de ${e.nContratos}.</p>`:''}
+   ${e.sancoes.length?`<p class="note"><b>Sanções publicadas:</b> ${e.sancoes.map(s=>esc(s.tipo)+(s.status?' ('+esc(s.status)+')':'')).join('; ')}</p>`:''}
+  </details>`).join('')||'<p class="note">Nenhuma empresa encontrada entre as 100 maiores.</p>';
+  if(!q&&rows.length>25)$('#eLista').insertAdjacentHTML('beforeend',`<p class="note">Mostrando as 25 maiores. Use a busca para as outras ${rows.length-25}.</p>`);
+}
+$('#buscaEmp').addEventListener('input',drawEmp);
+
+try{const a=PF.despesas[2025].total.pago,b=PF.despesas[2026].total.pago;$('#heroBig').textContent='R$ '+fmt((a+b)/1000,1)+' bi';$('#bignum').hidden=false}catch(e){}
+
+
+/* ===== Gastômetro ===== */
+(function(){
+  const G=window.DADOS.gastometro,P=window.DADOS.prefeitura;
+  if(!G||!P||!P.despesas||!P.despesas[2025]||!P.despesas[2026])return;
+  const D5=P.despesas[2025],D6=P.despesas[2026],MI=1e6;
+  const inst=(d,re)=>((d.instituicoes.find(i=>re.test(i.nome))||{pago:0}).pago)*MI;
+  const T0=new Date(G.dataBase+'T00:00:00-03:00').getTime()+86400e3; /* projeção começa no dia seguinte à conferência */
+  const MAXPROJ=45*86400e3;
+  const projMs=()=>Math.min(Math.max(0,Date.now()-T0),MAXPROJ);
+  const brl2=(n,d=0)=>'R$ '+fmt(n,d);
+  const cartao=(titulo,sub,base26,total,dec,fonteHtml)=>({titulo,sub,total,dec,fonteHtml,taxa:base26/G.diasAno2026/86400e3});
+  const camara=cartao('Câmara de Maricá','Tudo que a Câmara pagou: vereadores, assessores, servidores e manutenção.',inst(D6,/camara/i),inst(D5,/camara/i)+inst(D6,/camara/i),0,'Fonte: <a href="'+P.fontes.despesas+'" target="_blank" rel="noopener">Portal da Transparência da Prefeitura, Despesas por instituição</a>');
+  const pref=cartao('Prefeitura (administração direta)','Valor pago pela instituição "Prefeitura Municipal de Maricá", onde ficam as secretarias. Inclui os repasses que ela faz a fundos, estatais e à Câmara, então os cartões não se somam.',inst(D6,/^prefeitura municipal/i),inst(D5,/^prefeitura municipal/i)+inst(D6,/^prefeitura municipal/i),0,'Fonte: <a href="'+P.fontes.despesas+'" target="_blank" rel="noopener">Portal da Transparência da Prefeitura, Despesas por instituição</a>');
+  const brutoT=(D5.total.pago+D6.total.pago)*MI, liqT=(D5.total.pago-D5.porClasse.ente.pago+D6.total.pago-D6.porClasse.ente.pago)*MI;
+  const liq6=(D6.total.pago-D6.porClasse.ente.pago)*MI;
+  const muni=cartao('Município inteiro, sem repasses internos','Prefeitura, fundos, estatais e Câmara, descontados os repasses de um órgão público para outro, que seriam contados duas vezes.',liq6,liqT,0,'Fonte: <a href="'+P.fontes.despesas+'" target="_blank" rel="noopener">Portal da Transparência da Prefeitura</a>. Soma bruta das 17 instituições: '+brl2(brutoT/1e9,2)+' bi.');
+  /* subsídio: cálculo por calendário, não depende da data da coleta */
+  const mensal=G.subsidio*G.cadeiras;
+  const subsAte=(agora)=>{let y=2025,m=0,tot=0;const ini=new Date(G.inicio+'T00:00:00-03:00');
+    for(;;){const a=new Date(Date.UTC(y,m,1,3)),b=new Date(Date.UTC(y,m+1,1,3));if(a>agora)break;
+      const f=Math.min(1,(agora-a)/(b-a));tot+=mensal*f;m++;if(m>11){m=0;y++}if(y>2030)break}
+    return tot};
+  const subs={titulo:'Subsídio dos '+G.cadeiras+' vereadores',sub:'Só a remuneração dos vereadores: '+G.cadeiras+' cadeiras × '+brl2(G.subsidio,2)+' por mês. Todos recebem o mesmo. Sem 13º, encargos, assessores e gabinetes.',dec:2,total:null,fonteHtml:'Fonte: <a href="'+G.fonteSubsidio+'" target="_blank" rel="noopener">Portal da Transparência da Câmara Municipal de Maricá (folha, conferida em 14/11/2026)</a>',taxa:mensal/(30.4375*86400e3),calc:()=>subsAte(new Date())};
+  const SC=window.DADOS.secretarias;
+  const sec=SC?{titulo:'Secretarias somadas (só 2026)',sub:'Soma do que '+SC.n+' secretarias de Maricá pagaram em 2026, a partir de 01/01/2026. Inclui Saúde, Assistência Social e Meio Ambiente, que operam por fundo. Já está dentro do cartão da Prefeitura e dos fundos: não soma com eles.',total:SC.totalPago,taxa:SC.totalPago/G.diasAno2026/86400e3,dec:0,desde:'01/01/2026',fonteHtml:'Fonte: <a href="'+SC.fonte+'" target="_blank" rel="noopener">Portal da Transparência da Prefeitura, Despesas por órgão</a>'}:null;
+  const cards=[camara,subs,pref].concat(sec?[sec]:[]).concat([muni]);
+  const baseVal=c=>c.calc?c.calc():c.total+c.taxa*projMs();
+  const box=document.getElementById('gcards');
+  box.innerHTML=cards.map((c,i)=>`<article class="gc"><h3>${c.titulo}</h3><p class="gsub">${c.sub}</p><div class="gnum" id="gn${i}" aria-hidden="true"></div><p class="gtaxa" id="gt${i}"></p><p class="gmor" id="gm${i}"></p><p class="gfonte">${c.fonteHtml}</p></article>`).join('');
+  const draw=()=>{cards.forEach((c,i)=>{const v=baseVal(c);document.getElementById('gn'+i).textContent=brl2(v,c.dec)})};
+  cards.forEach((c,i)=>{const v=baseVal(c);const dia=c.taxa*86400e3,seg=c.taxa*1000;
+    document.getElementById('gt'+i).textContent='+ '+brl2(seg,2)+' por segundo · '+(dia>=1e6?brl2(dia/1e6,2)+' milhões':brl2(dia/1e3,0)+' mil')+' por dia';
+    document.getElementById('gm'+i).textContent='= '+brl2(v/G.populacao,0)+' por morador, desde '+(c.desde||'01/01/2025')+' (população do Censo 2022: '+fmt(G.populacao)+')'});
+  draw();
+  const reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  setInterval(draw,reduz?10000:250);
+  const periodo=dt(G.dataBase);
+  /* o que entregaram */
+  const mes=window.DADOS.mensal||[];const sm=k=>mes.reduce((a,x)=>a+(x[k]||0),0);const M2=window.DADOS.meta;
+  if(SC){const mx=SC.itens[0].pago;const top=SC.itens.slice(0,10);
+   document.getElementById('gsec').innerHTML='<h3>Secretarias de Maricá que mais pagaram em 2026 (01/01 a '+dt(SC.dataBase)+')</h3><ol class="gsl">'+top.map(x=>'<li><span class="gsn">'+x.nome+'</span><span class="gsb"><i style="width:'+Math.max(2,x.pago/mx*100).toFixed(1)+'%"></i></span><b>'+brl2(x.pago/1e6,1)+' mi</b></li>').join('')+'</ol><p class="gnota" style="margin-top:10px">Valor pago, não empenhado. Mostra onde o dinheiro passa, não se foi bem ou mal gasto. As '+(SC.n-10)+' demais somam '+brl2((SC.totalPago-top.reduce((a,x)=>a+x.pago,0))/1e6,1)+' mi. Critério: '+SC.regra+' A soma por órgão de 2026 confere com o total de cada instituição (maior diferença R$ '+fmt(SC.conferencia.maiorDiferencia,2)+'). 2025 não é usado aqui porque a visão por órgão não bate com o total e a causa não foi confirmada.</p>';}
+  const ent=document.getElementById('gentrega');
+  ent.innerHTML='<h3>O que a Câmara entregou no mesmo período (01/2025 a '+dt(M2.coletaAte)+')</h3><div class="gl">'+
+   [[fmt(M2.sessoes),'sessões realizadas'],[fmt(M2.proposicoes),'documentos legislativos'],[fmt(sm('lei')),'projetos de lei e afins'],[fmt(sm('bairro')),'pedidos de obra e serviço nos bairros'],[fmt(sm('cobranca')),'cobranças ao Executivo'],[fmt(sm('homenagem')),'homenagens e moções']].map(([n,l])=>'<div><b>'+n+'</b><span>'+l+'</span></div>').join('')+'</div>'+
+   '<p class="gnota" style="margin-top:10px">Números do SICAM, o sistema da Câmara. Documentos legislativos incluem projetos, indicações, requerimentos e moções. A classificação por tipo é da Lupa Maricá e está explicada em "Como lemos os dados".</p>';
+  document.getElementById('gnota').innerHTML='<b>Como ler os contadores.</b> Estimativa que avança no ritmo médio de pagamentos de 2026 ('+G.diasAno2026+' dias, até '+dt(G.dataBase)+'). O valor real só muda quando o portal publica um novo pagamento. A última conferência no portal foi em '+periodo+' e, depois de 45 dias sem nova coleta, o contador para de avançar.'+
+   '<details><summary>Limites desta conta</summary><p>1) Usamos o valor <b>pago</b>, não o empenhado. 2) O custo por gabinete (assessores de cada vereador) não é publicado: o portal da Câmara indica o assessor, mas não o gabinete. 3) As secretarias aparecem só em 2026, a partir da despesa por órgão do portal; 2025 por órgão não bate com o total e ficou de fora. 4) A soma bruta das instituições conta duas vezes o dinheiro que um órgão público repassa a outro; por isso mostramos o total sem repasses. 5) 2025 e 2026 são os anos do mandato atual; 2026 é ano parcial. 6) O subsídio foi conferido na folha de pagamento da Câmara Municipal de Maricá em 14/11/2026: 21 vereadores ativos, todos com R$ 16.503,19 por mês (há ainda 2 afastados e 4 exonerados, sem pagamento). A lei que fixou o valor ainda será citada aqui.</p><p>População: <a href="'+G.fontePopulacao+'" target="_blank" rel="noopener">IBGE, Censo 2022</a>.</p></details>';
+})();
+
+(function(){const R=window.DADOS.promessas;if(!R)return;
+ const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'),d=x=>x.split('-').reverse().join('/');
+ const rot={cade:['?','Cadê?'],parcial:['?','Parte existe. E o resto?'],prazo:['...','Prazo aberto: acompanhando']};
+ const cont={cade:0,parcial:0,prazo:0};R.itens.forEach(i=>cont[i.status]++);
+ const card=i=>'<article class="pcard '+i.status+'" id="p-'+i.id+'"><div class="pq"><b>'+rot[i.status][0]+'</b><span>'+rot[i.status][1]+'</span></div><h3>'+esc(i.titulo)+'</h3><p class="dito"><b>O que foi dito</b> ('+esc(i.quando)+'): '+esc(i.dito)+' <a href="'+esc(i.onde.url)+'" target="_blank" rel="noopener">'+esc(i.onde.rotulo)+'</a></p><p class="quando">Prazo: '+esc(i.prazo)+'</p><p><b>O que encontramos:</b> '+esc(i.achado)+'</p><p class="source">Fontes: '+i.fontes.map(f=>'<a href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(f.rotulo)+'</a>').join(' · ')+'</p>'+(i.imprensa&&i.imprensa.length?'<p class="imp"><b>Na imprensa e em fontes oficiais:</b> '+i.imprensa.map(n=>'<a href="'+esc(n.link)+'" target="_blank" rel="noopener">'+esc(n.titulo.replace(/ - [^-]+$/,''))+'</a> <small>'+esc(n.veiculo)+', '+n.data.split('-').reverse().join('/')+(n.linkOriginal?'':' (via Google Notícias)')+(n.auto?' · fonte oficial, publicação automática':' · selecionado pela equipe')+'</small>').join('<br>')+'</p>':'')+'</article>';
+ const ic={cade:'❓',parcial:'🟡',prazo:'⏳'};const lista='<ul class="plist"><li class="leg"><b>Resumo rápido:</b> ✅ feito: <b>0</b> · 🟡 parcial: <b>'+cont.parcial+'</b> · ❓ cadê?: <b>'+cont.cade+'</b> · ⏳ prazo aberto: <b>'+cont.prazo+'</b></li>'+R.itens.map(i=>'<li><span class="ic">'+ic[i.status]+'</span><span><a href="#p-'+i.id+'">'+esc(i.titulo)+'</a><small>'+esc(i.curto)+'</small></span></li>').join('')+'</ul>';
+ document.getElementById('promBox').innerHTML=lista+'<div class="prom-top"><img src="'+esc(R.foto)+'" alt="Prefeito Washington Quaquá" width="132" loading="lazy">'+'<p class="explain"><b>'+cont.cade+' itens sem registro</b>, <b>'+cont.parcial+' com andamento parcial</b> e <b>'+cont.prazo+' com prazo em aberto</b>. '+esc(R.metodo)+'</p></div>'+(R.fotoCredito?'<p class="source">Foto: '+esc(R.fotoCredito)+'</p>':'')+'<div class="prom-grid">'+R.itens.map(card).join('')+'</div><ul><li>'+esc(R.nota)+'</li></ul><p class="source">Conferido em '+d(R.conferido)+'. Direito de resposta: se a Prefeitura tiver documento que mostre andamento de qualquer item, a seção é atualizada com a fonte.</p>';
+})();
+
+(function(){const N=window.DADOS.natal;if(!N)return;
+ const c=N.contratos,a=c[0],b=c[1],P=N.pagamentos,brl=n=>'R$ '+n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}),mi=n=>'R$ '+(n/1e6).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+' mi',d=x=>x.split('-').reverse().join('/');
+ const var_=Math.round((b.valor/a.valor-1)*100);
+ const bloco=(t,x,pg,rotPago,destaque,extra)=>'<article class="card"><h3>'+t+'</h3><p class="gnum" style="font-size:2.2em;margin:.2em 0">'+mi(destaque[1])+'</p><p><b>'+destaque[0]+'</b></p><ul><li>Contrato '+x.contrato+' (processo '+x.processo+'): <b>'+brl(x.valor)+'</b>, assinado em '+d(x.assinatura)+'</li><li>'+rotPago+': <b>'+brl(pg.pago)+'</b></li><li>Empenhado: '+brl(pg.empenhado)+(pg.anulado?'; anulado: '+brl(pg.anulado):'')+'</li><li>Base legal: '+x.base+'</li><li>Vigência: '+x.vigencia+'</li></ul><p class="source">Fontes: <a href="'+x.fonte+'" target="_blank" rel="noopener">'+x.fonteRotulo+'</a> · <a href="'+P.fonte+'" target="_blank" rel="noopener">'+P.fonteRotulo+'</a></p>'+extra+'</article>';
+ const outras='<h3 class="sh">Outras empresas e contratos ligados ao Natal</h3><div class="card"><ul>'+N.outras.map(o=>'<li><b>'+o.ano+'</b>: '+o.obj+'. Empresa: '+o.empresa+'. Valor: '+brl(o.valor)+'. <a href="'+o.fonte+'" target="_blank" rel="noopener">'+o.fonteRotulo+'</a></li>').join('')+'</ul></div>';
+ document.getElementById('natalBox').innerHTML='<p class="explain"><b>Empresa:</b> '+N.empresa.nome+' · CNPJ '+N.empresa.cnpj+' · Contratante: '+N.contratante+'. <a href="/prefeitura/#empresas" id="natalFicha">Ver a ficha da empresa</a></p><div class="gcards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">'+
+  bloco('Natal Brasilidade 2025: o que foi gasto',a,P['2025'],'Pago à Skena em 2025',['Pago em 2025',P['2025'].pago],'')+
+  bloco('Natal Brasilidade 2026: previsão de gasto',b,P['2026'],'Já pago à Skena em 2026, até '+d(P.ate),['Previsto no contrato de 2026',b.valor],'<p>O contrato de 2026 é <b>'+var_+'% maior</b> que o de 2025.</p>')+'</div>'+outras+
+  '<ul>'+N.notas.map(t=>'<li>'+t+'</li>').join('')+'</ul><p class="source">Conferido em '+d(N.conferido)+' nos PDFs do Diário Oficial de Maricá e no portal da Prefeitura.</p>';
+ const f=document.getElementById('natalFicha');if(f)f.addEventListener('click',()=>{const i=document.getElementById('buscaEmp');if(i){i.value='skena';i.dispatchEvent(new Event('input',{bubbles:true}))}});
+})();
+
+drawGrid();drawRank();drawMeu();drawTempo();drawProb();drawPref();drawFolha();drawSec();drawSanc();drawObras();drawSit();drawEmp();
+})();
+
+(function(){
+ const hd=document.querySelector('header.top'),bt=document.getElementById('menuBtn');
+ if(bt){bt.addEventListener('click',()=>{const o=hd.classList.toggle('open');bt.setAttribute('aria-expanded',o)});
+  document.getElementById('menuNav').addEventListener('click',e=>{if(e.target.closest('a')){hd.classList.remove('open');bt.setAttribute('aria-expanded','false')}})}
+ if('IntersectionObserver' in window){
+  const links=[...document.querySelectorAll('#menuNav a[href^="#"]')];
+  const byId=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+  const io=new IntersectionObserver(es=>{
+   es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.removeAttribute('aria-current'));const a=byId.get(e.target.id);if(a)a.setAttribute('aria-current','true')}});
+  },{rootMargin:'-25% 0px -65% 0px'});
+  byId.forEach((_,id)=>{const s=document.getElementById(id);if(s)io.observe(s)});
+ }
+ const z=document.getElementById('zap');
+ if(z){const url='https://lupamarica.com/';z.href='https://wa.me/?text='+encodeURIComponent('Lupa Maricá: o que a Prefeitura e a Câmara de Maricá fazem, com dados oficiais e a fonte em cada número. '+url)}
+ const mb=document.getElementById('mapa');if(mb&&!document.querySelector('.mapdica')){const p=document.createElement('p');p.className='note mapdica';p.textContent='No celular, use dois dedos para mover e dar zoom no mapa. Toque num ponto para ver os detalhes.';mb.parentNode.insertAdjacentElement('afterend',p)}
+ if(!window.matchMedia('(max-width:720px)').matches)return;
+ document.querySelectorAll('#prefeitura h3.sh').forEach((h,i)=>{const d=document.createElement('details');d.className='mcol';if(i===0)d.open=true;const sm=document.createElement('summary');sm.textContent=h.textContent;d.appendChild(sm);let n=h.nextElementSibling;const mv=[];while(n&&!(n.tagName==='H3'&&n.classList.contains('sh'))){mv.push(n);n=n.nextElementSibling}h.replaceWith(d);mv.forEach(x=>d.appendChild(x))});
+ const el=document.getElementById('eLista');if(el){const d=document.createElement('details');d.className='mcol';const sm=document.createElement('summary');sm.textContent='Ver as 100 maiores recebedoras';d.appendChild(sm);const row=document.getElementById('buscaEmp').closest('.row');el.parentNode.insertBefore(d,row);d.appendChild(row);d.appendChild(el);const src=d.parentNode.querySelector('.source');if(src)d.appendChild(src)}
+})();
+</script>
+<script src="cidadao-config.js"></script>
+<script src="cidadao.js"></script>
+</body>
+</html>

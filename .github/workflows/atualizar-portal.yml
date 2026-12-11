@@ -93,7 +93,7 @@ jobs:
         run: |
           git config user.name "Lupa Maricá Bot"
           git config user.email "bot@lupamarica.com"
-          git add dados/consolidado/noticias.json dados/consolidado/imprensa.json dados/consolidado/status_automacao.json site/dados.js site/sitemap.xml site/vereador site/vereadores
+          git add dados/consolidado/noticias.json dados/consolidado/imprensa.json dados/consolidado/status_automacao.json site/dados.js site/sitemap.xml site/vereador site/vereadores site/prefeitura site/obras site/promessas site/camara
           if git diff --cached --quiet; then
             echo "Sem alterações novas nesta verificação."
             echo "mudou=false" >> "$GITHUB_OUTPUT"

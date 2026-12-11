@@ -97,6 +97,9 @@ try:
     ok(len(list((S / 'og').glob('*.jpg'))) >= len(V), 'imagens de prévia (site/og) faltando')
 except ImportError:
     pass
+for _p in ('prefeitura', 'obras', 'promessas', 'camara'):
+    _f = S / _p / 'index.html'
+    ok(_f.exists() and '<base href="/">' in _f.read_text(encoding='utf-8'), f'página de seção /{_p}/ ausente ou sem base')
 _sm = (S / 'sitemap.xml').read_text(encoding='utf-8')
 ok(_sm.count('<loc>') >= len(V) + 2, 'sitemap sem as páginas dos vereadores')
 

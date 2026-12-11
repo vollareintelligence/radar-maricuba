@@ -789,7 +789,7 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
 </style>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Ccircle cx='17' cy='17' r='16' fill='%23111111'/%3E%3Ccircle cx='14.5' cy='14.5' r='7.2' fill='none' stroke='%23F1E8D6' stroke-width='2.6'/%3E%3Cpath d='M12 11.5a4 4 0 0 1 4.5-.8' fill='none' stroke='%23D93A1E' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='20' y1='20' x2='26' y2='26' stroke='%23D93A1E' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E"></head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Ccircle cx='17' cy='17' r='16' fill='%23111111'/%3E%3Ccircle cx='14.5' cy='14.5' r='7.2' fill='none' stroke='%23F1E8D6' stroke-width='2.6'/%3E%3Cpath d='M12 11.5a4 4 0 0 1 4.5-.8' fill='none' stroke='%23D93A1E' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='20' y1='20' x2='26' y2='26' stroke='%23D93A1E' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E"><style id="so-home">#rankings,#meu-ranking,#tempo,#problemas,#prefeitura,#promessas,#natal,#empresas,#obras{display:none}</style></head>
 <body>
 <a class="skip" href="#principal">Pular para o conteúdo</a>
 <header class="top"><div class="wrap">
@@ -799,15 +799,15 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
     <a href="#gastometro">Gastômetro</a>
     <a href="#vereadores">Vereadores</a>
     <a href="#placar">Placar</a>
-    <a href="#rankings" class="mob-only">Rankings</a>
-    <a href="#meu-ranking" class="mob-only">Meu Ranking</a>
-    <a href="#tempo" class="mob-only">Ao longo do tempo</a>
-    <a href="#problemas" class="mob-only">Problemas nos bairros</a>
-    <a href="#prefeitura">Prefeitura</a>
-    <a href="#promessas">Promessas</a>
-    <a href="#natal" class="mob-only">Natal</a>
-    <a href="#empresas">Empresas</a>
-    <a href="#obras">Obras</a>
+    <a href="/camara/#rankings" class="mob-only">Rankings</a>
+    <a href="/camara/#meu-ranking" class="mob-only">Meu Ranking</a>
+    <a href="/camara/#tempo" class="mob-only">Ao longo do tempo</a>
+    <a href="/camara/#problemas" class="mob-only">Problemas nos bairros</a>
+    <a href="/prefeitura/">Prefeitura</a>
+    <a href="/promessas/">Promessas</a>
+    <a href="/prefeitura/#natal" class="mob-only">Natal</a>
+    <a href="/prefeitura/#empresas">Empresas</a>
+    <a href="/obras/">Obras</a>
     <a href="#cidadao">Fiscalize</a>
     <a href="#metodo" class="mob-only">Como lemos os dados</a>
   </nav>
@@ -832,7 +832,7 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
       <div class="stamp" id="stamp"></div>
     </aside>
   </div>
-  <div class="atalhos" aria-label="Atalhos"><a href="#gastometro">Gastômetro</a><a href="#cidadao">Cidadão Fiscalizador</a><a href="#vereadores">Meu vereador</a><a href="#prefeitura">Para onde vai o dinheiro</a><a href="#empresas">Quem mais recebe</a><a href="#obras">Mapa das obras</a><a id="zap" class="zap" href="#" target="_blank" rel="noopener">Compartilhar no WhatsApp</a></div>
+  <div class="atalhos" aria-label="Atalhos"><a href="#gastometro">Gastômetro</a><a href="#cidadao">Cidadão Fiscalizador</a><a href="#vereadores">Meu vereador</a><a href="/prefeitura/">Para onde vai o dinheiro</a><a href="/prefeitura/#empresas">Quem mais recebe</a><a href="/obras/">Mapa das obras</a><a id="zap" class="zap" href="#" target="_blank" rel="noopener">Compartilhar no WhatsApp</a></div>
 </div></div>
 <div class="wrap"><div class="stats" id="stats" aria-label="Resumo da base"></div></div>
 
@@ -988,6 +988,18 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
   <div class="card" style="margin-top:14px"><h3 class="sh" style="margin-top:0">Todas as obras acompanhadas pela Prefeitura</h3><div id="oAcomp"></div></div>
 </div></section>
 
+<section id="explore"><div class="wrap">
+  <h2>Explore a Lupa Maricá</h2>
+  <p class="lead">Cada assunto tem a sua página, com link próprio para compartilhar.</p>
+  <style>.exp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:14px}@media(max-width:600px){.exp{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.exp a{padding:12px}.exp b{font-size:21px}.exp span{font-size:13.5px}}.exp a{display:block;background:var(--card);border:2px solid var(--ink);padding:18px 18px 16px;color:var(--ink);text-decoration:none;transition:transform .15s var(--ease),box-shadow .15s var(--ease)}.exp a:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--hot)}.exp a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}.exp b{display:block;font:400 26px/1.1 var(--disp);text-transform:uppercase;margin-bottom:6px}.exp span{font-size:15px;color:var(--muted-fg)}.exp u{display:inline-block;margin-top:10px;color:var(--hot-text);font-weight:700;text-decoration:none}</style>
+  <div class="exp">
+    <a href="/prefeitura/"><b>Prefeitura</b><span>Para onde vai o dinheiro, as empresas que mais recebem e o Natal Brasilidade.</span><br><u>Abrir →</u></a>
+    <a href="/obras/"><b>Obras</b><span>Mapa das obras e das obras paralisadas, com o motivo informado. Inclui Maricá em 3D.</span><br><u>Abrir →</u></a>
+    <a href="/promessas/"><b>Promessas</b><span>As promessas do prefeito, uma a uma, com a situação e a fonte.</span><br><u>Abrir →</u></a>
+    <a href="/camara/"><b>Câmara</b><span>Rankings por indicador, o seu ranking, pedidos ao longo do tempo e problemas nos bairros.</span><br><u>Abrir →</u></a>
+    <a href="/vereadores/"><b>Vereadores</b><span>Uma página para cada vereador, com presença, votos e documentos.</span><br><u>Abrir →</u></a>
+  </div>
+</div></section>
 <section id="cidadao"><div class="wrap">
   <p class="cf-kick">Participação popular · sigilo garantido</p>
   <h2>Cidadão Fiscalizador</h2>
@@ -1515,7 +1527,7 @@ try{const a=PF.despesas[2025].total.pago,b=PF.despesas[2026].total.pago;$('#hero
  const var_=Math.round((b.valor/a.valor-1)*100);
  const bloco=(t,x,pg,rotPago,destaque,extra)=>'<article class="card"><h3>'+t+'</h3><p class="gnum" style="font-size:2.2em;margin:.2em 0">'+mi(destaque[1])+'</p><p><b>'+destaque[0]+'</b></p><ul><li>Contrato '+x.contrato+' (processo '+x.processo+'): <b>'+brl(x.valor)+'</b>, assinado em '+d(x.assinatura)+'</li><li>'+rotPago+': <b>'+brl(pg.pago)+'</b></li><li>Empenhado: '+brl(pg.empenhado)+(pg.anulado?'; anulado: '+brl(pg.anulado):'')+'</li><li>Base legal: '+x.base+'</li><li>Vigência: '+x.vigencia+'</li></ul><p class="source">Fontes: <a href="'+x.fonte+'" target="_blank" rel="noopener">'+x.fonteRotulo+'</a> · <a href="'+P.fonte+'" target="_blank" rel="noopener">'+P.fonteRotulo+'</a></p>'+extra+'</article>';
  const outras='<h3 class="sh">Outras empresas e contratos ligados ao Natal</h3><div class="card"><ul>'+N.outras.map(o=>'<li><b>'+o.ano+'</b>: '+o.obj+'. Empresa: '+o.empresa+'. Valor: '+brl(o.valor)+'. <a href="'+o.fonte+'" target="_blank" rel="noopener">'+o.fonteRotulo+'</a></li>').join('')+'</ul></div>';
- document.getElementById('natalBox').innerHTML='<p class="explain"><b>Empresa:</b> '+N.empresa.nome+' · CNPJ '+N.empresa.cnpj+' · Contratante: '+N.contratante+'. <a href="#empresas" id="natalFicha">Ver a ficha da empresa</a></p><div class="gcards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">'+
+ document.getElementById('natalBox').innerHTML='<p class="explain"><b>Empresa:</b> '+N.empresa.nome+' · CNPJ '+N.empresa.cnpj+' · Contratante: '+N.contratante+'. <a href="/prefeitura/#empresas" id="natalFicha">Ver a ficha da empresa</a></p><div class="gcards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">'+
   bloco('Natal Brasilidade 2025: o que foi gasto',a,P['2025'],'Pago à Skena em 2025',['Pago em 2025',P['2025'].pago],'')+
   bloco('Natal Brasilidade 2026: previsão de gasto',b,P['2026'],'Já pago à Skena em 2026, até '+d(P.ate),['Previsto no contrato de 2026',b.valor],'<p>O contrato de 2026 é <b>'+var_+'% maior</b> que o de 2025.</p>')+'</div>'+outras+
   '<ul>'+N.notas.map(t=>'<li>'+t+'</li>').join('')+'</ul><p class="source">Conferido em '+d(N.conferido)+' nos PDFs do Diário Oficial de Maricá e no portal da Prefeitura.</p>';
