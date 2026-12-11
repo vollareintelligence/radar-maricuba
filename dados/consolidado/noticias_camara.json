@@ -1,0 +1,31 @@
+{
+ "coletadoEm": "2026-12-11T01:22:33Z",
+ "fonte": "marica.rj.leg.br (site oficial da Câmara)",
+ "total": 2,
+ "itens": [
+  {
+   "id": "72c7446c4b",
+   "titulo": "Audiência Pública para a Concessão do Aeroporto de Maricá (SBMI) - NOVA DATA",
+   "link": "https://marica.rj.leg.br/noticia/audiencia-publica-para-a-concessao-do-aeroporto-de-marica-sbmi-nova-data",
+   "linkOriginal": "https://marica.rj.leg.br/noticia/audiencia-publica-para-a-concessao-do-aeroporto-de-marica-sbmi-nova-data",
+   "data": "2026-06-22",
+   "veiculo": "Câmara Municipal de Maricá",
+   "dominioVeiculo": "https://marica.rj.leg.br",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
+   "id": "bcaf25fd50",
+   "titulo": "Audiência Pública para a Concessão do Aeroporto de Maricá (SBMI)",
+   "link": "https://marica.rj.leg.br/noticia/audiencia-publica-para-a-concessao-do-aeroporto-de-marica-sbmi",
+   "linkOriginal": "https://marica.rj.leg.br/noticia/audiencia-publica-para-a-concessao-do-aeroporto-de-marica-sbmi",
+   "data": "2026-06-16",
+   "veiculo": "Câmara Municipal de Maricá",
+   "dominioVeiculo": "https://marica.rj.leg.br",
+   "temas": [
+    "aeroporto"
+   ]
+  }
+ ]
+}

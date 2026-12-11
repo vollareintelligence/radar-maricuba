@@ -10,11 +10,11 @@
   "ids":[
    "1341\/2025",
    "1161\/2026",
-   "2546\/2025",
-   "2552\/2025",
    "2547\/2025",
-   "2548\/2025",
+   "2552\/2025",
    "2549\/2025",
+   "2546\/2025",
+   "2548\/2025",
    "2334\/2025",
    "2773\/2026",
    "3034\/2025"
@@ -79,23 +79,6 @@
   ]
  },
  {
-  "rua":"Avenida Nero Da Silva Bittencourt",
-  "macro":null,
-  "tema":"outros",
-  "n":6,
-  "autores":1,
-  "d0":"2025-03-27",
-  "d1":"2025-07-31",
-  "ids":[
-   "2346\/2025",
-   "2257\/2025",
-   "2124\/2025",
-   "939\/2025",
-   "940\/2025",
-   "761\/2025"
-  ]
- },
- {
   "rua":"Avenida Carlos Marighella",
   "macro":"Itaipuaçu",
   "tema":"transito",
@@ -130,6 +113,23 @@
   ]
  },
  {
+  "rua":"Avenida Nero Da Silva Bittencourt",
+  "macro":null,
+  "tema":"outros",
+  "n":6,
+  "autores":1,
+  "d0":"2025-03-27",
+  "d1":"2025-07-31",
+  "ids":[
+   "2346\/2025",
+   "2257\/2025",
+   "2124\/2025",
+   "939\/2025",
+   "940\/2025",
+   "761\/2025"
+  ]
+ },
+ {
   "rua":"Rua Das Bananeiras",
   "macro":"Inoã",
   "tema":"iluminacao",
@@ -147,19 +147,35 @@
   ]
  },
  {
-  "rua":"Rua Dos Colibris",
+  "rua":"Avenida Jardel Filho",
   "macro":"Itaipuaçu",
-  "tema":"asfalto",
+  "tema":"outros",
   "n":5,
-  "autores":4,
-  "d0":"2025-06-26",
-  "d1":"2026-06-30",
+  "autores":2,
+  "d0":"2025-03-06",
+  "d1":"2025-12-10",
   "ids":[
-   "1867\/2026",
-   "263\/2026",
-   "4203\/2025",
-   "465\/2026",
-   "2100\/2025"
+   "4482\/2025",
+   "3672\/2025",
+   "484\/2025",
+   "485\/2025",
+   "424\/2025"
+  ]
+ },
+ {
+  "rua":"Rua Romulo Cavina",
+  "macro":"Araçatiba",
+  "tema":"iluminacao",
+  "n":5,
+  "autores":3,
+  "d0":"2025-04-25",
+  "d1":"2026-12-02",
+  "ids":[
+   "1121\/2026",
+   "3579\/2026",
+   "1141\/2026",
+   "1120\/2025",
+   "1370\/2026"
   ]
  },
  {
@@ -179,19 +195,51 @@
   ]
  },
  {
-  "rua":"Rua Romulo Cavina",
-  "macro":"Araçatiba",
-  "tema":"iluminacao",
+  "rua":"Rua Dos Limoeiros",
+  "macro":"Inoã",
+  "tema":"asfalto",
   "n":5,
-  "autores":3,
-  "d0":"2025-04-25",
-  "d1":"2026-12-02",
+  "autores":4,
+  "d0":"2025-03-26",
+  "d1":"2026-11-30",
   "ids":[
-   "1121\/2026",
-   "3579\/2026",
-   "1141\/2026",
-   "1120\/2025",
-   "1370\/2026"
+   "2168\/2025",
+   "1468\/2026",
+   "723\/2025",
+   "3530\/2026",
+   "815\/2026"
+  ]
+ },
+ {
+  "rua":"Rua Dos Colibris",
+  "macro":"Itaipuaçu",
+  "tema":"asfalto",
+  "n":5,
+  "autores":4,
+  "d0":"2025-06-26",
+  "d1":"2026-06-30",
+  "ids":[
+   "1867\/2026",
+   "263\/2026",
+   "4203\/2025",
+   "465\/2026",
+   "2100\/2025"
+  ]
+ },
+ {
+  "rua":"Rua Georgilei Rodrigues",
+  "macro":"Itaipuaçu",
+  "tema":"transito",
+  "n":5,
+  "autores":4,
+  "d0":"2025-03-12",
+  "d1":"2026-08-18",
+  "ids":[
+   "2312\/2026",
+   "2072\/2026",
+   "79\/2026",
+   "602\/2026",
+   "510\/2025"
   ]
  },
  {
@@ -259,22 +307,6 @@
   ]
  },
  {
-  "rua":"Rua 13",
-  "macro":"Barra de Maricá",
-  "tema":"outros",
-  "n":5,
-  "autores":1,
-  "d0":"2025-06-23",
-  "d1":"2026-12-01",
-  "ids":[
-   "3556\/2026",
-   "3378\/2026",
-   "2831\/2026",
-   "318\/2026",
-   "2013\/2025"
-  ]
- },
- {
   "rua":"Rua Antonio De Souza",
   "macro":"Itaipuaçu",
   "tema":"iluminacao",
@@ -291,51 +323,19 @@
   ]
  },
  {
-  "rua":"Rua Dos Limoeiros",
-  "macro":"Inoã",
-  "tema":"asfalto",
-  "n":5,
-  "autores":4,
-  "d0":"2025-03-26",
-  "d1":"2026-11-30",
-  "ids":[
-   "2168\/2025",
-   "1468\/2026",
-   "723\/2025",
-   "3530\/2026",
-   "815\/2026"
-  ]
- },
- {
-  "rua":"Rua Georgilei Rodrigues",
-  "macro":"Itaipuaçu",
-  "tema":"transito",
-  "n":5,
-  "autores":4,
-  "d0":"2025-03-12",
-  "d1":"2026-08-18",
-  "ids":[
-   "2312\/2026",
-   "2072\/2026",
-   "79\/2026",
-   "602\/2026",
-   "510\/2025"
-  ]
- },
- {
-  "rua":"Avenida Jardel Filho",
-  "macro":"Itaipuaçu",
+  "rua":"Rua 13",
+  "macro":"Barra de Maricá",
   "tema":"outros",
   "n":5,
-  "autores":2,
-  "d0":"2025-03-06",
-  "d1":"2025-12-10",
+  "autores":1,
+  "d0":"2025-06-23",
+  "d1":"2026-12-01",
   "ids":[
-   "4482\/2025",
-   "3672\/2025",
-   "484\/2025",
-   "485\/2025",
-   "424\/2025"
+   "3556\/2026",
+   "3378\/2026",
+   "2831\/2026",
+   "318\/2026",
+   "2013\/2025"
   ]
  },
  {
@@ -355,6 +355,37 @@
   ]
  },
  {
+  "rua":"Rua Van Lerbergue",
+  "macro":"Itaipuaçu",
+  "tema":"asfalto",
+  "n":5,
+  "autores":3,
+  "d0":"2025-09-23",
+  "d1":"2026-12-10",
+  "ids":[
+   "3704\/2026",
+   "1433\/2026",
+   "796\/2026",
+   "4117\/2025",
+   "3200\/2025"
+  ]
+ },
+ {
+  "rua":"Avenida Itaipuacu",
+  "macro":"Itaipuaçu",
+  "tema":"asfalto",
+  "n":4,
+  "autores":4,
+  "d0":"2025-07-29",
+  "d1":"2026-10-13",
+  "ids":[
+   "4027\/2025",
+   "2328\/2025",
+   "2950\/2026",
+   "2513\/2025"
+  ]
+ },
+ {
   "rua":"Avenida Braulino Venancio Da Costa",
   "macro":"Bambuí",
   "tema":"iluminacao",
@@ -367,6 +398,21 @@
    "2107\/2026",
    "996\/2025",
    "2265\/2025"
+  ]
+ },
+ {
+  "rua":"Avenida Benvindo Taques Horta Junior",
+  "macro":"Itaipuaçu",
+  "tema":"outros",
+  "n":4,
+  "autores":3,
+  "d0":"2025-11-11",
+  "d1":"2026-12-08",
+  "ids":[
+   "3643\/2026",
+   "3642\/2026",
+   "3483\/2026",
+   "4034\/2025"
   ]
  },
  {
@@ -417,6 +463,126 @@
  {
   "rua":"Rua Dos Abacateiros",
   "macro":"Inoã",
+  "tema":"iluminacao",
+  "n":4,
+  "autores":1,
+  "d0":"2026-03-25",
+  "d1":"2026-04-27",
+  "ids":[
+   "977\/2026",
+   "810\/2026",
+   "689\/2026",
+   "626\/2026"
+  ]
+ },
+ {
+  "rua":"Rua Joao Da Cunha Abreu",
+  "macro":null,
+  "tema":"asfalto",
+  "n":4,
+  "autores":4,
+  "d0":"2026-03-23",
+  "d1":"2026-11-13",
+  "ids":[
+   "1059\/2026",
+   "586\/2026",
+   "3182\/2026",
+   "3355\/2026"
+  ]
+ },
+ {
+  "rua":"Rua 54",
+  "macro":"Itaipuaçu",
+  "tema":"asfalto",
+  "n":4,
+  "autores":3,
+  "d0":"2025-10-17",
+  "d1":"2026-12-08",
+  "ids":[
+   "2594\/2026",
+   "3650\/2026",
+   "2871\/2026",
+   "3618\/2025"
+  ]
+ },
+ {
+  "rua":"Rua Sao Jorge",
+  "macro":"Morada das Águias",
+  "tema":"outros",
+  "n":4,
+  "autores":4,
+  "d0":"2025-11-07",
+  "d1":"2026-08-25",
+  "ids":[
+   "758\/2026",
+   "539\/2026",
+   "3983\/2025",
+   "2383\/2026"
+  ]
+ },
+ {
+  "rua":"Rua Kaweh Machado Diniz",
+  "macro":"Itaipuaçu",
+  "tema":"transito",
+  "n":4,
+  "autores":4,
+  "d0":"2025-05-13",
+  "d1":"2026-05-20",
+  "ids":[
+   "1391\/2025",
+   "1372\/2026",
+   "353\/2026",
+   "1234\/2026"
+  ]
+ },
+ {
+  "rua":"Rua Tenente Joaquim Da Silveira",
+  "macro":"Araçatiba",
+  "tema":"limpeza",
+  "n":4,
+  "autores":1,
+  "d0":"2025-03-26",
+  "d1":"2026-10-22",
+  "ids":[
+   "3048\/2026",
+   "144\/2026",
+   "1851\/2025",
+   "741\/2025"
+  ]
+ },
+ {
+  "rua":"Rua Das Madressilvas",
+  "macro":"Itaipuaçu",
+  "tema":"asfalto",
+  "n":4,
+  "autores":4,
+  "d0":"2025-06-03",
+  "d1":"2026-03-12",
+  "ids":[
+   "3492\/2025",
+   "4182\/2025",
+   "1755\/2025",
+   "417\/2026"
+  ]
+ },
+ {
+  "rua":"Rua Das Jaqueiras",
+  "macro":"Inoã",
+  "tema":"iluminacao",
+  "n":4,
+  "autores":1,
+  "d0":"2025-03-26",
+  "d1":"2026-05-28",
+  "ids":[
+   "1461\/2026",
+   "1348\/2026",
+   "3156\/2025",
+   "732\/2025"
+  ]
+ },
+ {
+  "rua":"Rua Dos Abacateiros",
+  "macro":"Inoã",
   "tema":"limpeza",
   "n":4,
   "autores":2,
@@ -445,111 +611,6 @@
   ]
  },
  {
-  "rua":"Rua Kaweh Machado Diniz",
-  "macro":"Itaipuaçu",
-  "tema":"transito",
-  "n":4,
-  "autores":4,
-  "d0":"2025-05-13",
-  "d1":"2026-05-20",
-  "ids":[
-   "1391\/2025",
-   "1372\/2026",
-   "353\/2026",
-   "1234\/2026"
-  ]
- },
- {
-  "rua":"Rua Sao Jorge",
-  "macro":"Morada das Águias",
-  "tema":"outros",
-  "n":4,
-  "autores":4,
-  "d0":"2025-11-07",
-  "d1":"2026-08-25",
-  "ids":[
-   "758\/2026",
-   "539\/2026",
-   "3983\/2025",
-   "2383\/2026"
-  ]
- },
- {
-  "rua":"Rua Joao Da Cunha Abreu",
-  "macro":null,
-  "tema":"asfalto",
-  "n":4,
-  "autores":4,
-  "d0":"2026-03-23",
-  "d1":"2026-11-13",
-  "ids":[
-   "1059\/2026",
-   "586\/2026",
-   "3182\/2026",
-   "3355\/2026"
-  ]
- },
- {
-  "rua":"Rua Van Lerbergue",
-  "macro":"Itaipuaçu",
-  "tema":"asfalto",
-  "n":4,
-  "autores":2,
-  "d0":"2025-09-23",
-  "d1":"2026-05-27",
-  "ids":[
-   "1433\/2026",
-   "796\/2026",
-   "4117\/2025",
-   "3200\/2025"
-  ]
- },
- {
-  "rua":"Rua Das Jaqueiras",
-  "macro":"Inoã",
-  "tema":"iluminacao",
-  "n":4,
-  "autores":1,
-  "d0":"2025-03-26",
-  "d1":"2026-05-28",
-  "ids":[
-   "1461\/2026",
-   "1348\/2026",
-   "3156\/2025",
-   "732\/2025"
-  ]
- },
- {
-  "rua":"Rua Das Madressilvas",
-  "macro":"Itaipuaçu",
-  "tema":"asfalto",
-  "n":4,
-  "autores":4,
-  "d0":"2025-06-03",
-  "d1":"2026-03-12",
-  "ids":[
-   "3492\/2025",
-   "4182\/2025",
-   "1755\/2025",
-   "417\/2026"
-  ]
- },
- {
-  "rua":"Rua Dos Abacateiros",
-  "macro":"Inoã",
-  "tema":"iluminacao",
-  "n":4,
-  "autores":1,
-  "d0":"2026-03-25",
-  "d1":"2026-04-27",
-  "ids":[
-   "977\/2026",
-   "810\/2026",
-   "689\/2026",
-   "626\/2026"
-  ]
- },
- {
   "rua":"Rua Dos Limoeiros",
   "macro":"Inoã",
   "tema":"iluminacao",
@@ -565,33 +626,33 @@
   ]
  },
  {
-  "rua":"Avenida Benvindo Taques Horta Junior",
-  "macro":"Itaipuaçu",
-  "tema":"outros",
+  "rua":"Rua Pereira Neves",
+  "macro":"Centro",
+  "tema":"asfalto",
   "n":4,
-  "autores":3,
-  "d0":"2025-11-11",
-  "d1":"2026-12-08",
+  "autores":1,
+  "d0":"2025-09-23",
+  "d1":"2026-03-13",
   "ids":[
-   "3642\/2026",
-   "3643\/2026",
-   "3483\/2026",
-   "4034\/2025"
+   "433\/2026",
+   "61\/2026",
+   "3573\/2025",
+   "3197\/2025"
   ]
  },
  {
-  "rua":"Avenida Itaipuacu",
-  "macro":"Itaipuaçu",
+  "rua":"Estrada Henfil",
+  "macro":"Pindobas",
   "tema":"asfalto",
   "n":4,
   "autores":4,
-  "d0":"2025-07-29",
-  "d1":"2026-10-13",
+  "d0":"2025-04-09",
+  "d1":"2026-08-11",
   "ids":[
-   "4027\/2025",
-   "2328\/2025",
-   "2950\/2026",
-   "2513\/2025"
+   "966\/2025",
+   "1712\/2025",
+   "804\/2026",
+   "2171\/2026"
   ]
  },
  {
@@ -607,36 +668,6 @@
    "3120\/2025",
    "3002\/2026",
    "1420\/2025"
-  ]
- },
- {
-  "rua":"Rua 41",
-  "macro":"Itaipuaçu",
-  "tema":"asfalto",
-  "n":4,
-  "autores":4,
-  "d0":"2025-06-02",
-  "d1":"2026-09-21",
-  "ids":[
-   "869\/2026",
-   "1979\/2026",
-   "2690\/2026",
-   "1722\/2025"
-  ]
- },
- {
-  "rua":"Rua 32",
-  "macro":"Itaipuaçu",
-  "tema":"transito",
-  "n":4,
-  "autores":3,
-  "d0":"2025-04-14",
-  "d1":"2026-08-18",
-  "ids":[
-   "3323\/2025",
-   "2449\/2025",
-   "2315\/2026",
-   "1016\/2025"
   ]
  },
  {
@@ -670,6 +701,21 @@
   ]
  },
  {
+  "rua":"Rua 41",
+  "macro":"Itaipuaçu",
+  "tema":"asfalto",
+  "n":4,
+  "autores":4,
+  "d0":"2025-06-02",
+  "d1":"2026-09-21",
+  "ids":[
+   "869\/2026",
+   "1979\/2026",
+   "2690\/2026",
+   "1722\/2025"
+  ]
+ },
+ {
   "rua":"Rodovia Amaral Peixoto",
   "macro":"Itapeba",
   "tema":"outros",
@@ -685,93 +731,18 @@
   ]
  },
  {
-  "rua":"Rua 54",
+  "rua":"Rua 32",
   "macro":"Itaipuaçu",
-  "tema":"asfalto",
-  "n":4,
-  "autores":3,
-  "d0":"2025-10-17",
-  "d1":"2026-12-08",
-  "ids":[
-   "2594\/2026",
-   "3650\/2026",
-   "2871\/2026",
-   "3618\/2025"
-  ]
- },
- {
-  "rua":"Estrada Henfil",
-  "macro":"Pindobas",
-  "tema":"asfalto",
-  "n":4,
-  "autores":4,
-  "d0":"2025-04-09",
-  "d1":"2026-08-11",
-  "ids":[
-   "966\/2025",
-   "1712\/2025",
-   "804\/2026",
-   "2171\/2026"
-  ]
- },
- {
-  "rua":"Estrada Antonio Callado",
-  "macro":"Pindobal",
-  "tema":"outros",
-  "n":4,
-  "autores":1,
-  "d0":"2025-10-22",
-  "d1":"2026-11-26",
-  "ids":[
-   "3518\/2026",
-   "2055\/2026",
-   "1950\/2026",
-   "3693\/2025"
-  ]
- },
- {
-  "rua":"Rodovia Amaral Peixoto",
-  "macro":"Inoã",
   "tema":"transito",
   "n":4,
   "autores":3,
-  "d0":"2025-05-28",
-  "d1":"2026-10-05",
+  "d0":"2025-04-14",
+  "d1":"2026-08-18",
   "ids":[
-   "1927\/2025",
-   "1617\/2025",
-   "765\/2026",
-   "2830\/2026"
-  ]
- },
- {
-  "rua":"Praça Dos Pescadores Em Guaratiba",
-  "macro":"Guaratiba",
-  "tema":"outros",
-  "n":4,
-  "autores":2,
-  "d0":"2025-04-04",
-  "d1":"2026-10-05",
-  "ids":[
-   "893\/2025",
-   "2832\/2026",
-   "2196\/2025",
-   "2061\/2025"
-  ]
- },
- {
-  "rua":"Praça Equipada",
-  "macro":null,
-  "tema":"outros",
-  "n":4,
-  "autores":1,
-  "d0":"2025-03-19",
-  "d1":"2025-05-28",
-  "ids":[
-   "1643\/2025",
-   "1642\/2025",
-   "883\/2025",
-   "592\/2025"
+   "3323\/2025",
+   "2449\/2025",
+   "2315\/2026",
+   "1016\/2025"
   ]
  },
  {
@@ -790,6 +761,21 @@
   ]
  },
  {
+  "rua":"Estrada Antonio Callado",
+  "macro":"Pindobal",
+  "tema":"outros",
+  "n":4,
+  "autores":1,
+  "d0":"2025-10-22",
+  "d1":"2026-11-26",
+  "ids":[
+   "3518\/2026",
+   "2055\/2026",
+   "1950\/2026",
+   "3693\/2025"
+  ]
+ },
+ {
   "rua":"Praça Do Ferreirinha",
   "macro":"Itaipuaçu",
   "tema":"outros",
@@ -802,6 +788,66 @@
    "3481\/2026",
    "3196\/2026",
    "1527\/2025"
+  ]
+ },
+ {
+  "rua":"Praça Dos Pescadores Em Guaratiba",
+  "macro":"Guaratiba",
+  "tema":"outros",
+  "n":4,
+  "autores":2,
+  "d0":"2025-04-04",
+  "d1":"2026-10-05",
+  "ids":[
+   "893\/2025",
+   "2832\/2026",
+   "2196\/2025",
+   "2061\/2025"
+  ]
+ },
+ {
+  "rua":"Rodovia Amaral Peixoto",
+  "macro":"Inoã",
+  "tema":"transito",
+  "n":4,
+  "autores":3,
+  "d0":"2025-05-28",
+  "d1":"2026-10-05",
+  "ids":[
+   "1927\/2025",
+   "1617\/2025",
+   "765\/2026",
+   "2830\/2026"
+  ]
+ },
+ {
+  "rua":"Praça Equipada",
+  "macro":null,
+  "tema":"outros",
+  "n":4,
+  "autores":1,
+  "d0":"2025-03-19",
+  "d1":"2025-05-28",
+  "ids":[
+   "1643\/2025",
+   "1642\/2025",
+   "883\/2025",
+   "592\/2025"
+  ]
+ },
+ {
+  "rua":"Estrada Zilto Monteiro De Abreu",
+  "macro":null,
+  "tema":"transito",
+  "n":4,
+  "autores":3,
+  "d0":"2025-04-04",
+  "d1":"2026-06-30",
+  "ids":[
+   "1859\/2026",
+   "2453\/2025",
+   "1981\/2025",
+   "882\/2025"
   ]
  },
  {
@@ -835,48 +881,45 @@
   ]
  },
  {
-  "rua":"Estrada Zilto Monteiro De Abreu",
-  "macro":null,
+  "rua":"Avenida Dr. Antonio Marques Mathias",
+  "macro":"Itaipuaçu",
   "tema":"transito",
-  "n":4,
+  "n":3,
   "autores":3,
-  "d0":"2025-04-04",
-  "d1":"2026-06-30",
+  "d0":"2025-04-25",
+  "d1":"2026-06-22",
   "ids":[
-   "1859\/2026",
-   "2453\/2025",
-   "1981\/2025",
-   "882\/2025"
+   "1100\/2025",
+   "1794\/2026",
+   "819\/2026"
   ]
  },
  {
-  "rua":"Rua Pereira Neves",
-  "macro":"Centro",
-  "tema":"asfalto",
-  "n":4,
-  "autores":1,
-  "d0":"2025-09-23",
-  "d1":"2026-03-13",
+  "rua":"Avenida Roberto Silveira",
+  "macro":"Flamengo",
+  "tema":"outros",
+  "n":3,
+  "autores":3,
+  "d0":"2025-02-14",
+  "d1":"2026-07-02",
   "ids":[
-   "433\/2026",
-   "61\/2026",
-   "3573\/2025",
-   "3197\/2025"
+   "1888\/2026",
+   "177\/2025",
+   "434\/2026"
   ]
  },
  {
-  "rua":"Rua Tenente Joaquim Da Silveira",
-  "macro":"Araçatiba",
-  "tema":"limpeza",
-  "n":4,
-  "autores":1,
-  "d0":"2025-03-26",
-  "d1":"2026-10-22",
+  "rua":"Avenida Roberto Silveira",
+  "macro":"Flamengo",
+  "tema":"iluminacao",
+  "n":3,
+  "autores":2,
+  "d0":"2025-10-09",
+  "d1":"2026-04-14",
   "ids":[
-   "3048\/2026",
-   "144\/2026",
-   "1851\/2025",
-   "741\/2025"
+   "888\/2026",
+   "278\/2026",
+   "3517\/2025"
   ]
  },
  {
@@ -891,34 +934,6 @@
    "826\/2025",
    "1479\/2026",
    "1478\/2026"
-  ]
- },
- {
-  "rua":"Avenida Nirvana",
-  "macro":"Inoã",
-  "tema":"asfalto",
-  "n":3,
-  "autores":3,
-  "d0":"2025-06-25",
-  "d1":"2025-10-01",
-  "ids":[
-   "3366\/2025",
-   "2089\/2025",
-   "2564\/2025"
-  ]
- },
- {
-  "rua":"Avenida Nero Da Silva Bittencourt",
-  "macro":null,
-  "tema":"asfalto",
-  "n":3,
-  "autores":2,
-  "d0":"2025-06-24",
-  "d1":"2025-07-31",
-  "ids":[
-   "2043\/2025",
-   "2347\/2025",
-   "2078\/2025"
   ]
  },
  {
@@ -950,6 +965,20 @@
   ]
  },
  {
+  "rua":"Avenida Nirvana",
+  "macro":"Inoã",
+  "tema":"asfalto",
+  "n":3,
+  "autores":3,
+  "d0":"2025-06-25",
+  "d1":"2025-10-01",
+  "ids":[
+   "3366\/2025",
+   "2089\/2025",
+   "2564\/2025"
+  ]
+ },
+ {
   "rua":"Avenida Maysa",
   "macro":"Guaratiba",
   "tema":"asfalto",
@@ -964,31 +993,17 @@
   ]
  },
  {
-  "rua":"Avenida Do Contorno",
-  "macro":"Bambuí",
-  "tema":"iluminacao",
+  "rua":"Avenida Nero Da Silva Bittencourt",
+  "macro":null,
+  "tema":"asfalto",
   "n":3,
-  "autores":3,
-  "d0":"2025-05-22",
-  "d1":"2026-09-22",
+  "autores":2,
+  "d0":"2025-06-24",
+  "d1":"2025-07-31",
   "ids":[
-   "1589\/2025",
-   "2392\/2025",
-   "2720\/2026"
-  ]
- },
- {
-  "rua":"Avenida Dr. Antonio Marques Mathias",
-  "macro":"Itaipuaçu",
-  "tema":"transito",
-  "n":3,
-  "autores":3,
-  "d0":"2025-04-25",
-  "d1":"2026-06-22",
-  "ids":[
-   "1100\/2025",
-   "1794\/2026",
-   "819\/2026"
+   "2043\/2025",
+   "2347\/2025",
+   "2078\/2025"
   ]
  },
  {
@@ -1003,34 +1018,6 @@
    "2012\/2025",
    "850\/2025",
    "2312\/2025"
-  ]
- },
- {
-  "rua":"Avenida Carlos Maringuella",
-  "macro":"Inoã",
-  "tema":"outros",
-  "n":3,
-  "autores":1,
-  "d0":"2025-10-06",
-  "d1":"2025-10-08",
-  "ids":[
-   "3491\/2025",
-   "3490\/2025",
-   "3437\/2025"
-  ]
- },
- {
-  "rua":"Avenida Carlos Mariguella",
-  "macro":"Inoã",
-  "tema":"transito",
-  "n":3,
-  "autores":3,
-  "d0":"2025-07-29",
-  "d1":"2026-09-16",
-  "ids":[
-   "1319\/2026",
-   "2330\/2025",
-   "2609\/2026"
   ]
  },
  {
@@ -1062,17 +1049,73 @@
   ]
  },
  {
-  "rua":"Praça Da 70",
-  "macro":"Itaipuaçu",
-  "tema":"outros",
+  "rua":"Avenida Carlos Mariguella",
+  "macro":"Inoã",
+  "tema":"transito",
   "n":3,
   "autores":3,
-  "d0":"2025-08-11",
-  "d1":"2026-11-30",
+  "d0":"2025-07-29",
+  "d1":"2026-09-16",
   "ids":[
-   "4016\/2025",
-   "3534\/2026",
-   "2498\/2025"
+   "1319\/2026",
+   "2330\/2025",
+   "2609\/2026"
+  ]
+ },
+ {
+  "rua":"Avenida Carlos Maringuella",
+  "macro":"Inoã",
+  "tema":"outros",
+  "n":3,
+  "autores":1,
+  "d0":"2025-10-06",
+  "d1":"2025-10-08",
+  "ids":[
+   "3491\/2025",
+   "3490\/2025",
+   "3437\/2025"
+  ]
+ },
+ {
+  "rua":"Avenida Central",
+  "macro":"Cajueiros",
+  "tema":"asfalto",
+  "n":3,
+  "autores":3,
+  "d0":"2025-08-18",
+  "d1":"2025-12-08",
+  "ids":[
+   "4452\/2025",
+   "2967\/2025",
+   "2557\/2025"
+  ]
+ },
+ {
+  "rua":"Avenida Do Contorno",
+  "macro":"Bambuí",
+  "tema":"iluminacao",
+  "n":3,
+  "autores":3,
+  "d0":"2025-05-22",
+  "d1":"2026-09-22",
+  "ids":[
+   "1589\/2025",
+   "2392\/2025",
+   "2720\/2026"
+  ]
+ },
+ {
+  "rua":"Praça De Guaratiba",
+  "macro":"Guaratiba",
+  "tema":"outros",
+  "n":3,
+  "autores":2,
+  "d0":"2025-11-17",
+  "d1":"2026-12-07",
+  "ids":[
+   "4149\/2025",
+   "4148\/2025",
+   "3628\/2026"
   ]
  },
  {
@@ -1104,20 +1147,6 @@
   ]
  },
  {
-  "rua":"Praça Do Ivan",
-  "macro":null,
-  "tema":"outros",
-  "n":3,
-  "autores":2,
-  "d0":"2025-07-16",
-  "d1":"2025-08-01",
-  "ids":[
-   "2386\/2025",
-   "2291\/2025",
-   "2238\/2025"
-  ]
- },
- {
   "rua":"Praça Dos Gavioes",
   "macro":"Itaipuaçu",
   "tema":"iluminacao",
@@ -1132,17 +1161,17 @@
   ]
  },
  {
-  "rua":"Estrada Henfil",
-  "macro":"Pindobas",
-  "tema":"iluminacao",
+  "rua":"Praça Do Ivan",
+  "macro":null,
+  "tema":"outros",
   "n":3,
-  "autores":3,
-  "d0":"2026-01-27",
-  "d1":"2026-07-31",
+  "autores":2,
+  "d0":"2025-07-16",
+  "d1":"2025-08-01",
   "ids":[
-   "2022\/2026",
-   "794\/2026",
-   "62\/2026"
+   "2386\/2025",
+   "2291\/2025",
+   "2238\/2025"
   ]
  },
  {
@@ -1160,31 +1189,73 @@
   ]
  },
  {
-  "rua":"Estrada De Ponta Negra",
-  "macro":"Ponta Negra",
-  "tema":"transito",
+  "rua":"Praça Da 70",
+  "macro":"Itaipuaçu",
+  "tema":"outros",
   "n":3,
   "autores":3,
-  "d0":"2025-12-09",
-  "d1":"2026-09-22",
+  "d0":"2025-08-11",
+  "d1":"2026-11-30",
   "ids":[
-   "2721\/2026",
-   "1155\/2026",
-   "4465\/2025"
+   "4016\/2025",
+   "3534\/2026",
+   "2498\/2025"
+  ]
+ },
+ {
+  "rua":"Estrada Da Varginha",
+  "macro":"Itapeba",
+  "tema":"asfalto",
+  "n":3,
+  "autores":3,
+  "d0":"2025-06-03",
+  "d1":"2025-11-05",
+  "ids":[
+   "1783\/2025",
+   "3847\/2025",
+   "3927\/2025"
   ]
  },
  {
   "rua":"Estrada Do Camburi",
   "macro":"Camburi",
-  "tema":"iluminacao",
+  "tema":"asfalto",
   "n":3,
   "autores":1,
-  "d0":"2025-06-17",
-  "d1":"2026-06-23",
+  "d0":"2025-05-06",
+  "d1":"2026-03-04",
   "ids":[
-   "1815\/2026",
-   "1749\/2026",
-   "1962\/2025"
+   "267\/2026",
+   "1867\/2025",
+   "1252\/2025"
+  ]
+ },
+ {
+  "rua":"Estrada Zilto Monteiro",
+  "macro":null,
+  "tema":"outros",
+  "n":3,
+  "autores":1,
+  "d0":"2025-05-07",
+  "d1":"2026-08-13",
+  "ids":[
+   "2220\/2026",
+   "2219\/2026",
+   "1282\/2025"
+  ]
+ },
+ {
+  "rua":"Estrada Henfil",
+  "macro":"Pindobas",
+  "tema":"iluminacao",
+  "n":3,
+  "autores":3,
+  "d0":"2026-01-27",
+  "d1":"2026-07-31",
+  "ids":[
+   "2022\/2026",
+   "794\/2026",
+   "62\/2026"
   ]
  },
  {
@@ -1218,43 +1289,29 @@
  {
   "rua":"Estrada Do Camburi",
   "macro":"Camburi",
-  "tema":"asfalto",
-  "n":3,
-  "autores":1,
-  "d0":"2025-05-06",
-  "d1":"2026-03-04",
-  "ids":[
-   "267\/2026",
-   "1867\/2025",
-   "1252\/2025"
-  ]
- },
- {
-  "rua":"Estrada Da Serrinha",
-  "macro":"Itaipuaçu",
-  "tema":"outros",
-  "n":3,
-  "autores":1,
-  "d0":"2025-01-24",
-  "d1":"2026-11-17",
-  "ids":[
-   "3379\/2026",
-   "634\/2025",
-   "92\/2025"
-  ]
- },
- {
-  "rua":"Avenida Ruth Ribeiro",
-  "macro":"Jardim Interlagos",
   "tema":"iluminacao",
   "n":3,
-  "autores":2,
-  "d0":"2025-03-14",
-  "d1":"2026-03-04",
+  "autores":1,
+  "d0":"2025-06-17",
+  "d1":"2026-06-23",
   "ids":[
-   "296\/2026",
-   "4229\/2025",
-   "539\/2025"
+   "1815\/2026",
+   "1749\/2026",
+   "1962\/2025"
+  ]
+ },
+ {
+  "rua":"Estrada Antonio Calado",
+  "macro":"Pindobal",
+  "tema":"outros",
+  "n":3,
+  "autores":2,
+  "d0":"2025-04-11",
+  "d1":"2026-09-10",
+  "ids":[
+   "2546\/2026",
+   "2554\/2025",
+   "990\/2025"
   ]
  },
  {
@@ -1272,31 +1329,31 @@
   ]
  },
  {
-  "rua":"Avenida Roberto Silveira",
-  "macro":"Flamengo",
+  "rua":"Estrada Da Serrinha",
+  "macro":"Itaipuaçu",
   "tema":"outros",
   "n":3,
-  "autores":3,
-  "d0":"2025-02-14",
-  "d1":"2026-07-02",
+  "autores":1,
+  "d0":"2025-01-24",
+  "d1":"2026-11-17",
   "ids":[
-   "1888\/2026",
-   "177\/2025",
-   "434\/2026"
+   "3379\/2026",
+   "634\/2025",
+   "92\/2025"
   ]
  },
  {
-  "rua":"Avenida Roberto Silveira",
-  "macro":"Flamengo",
-  "tema":"iluminacao",
+  "rua":"Rua Belo Horizonte",
+  "macro":"Ponta Negra",
+  "tema":"asfalto",
   "n":3,
-  "autores":2,
-  "d0":"2025-10-09",
-  "d1":"2026-04-14",
+  "autores":3,
+  "d0":"2025-03-26",
+  "d1":"2025-10-15",
   "ids":[
-   "888\/2026",
-   "278\/2026",
-   "3517\/2025"
+   "3590\/2025",
+   "953\/2025",
+   "711\/2025"
   ]
  },
  {
@@ -1454,6 +1511,20 @@
   ]
  },
  {
+  "rua":"Rua 52",
+  "macro":null,
+  "tema":"iluminacao",
+  "n":3,
+  "autores":3,
+  "d0":"2026-12-08",
+  "d1":"2026-12-10",
+  "ids":[
+   "3679\/2026",
+   "3645\/2026",
+   "3653\/2026"
+  ]
+ },
+ {
   "rua":"Rua 64",
   "macro":"Araçatiba",
   "tema":"limpeza",
@@ -1496,31 +1567,17 @@
   ]
  },
  {
-  "rua":"Rua 36",
-  "macro":"Itaipuaçu",
-  "tema":"transito",
+  "rua":"Rua 105",
+  "macro":"Bambuí",
+  "tema":"asfalto",
   "n":3,
-  "autores":3,
-  "d0":"2025-07-28",
-  "d1":"2026-10-13",
+  "autores":1,
+  "d0":"2025-06-02",
+  "d1":"2026-05-28",
   "ids":[
-   "2937\/2026",
-   "2309\/2025",
-   "3199\/2025"
-  ]
- },
- {
-  "rua":"Rua 36",
-  "macro":"Itaipuaçu",
-  "tema":"limpeza",
-  "n":3,
-  "autores":3,
-  "d0":"2025-03-26",
-  "d1":"2026-02-24",
-  "ids":[
-   "2604\/2025",
-   "729\/2025",
-   "175\/2026"
+   "1445\/2026",
+   "3700\/2025",
+   "1741\/2025"
   ]
  },
  {
@@ -1538,31 +1595,31 @@
   ]
  },
  {
-  "rua":"Rua 105",
-  "macro":"Bambuí",
-  "tema":"asfalto",
+  "rua":"Rua 36",
+  "macro":"Itaipuaçu",
+  "tema":"limpeza",
   "n":3,
-  "autores":1,
-  "d0":"2025-06-02",
-  "d1":"2026-05-28",
+  "autores":3,
+  "d0":"2025-03-26",
+  "d1":"2026-02-24",
   "ids":[
-   "1445\/2026",
-   "3700\/2025",
-   "1741\/2025"
+   "2604\/2025",
+   "729\/2025",
+   "175\/2026"
   ]
  },
  {
-  "rua":"Rua 122",
-  "macro":"Cordeirinho",
-  "tema":"iluminacao",
+  "rua":"Rua 36",
+  "macro":"Itaipuaçu",
+  "tema":"transito",
   "n":3,
-  "autores":2,
-  "d0":"2025-02-21",
-  "d1":"2026-03-13",
+  "autores":3,
+  "d0":"2025-07-28",
+  "d1":"2026-10-13",
   "ids":[
-   "279\/2026",
-   "457\/2026",
-   "323\/2025"
+   "2937\/2026",
+   "2309\/2025",
+   "3199\/2025"
   ]
  },
  {
@@ -1580,6 +1637,20 @@
   ]
  },
  {
+  "rua":"Rua 122",
+  "macro":"Cordeirinho",
+  "tema":"iluminacao",
+  "n":3,
+  "autores":2,
+  "d0":"2025-02-21",
+  "d1":"2026-03-13",
+  "ids":[
+   "279\/2026",
+   "457\/2026",
+   "323\/2025"
+  ]
+ },
+ {
   "rua":"Rua 119",
   "macro":"Itaipuaçu",
   "tema":"asfalto",
@@ -1594,59 +1665,59 @@
   ]
  },
  {
-  "rua":"Estrada Da Varginha",
-  "macro":"Itapeba",
-  "tema":"asfalto",
+  "rua":"Estrada De Ponta Negra",
+  "macro":"Ponta Negra",
+  "tema":"transito",
   "n":3,
   "autores":3,
-  "d0":"2025-06-03",
-  "d1":"2025-11-05",
+  "d0":"2025-12-09",
+  "d1":"2026-09-22",
   "ids":[
-   "1783\/2025",
-   "3847\/2025",
-   "3927\/2025"
+   "2721\/2026",
+   "1155\/2026",
+   "4465\/2025"
   ]
  },
  {
-  "rua":"Estrada Antonio Calado",
-  "macro":"Pindobal",
-  "tema":"outros",
+  "rua":"Avenida Ruth Ribeiro",
+  "macro":"Jardim Interlagos",
+  "tema":"iluminacao",
   "n":3,
   "autores":2,
-  "d0":"2025-04-11",
-  "d1":"2026-09-10",
+  "d0":"2025-03-14",
+  "d1":"2026-03-04",
   "ids":[
-   "2546\/2026",
-   "2554\/2025",
-   "990\/2025"
+   "296\/2026",
+   "4229\/2025",
+   "539\/2025"
   ]
  },
  {
-  "rua":"Estrada Zilto Monteiro",
+  "rua":"Rua Do Canal",
   "macro":null,
   "tema":"outros",
   "n":3,
-  "autores":1,
-  "d0":"2025-05-07",
-  "d1":"2026-08-13",
+  "autores":2,
+  "d0":"2025-03-24",
+  "d1":"2025-05-15",
   "ids":[
-   "2220\/2026",
-   "2219\/2026",
-   "1282\/2025"
+   "1459\/2025",
+   "724\/2025",
+   "675\/2025"
   ]
  },
  {
-  "rua":"Praça De Guaratiba",
-  "macro":"Guaratiba",
-  "tema":"outros",
+  "rua":"Rua Bulgaria",
+  "macro":"Pindobal",
+  "tema":"asfalto",
   "n":3,
   "autores":2,
-  "d0":"2025-11-17",
-  "d1":"2026-12-07",
+  "d0":"2025-03-19",
+  "d1":"2026-04-09",
   "ids":[
-   "4149\/2025",
-   "4148\/2025",
-   "3628\/2026"
+   "749\/2026",
+   "832\/2026",
+   "624\/2025"
   ]
  },
  {
@@ -1661,48 +1732,6 @@
    "3200\/2026",
    "639\/2025",
    "204\/2025"
-  ]
- },
- {
-  "rua":"Rua Belo Horizonte",
-  "macro":"Ponta Negra",
-  "tema":"esgoto",
-  "n":3,
-  "autores":3,
-  "d0":"2025-04-08",
-  "d1":"2025-10-13",
-  "ids":[
-   "1409\/2025",
-   "955\/2025",
-   "3545\/2025"
-  ]
- },
- {
-  "rua":"Rua Cento E Um",
-  "macro":"Cordeirinho",
-  "tema":"iluminacao",
-  "n":3,
-  "autores":3,
-  "d0":"2025-06-11",
-  "d1":"2026-08-25",
-  "ids":[
-   "398\/2026",
-   "2380\/2026",
-   "1893\/2025"
-  ]
- },
- {
-  "rua":"Rua Cananeia",
-  "macro":"São José do Imbassaí",
-  "tema":"iluminacao",
-  "n":3,
-  "autores":2,
-  "d0":"2025-05-14",
-  "d1":"2026-08-12",
-  "ids":[
-   "2190\/2026",
-   "1406\/2025",
-   "3976\/2025"
   ]
  },
  {
@@ -1734,17 +1763,45 @@
   ]
  },
  {
-  "rua":"Rua Bulgaria",
+  "rua":"Rua Cecilia Goncalves Mataruna",
+  "macro":"Caxito",
+  "tema":"iluminacao",
+  "n":3,
+  "autores":3,
+  "d0":"2026-03-16",
+  "d1":"2026-09-08",
+  "ids":[
+   "482\/2026",
+   "2105\/2026",
+   "2511\/2026"
+  ]
+ },
+ {
+  "rua":"Rua Cananeia",
+  "macro":"São José do Imbassaí",
+  "tema":"iluminacao",
+  "n":3,
+  "autores":2,
+  "d0":"2025-05-14",
+  "d1":"2026-08-12",
+  "ids":[
+   "2190\/2026",
+   "1406\/2025",
+   "3976\/2025"
+  ]
+ },
+ {
+  "rua":"Rua Lindoia",
   "macro":"Pindobal",
   "tema":"asfalto",
   "n":3,
-  "autores":2,
-  "d0":"2025-03-19",
+  "autores":3,
+  "d0":"2025-09-02",
   "d1":"2026-04-09",
   "ids":[
-   "749\/2026",
-   "832\/2026",
-   "624\/2025"
+   "570\/2026",
+   "2797\/2025",
+   "834\/2026"
   ]
  },
  {
@@ -1776,20 +1833,6 @@
   ]
  },
  {
-  "rua":"Rua Governador Leonel Brizola",
-  "macro":"Itaipuaçu",
-  "tema":"asfalto",
-  "n":3,
-  "autores":1,
-  "d0":"2026-02-23",
-  "d1":"2026-11-03",
-  "ids":[
-   "3180\/2026",
-   "1435\/2026",
-   "159\/2026"
-  ]
- },
- {
   "rua":"Rua Ivan Dias Pereira",
   "macro":"Itaipuaçu",
   "tema":"asfalto",
@@ -1804,31 +1847,17 @@
   ]
  },
  {
-  "rua":"Rua Dos Cajueiros",
-  "macro":"Cajueiros",
-  "tema":"iluminacao",
+  "rua":"Rua Governador Leonel Brizola",
+  "macro":"Itaipuaçu",
+  "tema":"asfalto",
   "n":3,
   "autores":1,
-  "d0":"2025-03-26",
-  "d1":"2026-06-01",
+  "d0":"2026-02-23",
+  "d1":"2026-11-03",
   "ids":[
-   "1467\/2026",
-   "3760\/2025",
-   "726\/2025"
-  ]
- },
- {
-  "rua":"Rua Do Canal",
-  "macro":null,
-  "tema":"outros",
-  "n":3,
-  "autores":2,
-  "d0":"2025-03-24",
-  "d1":"2025-05-15",
-  "ids":[
-   "1459\/2025",
-   "724\/2025",
-   "675\/2025"
+   "3180\/2026",
+   "1435\/2026",
+   "159\/2026"
   ]
  },
  {
@@ -1846,31 +1875,45 @@
   ]
  },
  {
-  "rua":"Rua Belo Horizonte",
-  "macro":"Ponta Negra",
-  "tema":"asfalto",
+  "rua":"Rua Dos Cajueiros",
+  "macro":"Cajueiros",
+  "tema":"iluminacao",
   "n":3,
-  "autores":3,
+  "autores":1,
   "d0":"2025-03-26",
-  "d1":"2025-10-15",
+  "d1":"2026-06-01",
   "ids":[
-   "3590\/2025",
-   "953\/2025",
-   "711\/2025"
+   "1467\/2026",
+   "3760\/2025",
+   "726\/2025"
   ]
  },
  {
-  "rua":"Rua Cecilia Goncalves Mataruna",
-  "macro":"Caxito",
+  "rua":"Rua Belo Horizonte",
+  "macro":"Ponta Negra",
+  "tema":"esgoto",
+  "n":3,
+  "autores":3,
+  "d0":"2025-04-08",
+  "d1":"2025-10-13",
+  "ids":[
+   "1409\/2025",
+   "955\/2025",
+   "3545\/2025"
+  ]
+ },
+ {
+  "rua":"Rua Cento E Um",
+  "macro":"Cordeirinho",
   "tema":"iluminacao",
   "n":3,
   "autores":3,
-  "d0":"2026-03-16",
-  "d1":"2026-09-08",
+  "d0":"2025-06-11",
+  "d1":"2026-08-25",
   "ids":[
-   "482\/2026",
-   "2105\/2026",
-   "2511\/2026"
+   "398\/2026",
+   "2380\/2026",
+   "1893\/2025"
   ]
  },
  {
@@ -1888,17 +1931,17 @@
   ]
  },
  {
-  "rua":"Rua Mario Pedro Da Silva",
-  "macro":"Flamengo",
-  "tema":"drenagem",
+  "rua":"Rua Nossa Senhora De Fatima",
+  "macro":"São Bento da Lagoa",
+  "tema":"transito",
   "n":3,
   "autores":2,
-  "d0":"2026-05-19",
-  "d1":"2026-11-05",
+  "d0":"2025-04-14",
+  "d1":"2026-03-13",
   "ids":[
-   "3211\/2026",
-   "3012\/2026",
-   "1342\/2026"
+   "1033\/2025",
+   "439\/2026",
+   "3164\/2025"
   ]
  },
  {
@@ -1930,31 +1973,17 @@
   ]
  },
  {
-  "rua":"Rua Lindoia",
-  "macro":"Pindobal",
-  "tema":"asfalto",
+  "rua":"Rua Mario Pedro Da Silva",
+  "macro":"Flamengo",
+  "tema":"drenagem",
   "n":3,
-  "autores":3,
-  "d0":"2025-09-02",
-  "d1":"2026-04-09",
+  "autores":2,
+  "d0":"2026-05-19",
+  "d1":"2026-11-05",
   "ids":[
-   "570\/2026",
-   "2797\/2025",
-   "834\/2026"
-  ]
- },
- {
-  "rua":"Rua Luiz Fernando Dos Santos Caetano",
-  "macro":null,
-  "tema":"outros",
-  "n":3,
-  "autores":1,
-  "d0":"2025-03-28",
-  "d1":"2025-08-25",
-  "ids":[
-   "2644\/2025",
-   "1194\/2025",
-   "766\/2025"
+   "3211\/2026",
+   "3012\/2026",
+   "1342\/2026"
   ]
  },
  {
@@ -1969,6 +1998,20 @@
    "562\/2025",
    "354\/2025",
    "4360\/2025"
+  ]
+ },
+ {
+  "rua":"Rua Luiz Fernando Dos Santos Caetano",
+  "macro":null,
+  "tema":"outros",
+  "n":3,
+  "autores":1,
+  "d0":"2025-03-28",
+  "d1":"2025-08-25",
+  "ids":[
+   "2644\/2025",
+   "1194\/2025",
+   "766\/2025"
   ]
  },
  {
@@ -2000,20 +2043,6 @@
   ]
  },
  {
-  "rua":"Rua Nossa Senhora Do Carmo",
-  "macro":"Itaipuaçu",
-  "tema":"asfalto",
-  "n":3,
-  "autores":3,
-  "d0":"2025-04-16",
-  "d1":"2026-09-30",
-  "ids":[
-   "1059\/2025",
-   "2784\/2026",
-   "3995\/2025"
-  ]
- },
- {
   "rua":"Rua Oiapoque",
   "macro":"São José do Imbassaí",
   "tema":"limpeza",
@@ -2028,17 +2057,31 @@
   ]
  },
  {
-  "rua":"Rua Nossa Senhora De Fatima",
-  "macro":"São Bento da Lagoa",
-  "tema":"transito",
+  "rua":"Rua Otavio Jansen Pereira",
+  "macro":"Itaipuaçu",
+  "tema":"asfalto",
   "n":3,
-  "autores":2,
-  "d0":"2025-04-14",
-  "d1":"2026-03-13",
+  "autores":3,
+  "d0":"2025-09-10",
+  "d1":"2026-12-10",
   "ids":[
-   "1033\/2025",
-   "439\/2026",
-   "3164\/2025"
+   "2977\/2025",
+   "2632\/2026",
+   "3720\/2026"
+  ]
+ },
+ {
+  "rua":"Rua Nossa Senhora Do Carmo",
+  "macro":"Itaipuaçu",
+  "tema":"asfalto",
+  "n":3,
+  "autores":3,
+  "d0":"2025-04-16",
+  "d1":"2026-09-30",
+  "ids":[
+   "1059\/2025",
+   "2784\/2026",
+   "3995\/2025"
   ]
  },
  {
