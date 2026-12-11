@@ -280,7 +280,7 @@ def pagina_lista(D, vs):
 
 def sitemap(D, vs):
     dia = D['meta']['atualizado']
-    urls = [('/', '1.0', 'daily'), ('/vereadores/', '0.9', 'daily')] + [(f'/vereador/{v["slug"]}/', '0.8', 'daily') for v in vs] + [('/terreno/', '0.6', 'weekly')]
+    urls = [('/', '1.0', 'daily'), ('/vereadores/', '0.9', 'daily')] + [(f'/{p}/', '0.9', 'daily') for p in SECOES] + [(f'/vereador/{v["slug"]}/', '0.8', 'daily') for v in vs] + [('/terreno/', '0.6', 'weekly')]
     corpo = ''.join(f'  <url>\n    <loc>{URL}{u}</loc>\n    <lastmod>{dia}</lastmod>\n    <changefreq>{c}</changefreq>\n    <priority>{p}</priority>\n  </url>\n' for u, p, c in urls)
     (SITE / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{corpo}</urlset>\n', encoding='utf-8')
 
@@ -307,8 +307,73 @@ def main():
             d.rmdir()
     (SITE / 'vereadores').mkdir(exist_ok=True)
     (SITE / 'vereadores' / 'index.html').write_text(pagina_lista(D, vs), encoding='utf-8')
+    gerar_secoes()
     sitemap(D, vs)
-    print(f'PAGINAS: {len(vs)} vereadores + lista + sitemap ({len(vs) + 3} URLs); imagens de prévia: {imgs or "puladas (sem Pillow)"}')
+    print(f'PAGINAS: {len(vs)} vereadores + lista + sitemap ({len(vs) + 3 + len(SECOES)} URLs); imagens de prévia: {imgs or "puladas (sem Pillow)"}')
+
+
+
+# ---------------------------------------------------------------------------
+# Páginas de seção: cópias da home que mostram só as próprias seções.
+# A home (site/index.html) continua sendo a fonte única; aqui só se esconde o resto,
+# então o JavaScript da home roda igual em todas (nenhum elemento é removido).
+# ---------------------------------------------------------------------------
+SECOES = {
+    'prefeitura': dict(ids=['prefeitura', 'empresas', 'natal'], nome='Prefeitura',
+                       titulo='Prefeitura de Maricá: para onde vai o dinheiro e quem mais recebe | Lupa Maricá',
+                       desc='Pagamentos da Prefeitura de Maricá por área e secretaria, as empresas que mais recebem e quanto custou o Natal Brasilidade. Dados oficiais com fonte em cada número.'),
+    'obras': dict(ids=['obras'], nome='Obras',
+                  titulo='Obras de Maricá: mapa das obras e obras paralisadas | Lupa Maricá',
+                  desc='Mapa das obras públicas de Maricá, com as obras paralisadas, o motivo informado e a fonte oficial da Prefeitura. Veja também Maricá em 3D.'),
+    'promessas': dict(ids=['promessas'], nome='Promessas',
+                      titulo='Promessas do prefeito de Maricá: o que saiu do papel | Lupa Maricá',
+                      desc='As promessas do prefeito de Maricá, uma a uma, com a situação de cada uma e a fonte oficial.'),
+    'camara': dict(ids=['rankings', 'meu-ranking', 'tempo', 'problemas'], nome='Câmara',
+                   titulo='Câmara de Maricá: rankings dos vereadores e problemas nos bairros | Lupa Maricá',
+                   desc='Rankings dos vereadores de Maricá por presença, indicações, leis e requerimentos, o seu próprio ranking, os pedidos ao longo do tempo e os problemas que não somem nos bairros.'),
+}
+SEMPRE = ['explore', 'metodo']   # aparecem também nas páginas de seção
+
+
+def dono(sec_id):
+    for p, c in SECOES.items():
+        if sec_id in c['ids']:
+            return f'/{p}/'
+    return '/'
+
+
+def gerar_secoes():
+    src = (SITE / 'index.html').read_text(encoding='utf-8')
+    src = re.sub(r'<style id="so-home">.*?</style>', '', src, flags=re.S)
+    src = re.sub(r'<script type="application/ld\+json">.*?</script>', '', src, flags=re.S)
+    todos_ids = re.findall(r'<section id="([^"]+)"', src)
+    for p, c in SECOES.items():
+        h = src
+        visiveis = set(c['ids']) | set(SEMPRE)
+        url = f'{URL}/{p}/'
+
+        def ancora(m):
+            alvo = m.group(1)
+            if alvo == 'principal':
+                return f'href="/{p}/#principal"'
+            return f'href="{f"/{p}/" if alvo in visiveis else dono(alvo)}#{alvo}"'
+        h = re.sub(r'href="#([\w-]+)"', ancora, h)
+        h = h.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="/">', 1)
+        h = re.sub(r'<title>.*?</title>', f'<title>{e(c["titulo"])}</title>', h, count=1, flags=re.S)
+        h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + e(c['desc']), h, count=1)
+        h = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + url, h, count=1)
+        h = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, h, count=1)
+        h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + e(c['titulo']), h, count=1)
+        h = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + e(c['desc']), h, count=1)
+        esconder = ','.join(f'#{i}' for i in todos_ids if i not in visiveis)
+        estilo = (f'<style id="so-secao">main>.hero,#stats{{display:none}}{esconder}{{display:none}}'
+                  '.crumb-sec{padding:18px 0 0;font-size:14px}.crumb-sec a{color:inherit}</style>')
+        h = h.replace('</head>', estilo + '</head>', 1)
+        h = h.replace('<main id="principal">', f'<main id="principal"><div class="wrap crumb-sec"><a href="/">Início</a> › {e(c["nome"])}</div>', 1)
+        h = h.replace('<body', f'<body data-pagina="{p}"', 1)
+        (SITE / p).mkdir(exist_ok=True)
+        (SITE / p / 'index.html').write_text(h, encoding='utf-8')
+    print(f'SECOES: {", ".join("/" + p + "/" for p in SECOES)}')
 
 
 if __name__ == '__main__':

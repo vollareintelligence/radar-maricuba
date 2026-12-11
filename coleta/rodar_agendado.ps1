@@ -37,7 +37,7 @@ if ($node) {
   if ($LASTEXITCODE -ne 0) { Log 'FALHA: terreno 3D (versao anterior mantida)'; git checkout -q -- site/terreno 2>&1 | Out-Null }
 } else { Log 'terreno 3D: node nao encontrado, pulado' }
 
-git add dados site/dados.js site/terreno/places/marica-rj/story.json site/sitemap.xml site/vereador site/vereadores
+git add dados site/dados.js site/terreno/places/marica-rj/story.json site/sitemap.xml site/vereador site/vereadores site/prefeitura site/obras site/promessas site/camara
 git diff --cached --quiet
 if ($LASTEXITCODE -eq 0) { Log 'sem mudancas; nada a publicar'; exit 0 }
 
