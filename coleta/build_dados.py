@@ -120,3 +120,8 @@ if STATUS_AUTO and STATUS_AUTO.get('verificadoData') and (S / 'sitemap.xml').exi
 print('vereadores', len(out), 'com foto', sum(1 for r in out if r['foto']), '| dados.js', len(js) // 1024, 'KB')
 print('sem foto:', [r['nome'] for r in out if not r['foto']])
 print('em exercício:', sum(r['emExercicio'] for r in out), '| meta', meta)
+
+# páginas estáticas (uma por vereador) e sitemap completo
+import importlib.util as _iu  # noqa: E402  (roda com python -I: carrega pelo caminho do arquivo)
+_spec = _iu.spec_from_file_location('gerar_paginas', Path(__file__).resolve().parent / 'gerar_paginas.py')
+_gp = _iu.module_from_spec(_spec); _spec.loader.exec_module(_gp); _gp.main()

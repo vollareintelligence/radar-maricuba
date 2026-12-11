@@ -85,6 +85,17 @@ for _m in PL.get('meses', []):
 N = D.get('natal') or {}
 ok(len(N.get('contratos', [])) == 2 and all(c.get('fonte', '').startswith('https://') and c.get('valor', 0) > 1e6 and c.get('processo') for c in N.get('contratos', [])), 'natal: contratos sem fonte, processo ou valor')
 ok(N.get('pagamentos', {}).get('2025', {}).get('pago', 0) > 1e6 and N.get('pagamentos', {}).get('2026', {}).get('pago', 0) > 1e6 and N['pagamentos'].get('fonte', '').startswith('https://'), 'natal: pagamentos ausentes')
+# páginas por vereador (gerar_paginas.py)
+_pv = sorted((S / 'vereador').glob('*/index.html')) if (S / 'vereador').exists() else []
+ok(len(_pv) == len(V), f'páginas de vereador: {len(_pv)} para {len(V)} vereadores')
+for _f in _pv:
+    _t = _f.read_text(encoding='utf-8')
+    ok(not any(x in _t for x in ('None', 'NaN', 'undefined', '{v[')), f'valor vazio na página {_f.parent.name}')
+    ok('rel="canonical"' in _t and 'og:image' in _t, f'meta de compartilhamento faltando em {_f.parent.name}')
+_sm = (S / 'sitemap.xml').read_text(encoding='utf-8')
+ok(_sm.count('<loc>') >= len(V) + 2, 'sitemap sem as páginas dos vereadores')
+
+
 def tem_nan(x):
     if isinstance(x, float): return math.isnan(x) or math.isinf(x)
     if isinstance(x, dict): return any(tem_nan(i) for i in x.values())
