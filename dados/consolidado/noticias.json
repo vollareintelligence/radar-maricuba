@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-10T08:56:46Z",
+ "coletadoEm": "2026-12-11T03:42:59Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 50,
+ "total": 48,
  "itens": [
   {
    "id": "160fe05e11",
@@ -127,30 +127,6 @@
    ]
   },
   {
-   "id": "f9c19f0bd1",
-   "titulo": "Maricá: Hotel N13, projeto de Niemeyer, deve iniciar obras em 2026 - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWmd4d3JSdDNzcVUtNnpWU3FtNUlPT3RZQlItT1FUZlh4Rm9vZzJBSVdDMVdCVzVveHNLaW9PN3o2VjJtWlg4cUUxVU92Q0Fya182NkxjQzR3WTdQXzhlWUhSWmZuMkZtRWc1VGY2eUpIdjg1RzVFeXl4R05Ud043Z01BbkxHSTFjaGdHcUpTYnl0R3VleFh0YlZQbmUwNjhuaXcyMGFuWm1IckRaLTFxQ2s0VTgtenNQOVVCb1JJM2xJVVdsWlQxcEl3?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/quaqua-afirma-que-obras-do-hotel-n13-projetado-por-oscar-niemeyer-comecam-ainda-em-2026/",
-   "data": "2026-08-06",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "hoteis"
-   ]
-  },
-  {
-   "id": "9e918058d0",
-   "titulo": "“Veja e creia”: Quaquá mostra obras do MARAEY e anuncia novas contratações - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzRjazVjV3JzeUg0eUVxTGtTY0x5TExaZkhuYU96ZUMyVmRYc1BaZFRES3NMaFBFQnJHQkk3T0wtTnRHdUxoSjBpMlE0dzBFT2ZQZ2U0NEFTN3h1VmREOEZHOTVTZGs1SURjQ1l2NmxfNURfNzdUdkhveEdPQ2hLb2w1T0MwSWpza291bjhQRV9ROVc1ZUNybHcyS2hueHJMOE9VdExPaWl5U2w2MjNzaV8zUTQ?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/veja-e-creia-quaqua-mostra-obras-do-maraey-e-anuncia-novas-contratacoes/",
-   "data": "2026-08-03",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "hoteis"
-   ]
-  },
-  {
    "id": "7df1a12f20",
    "titulo": "VLT de Maricá avança com Licença Prévia para projeto da CODEMAR - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVRKU3V1aW55T29OZnFvUHRSNlJnMDlfcGt0MUZDSTIycDdjZmhqR1B4Qll5QXJBdkliVE1OVjEyVXRQVzU3YVU3WlpuZTUzTngxQ3E3UTZaUTF2cHRKbGo5QU0yenVFQVBjNjBFSWdKUE1LS0s3LUVqaE1mc3I3Y19LVXp5OWhaZ2RwcA?oc=5",
@@ -220,18 +196,6 @@
    "dominioVeiculo": "https://aeroin.net",
    "temas": [
     "aeroporto"
-   ]
-  },
-  {
-   "id": "3895d2ee9e",
-   "titulo": "Asfalto da rua Marquês de Maricá, no bairro Flores, recebe manutenção - Portal do Marcos Santos",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONllhdEFJNkd6dVhqU25VWlZLbGN3V2V3YXVIcXY5WjY4MElfWFJLM2lrSExWRmgwa0w3anU3WDNrNjIzMXd0cE9BRWNBUjk3TU1LSlNSZVdJYmVOdGJydmZWeWRDR0JHS0s2b0k5QTMwVHpSU2trLVhqbUpJeDhlTUhHZXI4YnUzM3g1N2dZNWR5b21vd0hnLXV0cDc1aTkxZGc0b3VBYmZoRWZyQ2k4YnN1aU51TXpx?oc=5",
-   "linkOriginal": "https://www.portalmarcossantos.com.br/2026/03/25/asfalto-da-rua-marques-de-marica-no-bairro-flores-recebe-manutencao/",
-   "data": "2026-03-25",
-   "veiculo": "Portal do Marcos Santos",
-   "dominioVeiculo": "https://www.portalmarcossantos.com.br",
-   "temas": [
-    "asfalto"
    ]
   },
   {
@@ -379,6 +343,18 @@
    ]
   },
   {
+   "id": "7cbf03f921",
+   "titulo": "Maricá avança em projeto para instalação de base de lançamentos espaciais nas Ilhas Maricás - Prensa de Babel",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTXpaNmthbXRtemN1MnkwUTBYUTNnZHRTOHNWQTFVZzg0S19EYlFNTW8zR0h3LVo4c2FISGxzcFMzSXE0a3lIZzVOb09iTy14MXdJSUdaMTAyX0p6QUV1UHhBZWlzTVIzOEw0Q1R6TDRiMUdaU3RKT3NoTkFKMjZpeUZJYw?oc=5",
+   "linkOriginal": "https://prensadebabel.com.br/marica-base-lancamentos-espaciais-ilhas-maricas/",
+   "data": "2025-08-22",
+   "veiculo": "Prensa de Babel",
+   "dominioVeiculo": "https://prensadebabel.com.br",
+   "temas": [
+    "foguetes"
+   ]
+  },
+  {
    "id": "2eaa5f9b84",
    "titulo": "Maricá investe no futuro: projeto de base de lançamento de satélites ganha força na cidade - ErreJota Notícias",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa3NYMTVVWTZQcHZHRVFPVllkNnFQT0QxaFpNUlozNy1sb1VMQVJ3NVF6U2VMSTNEN1pIZXZKalY5S0x0NHQzNWZUUmdwMkZNUU5Sakc2M0E2SWxvNEN4ZUlnUEt4Rk1LN1FxbXdoZlA0c0VkNDVEVXlkdVdPWmZ6c1pEdWw4eURxQnphZEktVFlJb2JfeVFkWkgtdG93cVRKTGFpTThZR3hpYTEwX0YtWExWLUJMdlZPRFV1VmVfdw?oc=5",
@@ -439,13 +415,13 @@
    ]
   },
   {
-   "id": "6ee57c658e",
-   "titulo": "Com obras terminando, Aeroporto de Maricá-RJ abre licitação para concessão de uso de novos hangares - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlYtX0JlYldRSVZ6MmN5eGJUM29fQjhYVU40ZTdLMVhuMndpVklmTU5VRWQ0UGpjSW1Eakkya0RTTmk2MGhRN3hJem9CTGtHbjlZQ0JvSXV4dEZLUElkLXN0Nk5EOGxoRE9rdlVMSW5JLTR4dmtWUkpoMjBia19XYThYaE0yQllHVDMxWGRGVUhzMGQwVlgxQ3c2N3FTWVFWWUc4YTZ3eDBvNWhfX1RpbzVSdExxWmg1UlHSAboBQVVfeXFMT2ZWLV9CZWJXUUlWejJjeXhiVDNvX0I4WFVONGU3SzFYbjJ3aVZJZk1OVUVkNFBqY0ltRGpJMmtEU05pNjBoUTd4SXpvQkxrR245WUNCb0l1eHRGS1BJZC1zdDZORDhsaERPa3ZVTEluSS00eHZrVlJKaDIwYmtfV2E4WGhNMkJZR1QzMVhkRlVIczBkMFZYMUN3NjdxU1lRVllHOGE2d3gwbzVoX19UaW81UnRMcVpoNVJR?oc=5",
-   "linkOriginal": "https://aeroin.net/com-obras-terminando-aeroporto-de-marica-rj-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
+   "id": "1e23db2ae8",
+   "titulo": "Aeroporto de Maricá abre licitação para concessão de uso de novos hangares - Aeroflap",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1M1U0hqc2xybEpiTHVLODVETmdINWtrVzJ2eGhBbHJoWGZfbDdubjFLVi14Z0x1aGRISm8zdXdJMW1lOUdyenIxSmVteVNVeFJUMnotaGktZnU3XzhvZ202QzUyZWduMU9iTzd2T0F5R2hjbGt2Z2VsX05LRmZCNTgtNGpWZnpSZnN6LU1FQ2xBQjZlcVVzcVBtYzFnZTJpSHdZVS1R?oc=5",
+   "linkOriginal": "https://www.aeroflap.com.br/aeroporto-de-marica-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
    "data": "2025-06-20",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
+   "veiculo": "Aeroflap",
+   "dominioVeiculo": "https://www.aeroflap.com.br",
    "temas": [
     "aeroporto"
    ]

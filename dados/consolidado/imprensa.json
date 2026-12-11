@@ -270,6 +270,30 @@
    "link": "https://www.marica.rj.gov.br/noticia/marica-intensifica-obras-de-pavimentacao-e-drenagem-no-jardim-atlantico-leste-em-itaipuacu/",
    "linkOriginal": true,
    "auto": true
+  },
+  {
+   "id": "bcaf25fd50",
+   "titulo": "Audiência Pública para a Concessão do Aeroporto de Maricá (SBMI)",
+   "veiculo": "Câmara Municipal de Maricá",
+   "data": "2026-06-16",
+   "temas": [
+    "aeroporto"
+   ],
+   "link": "https://marica.rj.leg.br/noticia/audiencia-publica-para-a-concessao-do-aeroporto-de-marica-sbmi",
+   "linkOriginal": true,
+   "auto": true
+  },
+  {
+   "id": "72c7446c4b",
+   "titulo": "Audiência Pública para a Concessão do Aeroporto de Maricá (SBMI) - NOVA DATA",
+   "veiculo": "Câmara Municipal de Maricá",
+   "data": "2026-06-22",
+   "temas": [
+    "aeroporto"
+   ],
+   "link": "https://marica.rj.leg.br/noticia/audiencia-publica-para-a-concessao-do-aeroporto-de-marica-sbmi-nova-data",
+   "linkOriginal": true,
+   "auto": true
   }
  ]
 }
