@@ -1,0 +1,3 @@
+Fontes do site convertidas de .woff2 para .ttf para gerar as imagens de prévia (coleta/gerar_paginas.py).
+Anton (Vernon Adams) e Atkinson Hyperlegible (Braille Institute): ambas sob SIL Open Font License 1.1,
+que permite uso e redistribuição. https://openfontlicense.org

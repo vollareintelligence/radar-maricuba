@@ -92,6 +92,11 @@ for _f in _pv:
     _t = _f.read_text(encoding='utf-8')
     ok(not any(x in _t for x in ('None', 'NaN', 'undefined', '{v[')), f'valor vazio na página {_f.parent.name}')
     ok('rel="canonical"' in _t and 'og:image' in _t, f'meta de compartilhamento faltando em {_f.parent.name}')
+try:
+    import PIL  # noqa: F401  (na publicação o Pillow existe: as imagens de prévia são obrigatórias)
+    ok(len(list((S / 'og').glob('*.jpg'))) >= len(V), 'imagens de prévia (site/og) faltando')
+except ImportError:
+    pass
 _sm = (S / 'sitemap.xml').read_text(encoding='utf-8')
 ok(_sm.count('<loc>') >= len(V) + 2, 'sitemap sem as páginas dos vereadores')
 

@@ -5,3 +5,6 @@ __pycache__/
 dados/brutos/prefeitura/folha.csv
 
 logs/
+
+# imagens de prévia: geradas na publicação (GitHub Pages)
+site/og/
