@@ -103,11 +103,18 @@ meta = dict(
 )
 out.sort(key=lambda r: r['nome'])
 (S).mkdir(exist_ok=True)
+# data da última consulta das despesas (a coleta automática atualiza todo dia; antes era fixo em 14/11)
+try:
+    _dc = pd.read_csv(ROOT / 'dados' / 'brutos' / 'prefeitura' / 'despesas_por_orgao.csv', usecols=['data_consulta'])['data_consulta']
+    DESP_ATE = pd.to_datetime(_dc).max().date()
+except Exception:
+    DESP_ATE = __import__('datetime').date(2026, 11, 14)
+meta['despesasAte'] = DESP_ATE.strftime('%d/%m/%Y')
 gastometro = dict(
     subsidio=16503.19, cadeiras=21, inicio='2025-01-01',
     fonteSubsidio='https://cmmarica.eloweb.net/portaltransparencia/1/servidores',
     populacao=197277, fontePopulacao='https://www.ibge.gov.br/cidades-e-estados/rj/marica.html',
-    dataBase='2026-11-14', diasAno2026=318,
+    dataBase=DESP_ATE.isoformat(), diasAno2026=DESP_ATE.timetuple().tm_yday,
 )
 js = 'window.DADOS=' + json.dumps(dict(meta=meta, vereadores=out, mensal=mensal, problemas=problemas, prefeitura=PREF, gastometro=gastometro, problemasMapa=PMAPA, secretarias=SECR, natal=NATAL, promessas=PROM, placar=PLACAR), ensure_ascii=False, separators=(',', ':')) + ';'
 (S / 'dados.js').write_text(js, encoding='utf-8')

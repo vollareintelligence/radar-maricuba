@@ -827,7 +827,7 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
     </div>
     <aside class="hero-panel" aria-label="Destaque financeiro oficial">
       <p class="hp-tag">Dinheiro público em Maricá</p>
-      <div class="bignum" id="bignum" hidden><b id="heroBig"></b><span>pagos pela Prefeitura em 2025 e 2026 (até 14/11)</span></div>
+      <div class="bignum" id="bignum" hidden><b id="heroBig"></b><span id="heroAte">pagos pela Prefeitura em 2025 e 2026</span></div>
       <p class="hp-rule">A Lupa Maricá mostra fatos e não faz acusação. A mesma régua vale para todos.</p>
       <div class="stamp" id="stamp"></div>
     </aside>
@@ -1329,7 +1329,7 @@ let pAno=2026;
 function drawPref(){
   if(!PF){return}
   const dd=PF.despesas[pAno],T=dd.total;
-  $('#pAno').innerHTML=[2025,2026].map(a=>`<button data-pa="${a}" aria-pressed="${a===pAno}">${a}${a===2026?' (até 14/11)':''}</button>`).join('');
+  $('#pAno').innerHTML=[2025,2026].map(a=>`<button data-pa="${a}" aria-pressed="${a===pAno}">${a}${a===2026?' (até '+M.despesasAte.slice(0,5)+')':''}</button>`).join('');
   $('#pTot').innerHTML=[['Pago',T.pago],['Liquidado',T.liquidado],['Empenhado',T.empenhado]].map(([l,v])=>`<div class="stat"><b>${brl(v)}</b><span>${l} em ${pAno}</span></div>`).join('');
   $('#pInst').innerHTML=hbars(dd.instituicoes,'pago',i=>i.nome)+`<details style="margin-top:10px"><summary>Ver como tabela</summary>${tbl([['Órgão'],['Empenhado',1],['Pago',1]],dd.instituicoes.map(i=>[esc(i.nome),brl(i.empenhado),brl(i.pago)]))}</details>`;
   $('#pElem').innerHTML=hbars(dd.elementos,'pago',i=>i.nome)+`<details style="margin-top:10px"><summary>Ver como tabela</summary>${tbl([['Tipo de gasto'],['Empenhado',1],['Pago',1]],dd.elementos.map(i=>[esc(i.nome),brl(i.empenhado),brl(i.pago)]))}</details>`;
@@ -1439,7 +1439,7 @@ function drawEmp(){
   const rows=E.empresas.map((e,i)=>({e,i})).filter(({e})=>!q||(e.nome+' '+e.cnpj).toLowerCase().replace(/[.\/-]/g,'').includes(q));
   const mx=Math.max(...E.empresas.map(e=>e.pago));
   $('#eLista').innerHTML=rows.slice(0,q?100:25).map(({e,i})=>`<details class="emp"><summary><span class="rk">${i+1}</span> <b>${esc(e.nome)}</b> <span class="note">· R$ ${fmt(e.pago,1)} mi pagos${e.nContratos?'':' · sem contrato na lista'}${e.sancoes.length?' · consta sanção':''}</span><span class="track" style="display:block;margin-top:6px"><span class="seg-one" style="display:block;width:${Math.max(0.5,e.pago/mx*100)}%;height:100%"></span></span></summary>
-   <p class="note" style="margin:8px 0">CNPJ ${esc(e.cnpj)} · Pago em 2025: R$ ${fmt(e.pago25,1)} mi · Pago em 2026 (até 14/11): R$ ${fmt(e.pago26,1)} mi · ${e.nContratos} contrato(s) na lista${e.nContratos?', somando R$ '+fmt(e.contratado,1)+' mi de valor publicado':''}.</p>
+   <p class="note" style="margin:8px 0">CNPJ ${esc(e.cnpj)} · Pago em 2025: R$ ${fmt(e.pago25,1)} mi · Pago em 2026 (até ${M.despesasAte.slice(0,5)}): R$ ${fmt(e.pago26,1)} mi · ${e.nContratos} contrato(s) na lista${e.nContratos?', somando R$ '+fmt(e.contratado,1)+' mi de valor publicado':''}.</p>
    ${e.tipos.length?`<p class="note" style="margin:4px 0">Tipos (classificação da Lupa Maricá pelo texto do objeto): ${e.tipos.map(esc).join(', ')}</p>`:''}
    ${e.contratos.length?tbl([['Contrato'],['Objeto'],['Vigência'],['Valor',1]],e.contratos.map(c=>[`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.id)}</a>`,esc(c.obj)+(c.obj.length>=240?'…':''),esc(c.ini)+' a '+esc(c.fim),'R$ '+fmt(c.v,2)+' mi'])):''}
    ${e.nContratos>6?`<p class="note">Mostrando os 6 maiores de ${e.nContratos}.</p>`:''}
@@ -1449,7 +1449,7 @@ function drawEmp(){
 }
 $('#buscaEmp').addEventListener('input',drawEmp);
 
-try{const a=PF.despesas[2025].total.pago,b=PF.despesas[2026].total.pago;$('#heroBig').textContent='R$ '+fmt((a+b)/1000,1)+' bi';$('#bignum').hidden=false}catch(e){}
+try{const a=PF.despesas[2025].total.pago,b=PF.despesas[2026].total.pago;$('#heroBig').textContent='R$ '+fmt((a+b)/1000,1)+' bi';$('#heroAte').textContent='pagos pela Prefeitura em 2025 e 2026 (até '+M.despesasAte.slice(0,5)+')';$('#bignum').hidden=false}catch(e){}
 
 
 /* ===== Gastômetro ===== */
