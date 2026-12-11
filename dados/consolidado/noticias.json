@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-11T10:28:41Z",
+ "coletadoEm": "2026-12-11T12:24:25Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
@@ -235,6 +235,18 @@
    ]
   },
   {
+   "id": "e427044c64",
+   "titulo": "Maricá anuncia projeto do hotel N13 – Niemeyer 13 na orla da Barra de Maricá - Mercado e Eventos",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXdZbFdOSDV2UmJ4aUE4Mm8tR2NHTmZFRmltN2ZLT1ZpcktwSk9hcjNDb2JvWm9tV3NSTmZ6V2s3Y2xRN05oMGNaOXdsUEVzakREUU9DbFZGdzdVYUptY1ItRXpTZlJOZ19QMVJuMWZqZTk0R2h6MnpJTjRqYnFSWTF6dUpFZmdneWJLYVNROEQ4MzFYZkY1bDE0ZkFJaUNTSXlKRS1CVVRSYk9ac2ExcjdERE5ScGRfN3BSTDZ6NA?oc=5",
+   "linkOriginal": "https://www.mercadoeeventos.com.br/hotelaria-2/marica-anuncia-projeto-do-hotel-n13-niemeyer-13-na-orla-da-barra-de-marica/",
+   "data": "2026-02-04",
+   "veiculo": "Mercado e Eventos",
+   "dominioVeiculo": "https://www.mercadoeeventos.com.br",
+   "temas": [
+    "hoteis"
+   ]
+  },
+  {
    "id": "2b01a48886",
    "titulo": "Maricá apresenta em Cannes projeto de hotel inspirado no legado de Oscar Niemeyer - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3VtM0hQbHBrc2tpSUVxY3BOdVc3dnZCQ3JIUGdCYVhnMDgwalVMWkUxNWlJQkZyTXlnR2lMcEMydC1IOWgyYUR1eUxxdmVRSDREOHI1QW82UXJJZmNUOVZLYWZIUG8zbW8xQU11dFFXaEFzT1ZzalZhdWJka0hPdGxId2o3eXhyb0l3bGhtU1lNTlNxUC1sSG4zVm83bVQ3dVRpdUM4ZG5JSEwtQU12ZWtaM2JlbU5rbUtR?oc=5",
@@ -382,7 +394,7 @@
    "id": "61ade27153",
    "titulo": "Crianças visitam Aeroporto de Maricá e conhecem rotina da aviação, segurança e oportunidades profissionais - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWNVTkUzcWFSMDFVUWhYYzNPR1FrZlpIam1ZWE5WTGs2YVhKenVJbkZfcTBYeVk0MWx4Y2lPVFdwS0VLZ3hnRGtpcFo3QkJEd0xaWnlHX0xTVUlyYUZQOFdnZUhJS2ZwenU3Mi05SnNmenR0d094WGRvRlJqVFVfNUxFSWd6b0JseXZMejdidWxRcHBIdU9xX0dfS2JnM2NwR20zVWNzRU5qWl9NQVlYRWI2UGpFWjZ4ZExSd2tBSlVRaWfSAcMBQVVfeXFMTUljVU5FM3FhUjAxVVFoWGMzT0dRa2ZaSGptWVhOVkxrNmFYSnp1SW5GX3EwWHlZNDFseGNpT1RXcEtFS2d4Z0RraXBaN0JCRHdMWlp5R19MU1VJcmFGUDhXZ2VISUtmcHp1NzItOUpzZnp0dHdPeFhkb0ZSalRVXzVMRUlnem9CbHl2THo3YnVsUXBwSHVPcV9HX0tiZzNjcEdtM1Vjc0VOalpfTUFZWEViNlBqRVo2eGRMUndrQUpVUWln?oc=5",
-   "linkOriginal": "https://aeroin.net/criancas-visitam-aeroporto-de-marica-e-conhecem-rotina-da-aviacao-seguranca-e-oportunidades-profissionais/",
+   "linkOriginal": null,
    "data": "2025-08-22",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -547,22 +559,10 @@
    ]
   },
   {
-   "id": "7ab57f2322",
-   "titulo": "Maricá (RJ) pretende construir hotel de luxo projetado por Niemeyer - ABIH-RJ",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVIzTUxUR2NsR0NjNW5aVnJERVJVN3BFeWxKUkhlQVFwYXprUFEtTlViZlhhelhxUXlOa25odVVsOXpkbWdiTmRJLWRLNm9fZnRYTGZhc21ZOFdqalB5Rk5mYXg4R2RNQkFGTmNLX1RSMmlUdGJUUkRjR3Zpa1RwcEhyMkp4cDhpVnNyT2dGQ3Z4b25FVmwtcnhUdVE?oc=5",
-   "linkOriginal": "https://abihrj.com.br/noticias/marica-rj-pretende-construir-hotel-de-luxo-projetado-por-niemeyer",
-   "data": "2025-03-31",
-   "veiculo": "ABIH-RJ",
-   "dominioVeiculo": "https://abihrj.com.br",
-   "temas": [
-    "hoteis"
-   ]
-  },
-  {
    "id": "a37fc0d0e1",
    "titulo": "Serviços do Voa Maricá entre os aeroportos de Maricá e Campinas-Viracopos estão suspensos devido a obras - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT1BhTkFXYnRjUW02RVh5RmU1U0RQdGVGWmZWYTVYWHg5VXRSZURVb2NOR0YwcVdxWnR4NXFGekF6djgySThQcjZLWTAwWUp2QTVnV2tXQ3g2RGNTMzlONGV4S250aldCc0tfcm1GeXJTaGV6WUdUTk8zZDdhUEIyOHBkelRkOUlNeFR5bkMxYU41c1BBQTZ2ZElMd0lFQ0lVRGJjVnpzNzloSTRFa1QtZ1ZiUVdjTHlwTFR1RmFCOFp3Z9IBwgFBVV95cUxPT1BhTkFXYnRjUW02RVh5RmU1U0RQdGVGWmZWYTVYWHg5VXRSZURVb2NOR0YwcVdxWnR4NXFGekF6djgySThQcjZLWTAwWUp2QTVnV2tXQ3g2RGNTMzlONGV4S250aldCc0tfcm1GeXJTaGV6WUdUTk8zZDdhUEIyOHBkelRkOUlNeFR5bkMxYU41c1BBQTZ2ZElMd0lFQ0lVRGJjVnpzNzloSTRFa1QtZ1ZiUVdjTHlwTFR1RmFCOFp3Zw?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://aeroin.net/servicos-do-voa-marica-entre-os-aeroportos-de-marica-e-campinas-viracopos-estao-suspensos-devido-a-obras/",
    "data": "2025-02-23",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -574,7 +574,7 @@
    "id": "338013801a",
    "titulo": "Cidade das Utopias: Novo governo de Maricá apresenta projeto futurístico de urbanização com mergulhão, teleféricos e VLT; confira! [vídeo] - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcGItN0N0X2JFN2JLWi1CemJrc1VHaFpSdVhNbkctOXBHdWRFNlgwenBQdGtVNEtjZUtla2ZmckIzSWpVZUdlZDZhNl9jSzFqWnN5NDhPQ2JFM1pob3o4Mmx6bkc1bElWVzd3MTNOdlNDeUNzM1dyQzFaZU9LRnN4YTZjV1kyTm8za2hKd3d4elQ0QnZjYUdrZlk5T0hKRVNnZ1VpQTBkank1a2ZIRUt3NkRZYm5GSkVxVXI2QVVtX2JFYjBfYk9zcUE1N0pqZGtFbnJGeHpXVVloMDZiTnIxTmtqc25VZG42Nk5abl9CbHg5OGw2RVdfTnA0U3FTSzgtQ0xsSE1R?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://maricainfo.com/cidade-das-utopias/cidade-das-utopias-novo-governo-de-marica-apresenta-projeto-futuristico-de-urbanizacao-com-mergulhao-telefericos-e-vlt-confira-video/",
    "data": "2025-01-03",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
