@@ -349,10 +349,10 @@ export async function mountHomeGallery({
       .grid-scroll-track.show { opacity: 1; }
       .grid-scroll-thumb { position: absolute; left: 0; right: 0; border-radius: 99px; background: rgba(24,22,20,0.34); min-height: 28px; }
     </style>
-    <button id="rowPrev" class="row-caret left" title="Previous location (←)">
+    <button id="rowPrev" class="row-caret left" title="Lugar anterior (←)">
       <svg class="ico" viewBox="0 0 24 24"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
     </button>
-    <button id="rowNext" class="row-caret right" title="Next location (→)">
+    <button id="rowNext" class="row-caret right" title="Próximo lugar (→)">
       <svg class="ico" viewBox="0 0 24 24"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
     </button>
     <div id="rowCounter" class="row-counter">01 / ${String(tiles.length).padStart(2, '0')}</div>

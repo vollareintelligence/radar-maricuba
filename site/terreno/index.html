@@ -197,19 +197,19 @@
         <span id="navSep" class="nav-sep">/</span>
         <div class="city-wrap">
           <button id="cityBtn" class="city-btn static">
-            <span id="placeTitle">Paper Terrain</span>
+            <span id="placeTitle">Maricá em 3D</span>
             <svg id="cityCaret" class="ico ico-sm" viewBox="0 0 24 24" style="display:none;"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
           </button>
           <div id="cityMenu" class="glass city-menu"></div>
         </div>
       </div>
       <div id="studioBackPill" class="studio-back-pill">
-        <button id="studioBackBtn" class="studio-back-btn" title="Exit Export and return to Explore">
+        <button id="studioBackBtn" class="studio-back-btn" title="Sair da exportação e voltar a explorar">
           <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
-          <span>Explore</span>
+          <span>Explorar</span>
         </button>
         <span class="nav-sep">/</span>
-        <span class="studio-mode-lbl">Export</span>
+        <span class="studio-mode-lbl">Exportar</span>
       </div>
     </div>
 
@@ -217,33 +217,33 @@
     <div class="top-right">
       <div id="studioConsoleSlot" class="studio-console-slot"></div>
       <div id="homeViewSeg" class="glass seg" style="display:none;">
-        <button id="homeRowBtn" class="seg-btn active" title="Horizontal gallery row" style="padding:5px 8px;">
+        <button id="homeRowBtn" class="seg-btn active" title="Lista horizontal de lugares" style="padding:5px 8px;">
           <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M3 7h4v10H3V7zm6-2h6v14H9V5zm8 2h4v10h-4V7z"/></svg>
         </button>
-        <button id="homeGridBtn" class="seg-btn" title="Overhead aerial grid" style="padding:5px 8px;">
+        <button id="homeGridBtn" class="seg-btn" title="Grade vista de cima" style="padding:5px 8px;">
           <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M4 4h7v7H4V4zm9 0h7v7h-7V4zM4 13h7v7H4v-7zm9 0h7v7h-7v-7z"/></svg>
         </button>
       </div>
-      <button id="studioToggleBtn" class="glass studio-toggle-btn" title="Frame & export video" style="display:none;"><svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zm7-18-5.5 5.5 1.41 1.41L11 5.83V16h2V5.83l3.09 3.08L17.5 7.5 12 2z"/></svg><span>Export</span></button>
-      <button id="muteBtn" class="glass icon-btn" title="Mute / Unmute audio" style="width:32px;height:32px;border:1px solid rgba(255,255,255,0.12);"></button>
+      <button id="studioToggleBtn" class="glass studio-toggle-btn" title="Enquadrar e exportar vídeo" style="display:none;"><svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zm7-18-5.5 5.5 1.41 1.41L11 5.83V16h2V5.83l3.09 3.08L17.5 7.5 12 2z"/></svg><span>Export</span></button>
+      <button id="muteBtn" class="glass icon-btn" title="Ligar / desligar o som" style="width:32px;height:32px;border:1px solid rgba(255,255,255,0.12);"></button>
       <div class="settings-wrap">
-        <button id="settingsBtn" class="glass icon-btn" title="Display & Performance Settings" style="width:32px;height:32px;border:1px solid rgba(255,255,255,0.12);">
+        <button id="settingsBtn" class="glass icon-btn" title="Ajustes de imagem e desempenho" style="width:32px;height:32px;border:1px solid rgba(255,255,255,0.12);">
           <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84a.48.48 0 0 0-.48.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.74 8.87a.48.48 0 0 0 .12.61l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.48-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.49.49 0 0 0-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z"/></svg>
         </button>
         <div id="settingsPop" class="glass settings-pop">
-          <div class="settings-hdr">Display Settings</div>
+          <div class="settings-hdr">Ajustes de imagem</div>
           <label class="set-row">
-            <span>Tilt-Shift Blur<span class="set-sub">Optical depth-of-field</span></span>
+            <span>Desfoque de miniatura<span class="set-sub">Profundidade de campo</span></span>
             <input id="optDof" type="checkbox" class="sw" checked />
           </label>
           <label class="set-row">
-            <span>High Resolution<span class="set-sub">Off = faster on slow GPUs</span></span>
+            <span>Alta resolução<span class="set-sub">Desligado = mais rápido em computador fraco</span></span>
             <input id="optHiRes" type="checkbox" class="sw" checked />
           </label>
         </div>
       </div>
       <div class="about-wrap">
-        <button id="aboutBtn" class="glass icon-btn" title="About Paper Terrain" style="width:32px;height:32px;border:1px solid rgba(255,255,255,0.12);">
+        <button id="aboutBtn" class="glass icon-btn" title="Sobre o mapa e atalhos" style="width:32px;height:32px;border:1px solid rgba(255,255,255,0.12);">
           <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-4h2v2h-2v-2zm1.61-9.96c-2.06-.3-3.88.97-4.43 2.79-.18.58.26 1.17.87 1.17h.2c.41 0 .74-.29.88-.67.32-.89 1.27-1.5 2.3-1.28.95.2 1.65 1.13 1.57 2.1-.1 1.34-1.62 1.63-2.45 2.88-.18.29-.29.66-.29 1.07h2c0-.42.11-.77.28-1.07.17-.29.42-.56.66-.81.96-.91 2.26-1.65 1.99-3.56-.24-1.74-1.61-3.21-3.35-3.47z"/></svg>
         </button>
         <div id="aboutPop" class="glass about-pop">
@@ -251,11 +251,11 @@
           <p>Obras: <a href="https://transparencia.marica.rj.gov.br/obras/obras-paralisadas/links-e-arquivos" target="_blank" rel="noopener">Portal da Transparência de Maricá</a>. Posição aproximada, informada pela Prefeitura.</p>
           <p>Visualizador <a href="https://github.com/alexanderchen/paper-terrain" target="_blank" rel="noopener">Paper Terrain</a> © 2026 Alexander Chen, licença MIT (<a href="LICENSE-paper-terrain.txt">texto</a>).</p>
           <div class="about-keys">
-            <div class="about-key-row"><span>Navigate</span><span><span class="kbd">←</span> <span class="kbd">→</span></span></div>
-            <div class="about-key-row"><span>Play / Open</span><span class="kbd">Space</span></div>
-            <div class="about-key-row"><span>Zoom</span><span><span class="kbd">+</span> <span class="kbd">−</span></span></div>
-            <div class="about-key-row"><span>Orbit</span><span class="kbd">Shift + Drag</span></div>
-            <div class="about-key-row"><span>Back / Close</span><span class="kbd">Esc</span></div>
+            <div class="about-key-row"><span>Navegar</span><span><span class="kbd">←</span> <span class="kbd">→</span></span></div>
+            <div class="about-key-row"><span>Tocar / abrir</span><span class="kbd">Espaço</span></div>
+            <div class="about-key-row"><span>Aproximar</span><span><span class="kbd">+</span> <span class="kbd">−</span></span></div>
+            <div class="about-key-row"><span>Girar</span><span class="kbd">Shift + arrastar</span></div>
+            <div class="about-key-row"><span>Voltar / fechar</span><span class="kbd">Esc</span></div>
           </div>
         </div>
       </div>
@@ -264,10 +264,10 @@
     <!-- Unified Bottom Horizontal Map + Event Dot Timeline (shared across Explore & Studio) -->
     <div id="horizonDock" class="glass horizon-dock">
       <div class="dock-transport">
-        <button id="tourBtn" class="tour-btn" title="Play / Pause flight (Space)">
+        <button id="tourBtn" class="tour-btn" title="Tocar / pausar o voo (Espaço)">
           <svg class="ico" viewBox="0 0 24 24" style="margin-left:1px;"><path d="M8 5v14l11-7z"/></svg>
         </button>
-        <button id="rewindBtn" class="rewind-btn" title="Rewind to start">
+        <button id="rewindBtn" class="rewind-btn" title="Voltar ao início">
           <svg class="ico" viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
         </button>
       </div>
@@ -279,16 +279,16 @@
         <div id="railPlayhead" class="rail-playhead" style="left:3%;"></div>
       </div>
       <div class="pace-wrap">
-        <button id="paceBtn" class="pace-pill" title="Playback speed & caption hold"><svg class="ico" style="width:13px;height:13px;opacity:0.85;" viewBox="0 0 24 24"><path d="M20.38 8.57l-1.23 1.85a8 8 0 0 1-.22 7.58H5.07A8 8 0 0 1 15.58 6.85l1.85-1.23A10 10 0 0 0 3.35 19a2 2 0 0 0 1.72 1h13.85a2 2 0 0 0 1.74-1 10 10 0 0 0-.27-10.44zm-9.79 6.84a2 2 0 0 0 2.83 0l5.66-8.49-8.49 5.66a2 2 0 0 0 0 2.83z"/></svg><span id="paceBtnLbl">1×</span></button>
+        <button id="paceBtn" class="pace-pill" title="Velocidade e tempo das legendas"><svg class="ico" style="width:13px;height:13px;opacity:0.85;" viewBox="0 0 24 24"><path d="M20.38 8.57l-1.23 1.85a8 8 0 0 1-.22 7.58H5.07A8 8 0 0 1 15.58 6.85l1.85-1.23A10 10 0 0 0 3.35 19a2 2 0 0 0 1.72 1h13.85a2 2 0 0 0 1.74-1 10 10 0 0 0-.27-10.44zm-9.79 6.84a2 2 0 0 0 2.83 0l5.66-8.49-8.49 5.66a2 2 0 0 0 0 2.83z"/></svg><span id="paceBtnLbl">1×</span></button>
         <div id="pacePop" class="glass pace-pop">
-          <div class="pace-hdr"><span>Playback Pacing</span><button id="paceResetBtn" class="bare" style="font-size:10.5px;padding:2px 6px;">Reset</button></div>
+          <div class="pace-hdr"><span>Ritmo do passeio</span><button id="paceResetBtn" class="bare" style="font-size:10.5px;padding:2px 6px;">Restaurar</button></div>
           <div class="pace-row">
-            <div class="pace-lbl"><span>Camera Speed</span><span id="paceSpdVal" class="pace-val">1.0×</span></div>
+            <div class="pace-lbl"><span>Velocidade da câmera</span><span id="paceSpdVal" class="pace-val">1.0×</span></div>
             <input id="paceSpdRng" class="pace-rng" type="range" min="0.5" max="4.0" step="0.25" value="1.0" />
             <div class="pace-scale"><span>0.5×</span><span>1×</span><span>2×</span><span>3×</span><span>4×</span></div>
           </div>
           <div class="pace-row">
-            <div class="pace-lbl"><span>Caption Hold</span><span id="paceHoldVal" class="pace-val">3.6s</span></div>
+            <div class="pace-lbl"><span>Tempo de cada legenda</span><span id="paceHoldVal" class="pace-val">3.6s</span></div>
             <input id="paceHoldRng" class="pace-rng" type="range" min="1.5" max="6.0" step="0.25" value="3.55" />
             <div class="pace-scale"><span>1.5s</span><span>3.6s</span><span>6.0s</span></div>
           </div>
@@ -299,7 +299,7 @@
     <!-- Bottom-Right Map Controls ([Compass + 2D/3D] above [+ / -]) -->
     <div id="mapNavCtrl" class="map-nav-ctrl">
       <div class="glass map-nav-pill">
-        <button id="compassBtn" class="icon-btn" title="Reset North / View (0)">
+        <button id="compassBtn" class="icon-btn" title="Voltar ao norte e à vista inicial (0)">
           <svg style="width:22px;height:22px;display:block;" viewBox="0 0 24 24">
             <circle cx="12" cy="12" r="9.5" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.2"/>
             <g id="compassNeedle">
@@ -310,14 +310,14 @@
           </svg>
         </button>
         <div class="map-nav-sep"></div>
-        <button id="tiltToggleBtn" class="tilt-btn" title="Toggle 2D overhead / 3D perspective">2D</button>
+        <button id="tiltToggleBtn" class="tilt-btn" title="Alternar mapa 2D / perspectiva 3D">2D</button>
       </div>
       <div class="glass map-nav-pill">
-        <button id="zoomInBtn" class="icon-btn" title="Zoom in (+)">
+        <button id="zoomInBtn" class="icon-btn" title="Aproximar (+)">
           <svg class="ico" viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
         </button>
         <div class="map-nav-sep"></div>
-        <button id="zoomOutBtn" class="icon-btn" title="Zoom out (−)">
+        <button id="zoomOutBtn" class="icon-btn" title="Afastar (−)">
           <svg class="ico" viewBox="0 0 24 24"><path d="M19 13H5v-2h14v2z"/></svg>
         </button>
       </div>
@@ -546,7 +546,7 @@ async function init() {
     const navPill = document.getElementById('navPill');
     if (navPill) { navPill.style.display = ''; navPill.classList.add('on-home'); }
     document.getElementById('studioBackPill')?.classList.remove('show');
-    document.getElementById('placeTitle').textContent = `${placesList.length} Places`;
+    document.getElementById('placeTitle').textContent = `${placesList.length} lugares`;
     renderCityMenu('');
     const viewSeg = document.getElementById('viewSeg');
     if (viewSeg) viewSeg.style.display = 'none';
@@ -1443,7 +1443,7 @@ async function init() {
       b._pct = mapPcts[i];
       b.textContent = m.label;
       b.style.left = `${mapPcts[i]}%`;
-      b.title = `Switch to ${m.label} map`;
+      b.title = `Mudar para o mapa ${m.label}`;
       b.onmousedown = e => e.stopPropagation();
       b.onclick = e => { e.stopPropagation(); focusMapNode(m.label); };
       rail.appendChild(b);
@@ -1489,7 +1489,7 @@ async function init() {
     if (!tiltToggleBtn) return;
     tiltToggleBtn.textContent = isTop ? '3D' : '2D';
     tiltToggleBtn.classList.toggle('is-top', isTop);
-    tiltToggleBtn.title = isTop ? 'Switch to 3D perspective' : 'Switch to 2D top-down map';
+    tiltToggleBtn.title = isTop ? 'Mudar para perspectiva 3D' : 'Mudar para mapa 2D visto de cima';
   }
   if (tiltToggleBtn) {
     tiltToggleBtn.onclick = () => {
