@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-12T03:34:53Z",
+ "coletadoEm": "2026-12-12T10:40:22Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 47,
+ "total": 48,
  "itens": [
   {
    "id": "a7623c6694",
@@ -136,6 +136,18 @@
    "dominioVeiculo": "https://colunadogilson.com.br",
    "temas": [
     "asfalto"
+   ]
+  },
+  {
+   "id": "9e918058d0",
+   "titulo": "“Veja e creia”: Quaquá mostra obras do MARAEY e anuncia novas contratações - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzRjazVjV3JzeUg0eUVxTGtTY0x5TExaZkhuYU96ZUMyVmRYc1BaZFRES3NMaFBFQnJHQkk3T0wtTnRHdUxoSjBpMlE0dzBFT2ZQZ2U0NEFTN3h1VmREOEZHOTVTZGs1SURjQ1l2NmxfNURfNzdUdkhveEdPQ2hLb2w1T0MwSWpza291bjhQRV9ROVc1ZUNybHcyS2hueHJMOE9VdExPaWl5U2w2MjNzaV8zUTQ?oc=5",
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/veja-e-creia-quaqua-mostra-obras-do-maraey-e-anuncia-novas-contratacoes/",
+   "data": "2026-08-03",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
+   "temas": [
+    "hoteis"
    ]
   },
   {
@@ -295,13 +307,13 @@
    ]
   },
   {
-   "id": "aa3ea2fe6b",
-   "titulo": "Prefeitura de Maricá firma acordo para instalação de teleféricos em Ponta Negra - O Dia",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjQxbzNfZ3VwaUN6NUtNUzVYdTF0Ni1ScWIySTRTUFJ5dm1aNjNZdXpXbFBTUnpCVWx6MjdjWnFjdS1DckpvTWRPUzhpMUhpRjZCZmlILURKekxZcmN0SUpmLTJ6ZkwzZWk1dzVydXpWZ1NaNV9lMG1qTXFGRjg2eko4V3JCV2NlcjdXWG91bTF1eEdYbGk5OWpJYjdrTDFSV1AxUU1wYTdRTmhtR3BTc2szZHBLd09raEFCNEdVcWgwdllmU19EVWhB0gHPAUFVX3lxTE9XeklrUnpCTUlfNnR5RWJIbmd1bk1weDFucUZ6bUgtWkwtSndVWVk4UkJRSEw3YkRBdDJ2dW9GT2Q1Z1NNT0xZNENVUjBsWUZQd2pkb3I3MklfQldNLTRNbXhQMVhZdW80MHNFSS1reXNZd0o3RHBFQXR0RFNJYnlpZnVfTExoakNGaC15YzBTX2pWTC02LTZpeU1KQ2cxWUdFNUY3LVF1QUxSRE9ocGZBZVlsUmUxYmhOU21RbExMaVVrOHp2WGx0MndtakxJRQ?oc=5",
-   "linkOriginal": "https://odia.ig.com.br/marica/2025/12/7181084-prefeitura-de-marica-firma-acordo-para-instalacao-de-telefericos-em-ponta-negra.html",
+   "id": "1bdf926006",
+   "titulo": "Maricá terá teleféricos em Ponta Negra - A Tribuna RJ",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1lJWHNSbEJiTlJtZTEtOHUtQXZ3MThOakVVamNBV1pFaXZMc1VmNjQ0VUVTN2VFY29tMDVPNE5CMS1fV2dudG5DZTBNN1lydXM2YVEyLWdOejlSNGxyOFlfU3ZwejBSeHZDRHR5OWRuTDlOY1dtanlzVU00eUFOTzRR?oc=5",
+   "linkOriginal": "https://www.atribunarj.com.br/materia/marica-tera-telefericos-em-ponta-negra",
    "data": "2025-12-17",
-   "veiculo": "O Dia",
-   "dominioVeiculo": "https://odia.ig.com.br",
+   "veiculo": "A Tribuna RJ",
+   "dominioVeiculo": "https://www.atribunarj.com.br",
    "temas": [
     "vlt"
    ]
@@ -394,7 +406,7 @@
    "id": "61ade27153",
    "titulo": "Crianças visitam Aeroporto de Maricá e conhecem rotina da aviação, segurança e oportunidades profissionais - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWNVTkUzcWFSMDFVUWhYYzNPR1FrZlpIam1ZWE5WTGs2YVhKenVJbkZfcTBYeVk0MWx4Y2lPVFdwS0VLZ3hnRGtpcFo3QkJEd0xaWnlHX0xTVUlyYUZQOFdnZUhJS2ZwenU3Mi05SnNmenR0d094WGRvRlJqVFVfNUxFSWd6b0JseXZMejdidWxRcHBIdU9xX0dfS2JnM2NwR20zVWNzRU5qWl9NQVlYRWI2UGpFWjZ4ZExSd2tBSlVRaWfSAcMBQVVfeXFMTUljVU5FM3FhUjAxVVFoWGMzT0dRa2ZaSGptWVhOVkxrNmFYSnp1SW5GX3EwWHlZNDFseGNpT1RXcEtFS2d4Z0RraXBaN0JCRHdMWlp5R19MU1VJcmFGUDhXZ2VISUtmcHp1NzItOUpzZnp0dHdPeFhkb0ZSalRVXzVMRUlnem9CbHl2THo3YnVsUXBwSHVPcV9HX0tiZzNjcEdtM1Vjc0VOalpfTUFZWEViNlBqRVo2eGRMUndrQUpVUWln?oc=5",
-   "linkOriginal": "https://aeroin.net/criancas-visitam-aeroporto-de-marica-e-conhecem-rotina-da-aviacao-seguranca-e-oportunidades-profissionais/",
+   "linkOriginal": null,
    "data": "2025-08-22",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -427,13 +439,13 @@
    ]
   },
   {
-   "id": "1e23db2ae8",
-   "titulo": "Aeroporto de Maricá abre licitação para concessão de uso de novos hangares - Aeroflap",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1M1U0hqc2xybEpiTHVLODVETmdINWtrVzJ2eGhBbHJoWGZfbDdubjFLVi14Z0x1aGRISm8zdXdJMW1lOUdyenIxSmVteVNVeFJUMnotaGktZnU3XzhvZ202QzUyZWduMU9iTzd2T0F5R2hjbGt2Z2VsX05LRmZCNTgtNGpWZnpSZnN6LU1FQ2xBQjZlcVVzcVBtYzFnZTJpSHdZVS1R?oc=5",
-   "linkOriginal": "https://www.aeroflap.com.br/aeroporto-de-marica-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
+   "id": "6ee57c658e",
+   "titulo": "Com obras terminando, Aeroporto de Maricá-RJ abre licitação para concessão de uso de novos hangares - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlYtX0JlYldRSVZ6MmN5eGJUM29fQjhYVU40ZTdLMVhuMndpVklmTU5VRWQ0UGpjSW1Eakkya0RTTmk2MGhRN3hJem9CTGtHbjlZQ0JvSXV4dEZLUElkLXN0Nk5EOGxoRE9rdlVMSW5JLTR4dmtWUkpoMjBia19XYThYaE0yQllHVDMxWGRGVUhzMGQwVlgxQ3c2N3FTWVFWWUc4YTZ3eDBvNWhfX1RpbzVSdExxWmg1UlHSAboBQVVfeXFMT2ZWLV9CZWJXUUlWejJjeXhiVDNvX0I4WFVONGU3SzFYbjJ3aVZJZk1OVUVkNFBqY0ltRGpJMmtEU05pNjBoUTd4SXpvQkxrR245WUNCb0l1eHRGS1BJZC1zdDZORDhsaERPa3ZVTEluSS00eHZrVlJKaDIwYmtfV2E4WGhNMkJZR1QzMVhkRlVIczBkMFZYMUN3NjdxU1lRVllHOGE2d3gwbzVoX19UaW81UnRMcVpoNVJR?oc=5",
+   "linkOriginal": null,
    "data": "2025-06-20",
-   "veiculo": "Aeroflap",
-   "dominioVeiculo": "https://www.aeroflap.com.br",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
    "temas": [
     "aeroporto"
    ]
@@ -454,7 +466,7 @@
    "id": "798a0b7373",
    "titulo": "Aeroporto de Maricá (RJ) bate recorde de 40 mil movimentações e cresce como polo logístico na região - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1N3VDZOeWVpbUx3Njh1M1YwcUpMdzExdWpFdHpqY0IxczVPOUQyNXZBWC1STnpNa1BJSFNOMHlPYW5mUWJ0d3QwMGh2OVRFSkkzbDViZnFhcEZlaG5NcGhEeTdJaDNYUmtXSVdwQ1czdGM3cHpES3Q2NzFrZW50OXRaemhQUnhUNXFvbk9sQnQ1Zm1UbUdIYmc0VktIS2o2UFZLWnFPZ1ppdU0tcDlhRWVQckl2NHg5QXfSAboBQVVfeXFMTTdTd1Q2TnllaW1MdzY4dTNWMHFKTHcxMXVqRXR6amNCMXM1TzlEMjV2QVgtUk56TWtQSUhTTjB5T2FuZlFidHd0MDBodjlURUpJM2w1YmZxYXBGZWhuTXBoRHk3SWgzWFJrV0lXcENXM3RjN3B6REt0Njcxa2VudDl0WnpoUFJ4VDVxb25PbEJ0NWZtVG1HSGJnNFZLSEtqNlBWS1pxT2daaXVNLXA5YUVlUHJJdjR4OUF3?oc=5",
-   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-rj-bate-recorde-de-40-mil-movimentacoes-e-cresce-como-polo-logistico-na-regiao/",
+   "linkOriginal": null,
    "data": "2025-05-26",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -490,7 +502,7 @@
    "id": "9eca568e90",
    "titulo": "Maricá (RJ) inicia estudo para viabilidade do Teleférico na Pedra de Inoã - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMVNVTmVSY2tlVm1leXZrZEc2bkd3YzQ5SUZYMnE2ZjZ3VVMyUlo4d0RhRXJEY1NMUXlMVy1LVWpvTGh3WGc2c3Nmc21NLXBCWVR5ck9pOXVaMkJ6NV9mejdoc0ZZNzR3dloyX1dib1VNbWZfb3V5bkVJbEFWcFBYMlFXRUpyZ2Rlb2hsWVp5Y1VLcnBMdnJhM1J2RjBPOF9HQm5wT1NoQVRKTExHVXRYZUdrU3g?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-rj-inicia-estudo-para-viabilidade-do-teleferico-na-pedra-de-inoa/",
+   "linkOriginal": null,
    "data": "2025-04-15",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
@@ -523,18 +535,6 @@
    ]
   },
   {
-   "id": "bd37d146ac",
-   "titulo": "Codemar assina protocolo de intenções para instalação de fábrica de aeronaves em Maricá/RJ - DefesaNet",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUGRWOVFZMjloQlpYdkFEWHBEWkdGM1JyUDNfMjBTSEgtMTdhV3JVbmlVMWttd0NoaGdnUUh0TVFLaHN1eWxWTl9CYUtLZk5iaF9POXdwd1Y1MzRSeHdOX2dYWk5GdndUME1EYzFOQVNWYUlxN1JsTEJXb3RuZngyWDhRWjhDb1lOcmk5eXhtWm1BT1NrUUdDRXE3SktrTTJZaUxBWHpDMFlXRkE0NXoteC1KUnhQOVQyM205V0RLOEFWRDZ4dW84?oc=5",
-   "linkOriginal": "https://www.defesanet.com.br/aviacao/codemar-assina-protocolo-de-intencoes-para-instalacao-de-fabrica-de-aeronaves-em-marica-rj/",
-   "data": "2025-04-11",
-   "veiculo": "DefesaNet",
-   "dominioVeiculo": "https://www.defesanet.com.br",
-   "temas": [
-    "aviões"
-   ]
-  },
-  {
    "id": "e50ab0c215",
    "titulo": "'Nova Embraer' brasileira mira fábrica em Maricá, no Rio de Janeiro - AIRWAY",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmI0bHg4UjdLTlNBSzRJU3ZadUFnbk9TODdHN1UzUjNHVTVzSUlhU3hEN1ZfY01qMFZCV25pUF85N2kyTkhRNmR0NHZTUnlQbld0SFZTY0duWXBkM2owRWR1YmQ2QU45QUt1T0VSRjNGN0xibjg4d2plaEx3U0hhOUxwTUJXQ3FhaVduMGZIOXE0QmtqQmc?oc=5",
@@ -542,6 +542,18 @@
    "data": "2025-04-10",
    "veiculo": "AIRWAY",
    "dominioVeiculo": "https://www.airway.com.br",
+   "temas": [
+    "aviões"
+   ]
+  },
+  {
+   "id": "b6a758b2c1",
+   "titulo": "Assinado protocolo de intenções para instalação de unidade da fabricante de aeronaves DESAER em Maricá-RJ - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSnFGZVpTR29lT014NF9PXzV4MlFKRS05NUI4d09GUGtLdnJPSXd1MWtZSUdzcFZXY0tRNjBCZXpRTy1JSC1wS1JhWDMtV3ZTRWhCQVlkRU8wMUZqN1RIaTZJN3oxUWw5b0t1MV9JZjg2d1BsUFVxNHoxeFYtM0J4MHMyQS01NS01R1F6cDUxcXk5cFZFQmxYUVV6SmoxWU1Oa0U1T2RMTkhYT3dVTXQ5clhhZ0Z4SnRlenZyeEJHWERBN0HSAcMBQVVfeXFMUEpxRmVaU0dvZU9NeDRfT181eDJRSkUtOTVCOHdPRlBrS3ZyT0l3dTFrWUlHc3BWV2NLUTYwQmV6UU8tSUgtcEtSYVgzLVd2U0VoQkFZZEVPMDFGajdUSGk2STd6MVFsOW9LdTFfSWY4NndQbFBVcTR6MXhWLTNCeDBzMkEtNTUtNUdRenA1MXF5OXBWRUJsWFFVekpqMVlNTmtFNU9kTE5IWE93VU10OXJYYWdGeEp0ZXp2cnhCR1hEQTdB?oc=5",
+   "linkOriginal": "https://aeroin.net/assinado-protocolo-de-intencoes-para-instalacao-de-unidade-da-fabricante-de-aeronaves-desaer-em-marica-rj/",
+   "data": "2025-04-10",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
    "temas": [
     "aviões"
    ]
