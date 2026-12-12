@@ -47,7 +47,7 @@ export async function renderBrowserMp4({
   const totalFrames = Math.max(1, Math.round(dur * fps));
   const bitrate = Math.min(16_000_000, Math.max(6_000_000, Math.round(W * H * 5.2)));
 
-  onProgress?.({ stage: 'audio', pct: 2, frame: 0, total: totalFrames, text: 'Synthesizing 48 kHz soundtrack…' });
+  onProgress?.({ stage: 'audio', pct: 2, frame: 0, total: totalFrames, text: 'Gerando a trilha de 48 kHz…' });
 
   // 1. Check AAC AudioEncoder support & render 48 kHz stereo audio offline (~0.4s)
   let audioBuffer = null, hasAudio = false;
@@ -350,7 +350,7 @@ export async function renderBrowserMp4({
       }
     }
 
-    onProgress?.({ stage: 'muxing', pct: 96, frame: totalFrames, total: totalFrames, text: 'Encoding audio & muxing MP4…' });
+    onProgress?.({ stage: 'muxing', pct: 96, frame: totalFrames, total: totalFrames, text: 'Codificando o áudio e montando o MP4…' });
     await videoEncoder.flush();
     videoEncoder.close();
 
@@ -384,7 +384,7 @@ export async function renderBrowserMp4({
     if (encodeErr) throw encodeErr;
     muxer.finalize();
     const blob = new Blob([target.buffer], { type: 'video/mp4' });
-    onProgress?.({ stage: 'done', pct: 100, frame: totalFrames, total: totalFrames, text: 'Done' });
+    onProgress?.({ stage: 'done', pct: 100, frame: totalFrames, total: totalFrames, text: 'Pronto' });
     return blob;
   } finally {
     try { if (videoEncoder.state !== 'closed') videoEncoder.close(); } catch {}

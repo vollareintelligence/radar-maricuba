@@ -67,8 +67,8 @@ export function mountEditor(ctx) {
   // Build expanded Top-Right Video Production Console inside #studioConsoleSlot
   consoleSlot.innerHTML = `
     <div id="studioViewModeSeg" class="glass seg">
-      <button id="vmCameraBtn" class="seg-btn active" title="Ride inside the film camera">Camera</button>
-      <button id="vmPathBtn" class="seg-btn" title="3D overview of the flight spline, camera frustum, and all captions">3D Path</button>
+      <button id="vmCameraBtn" class="seg-btn active" title="Ver pela câmera do filme">Câmera</button>
+      <button id="vmPathBtn" class="seg-btn" title="Visão 3D do trajeto, da câmera e das legendas">Trajeto 3D</button>
     </div>
     <div id="studioAspectSeg" class="glass seg">
       <button class="seg-btn active" data-a="1:1">1:1</button>
@@ -77,24 +77,24 @@ export function mountEditor(ctx) {
       <button class="seg-btn" data-a="9:16">9:16</button>
     </div>
     <div class="studio-pop-wrap">
-      <button id="placesPopBtn" class="glass studio-btn" title="Choose which places appear in the rendered video">Places</button>
+      <button id="placesPopBtn" class="glass studio-btn" title="Escolher os lugares que aparecem no vídeo">Lugares</button>
       <div id="evPop" class="glass ev-pop">
         <div class="ev-pop-hdr">
-          <span id="evPopCount">Places in Video</span>
+          <span id="evPopCount">Lugares no vídeo</span>
           <div style="display:flex;align-items:center;gap:8px;">
-            <input id="placesMasterSw" type="checkbox" class="sw" checked title="Temporarily hide all places for a pure map tour without losing your selections" />
+            <input id="placesMasterSw" type="checkbox" class="sw" checked title="Esconder os lugares por enquanto, sem perder a seleção" />
             <button id="evPopClose" class="icon-btn"><svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
           </div>
         </div>
         <div id="evPopList" class="ev-pop-list"></div>
       </div>
     </div>
-    <button id="revertBtn" class="glass revert-btn" title="Discard unsaved changes">Revert</button>
-    <button id="saveBtn" class="glass save-btn" title="Save to story.json (Cmd+S)"><span id="saveText">Save</span></button>
+    <button id="revertBtn" class="glass revert-btn" title="Descartar alterações não salvas">Desfazer</button>
+    <button id="saveBtn" class="glass save-btn" title="Salvar em story.json (Ctrl+S)"><span id="saveText">Salvar</span></button>
     <div class="studio-pop-wrap">
-      <button id="renderBtn" class="render-btn" title="Render MP4 video">Render</button>
+      <button id="renderBtn" class="render-btn" title="Gerar vídeo MP4">Gerar</button>
       <div id="renderPop" class="glass render-pop">
-        <div class="sp-hdr"><span>Export Video</span><span id="rpDim" class="sp-hdr-sub">1440×1440</span></div>
+        <div class="sp-hdr"><span>Exportar vídeo</span><span id="rpDim" class="sp-hdr-sub">1440×1440</span></div>
         <div class="rp-seg" id="rpAspect">
           <button class="rp-opt active" data-a="1:1">1:1</button>
           <button class="rp-opt" data-a="16:9">16:9</button>
@@ -167,7 +167,7 @@ export function mountEditor(ctx) {
     document.getElementById('saveBtn')?.classList.toggle('dirty', dirty && Boolean(ctx.isLocalServer));
     document.getElementById('revertBtn')?.classList.toggle('show', dirty);
     const st = document.getElementById('saveText');
-    if (st) st.textContent = 'Save';
+    if (st) st.textContent = 'Salvar';
   }
 
   function bakeStoryWithPacing() {
@@ -185,7 +185,7 @@ export function mountEditor(ctx) {
   async function saveStoryNow(force = false) {
     if (!force && !isDirty()) return;
     const saveText = document.getElementById('saveText');
-    if (saveText) saveText.textContent = 'Saving…';
+    if (saveText) saveText.textContent = 'Salvando…';
     bakeStoryWithPacing();
     const payload = JSON.stringify(ctx.getStory());
     const r = await fetch(`./api/story${ctx.pq}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload });
@@ -246,7 +246,7 @@ export function mountEditor(ctx) {
     const stEl = document.getElementById('rpStatus');
     if (goBtn) goBtn.disabled = true;
     if (progWrap) progWrap.style.display = 'flex';
-    if (stEl) stEl.textContent = 'Requires Chrome, Edge, or Safari for in-browser MP4 export.';
+    if (stEl) stEl.textContent = 'Exportar MP4 no navegador exige Chrome, Edge ou Safari.';
   }
 
   async function pollRenderStatus() {
@@ -257,13 +257,13 @@ export function mountEditor(ctx) {
     progWrap.style.display = 'flex';
     fill.style.width = `${st.pct}%`;
     if (st.running) {
-      stEl.textContent = st.stage === 'muxing' ? 'Muxing 48 kHz audio…' : (st.total ? `Rendering ${st.pct}% (${st.frame}/${st.total})` : 'Starting headless Chrome…');
+      stEl.textContent = st.stage === 'muxing' ? 'Juntando o áudio de 48 kHz…' : (st.total ? `Gerando ${st.pct}% (${st.frame}/${st.total})` : 'Iniciando o Chrome…');
       mainBtn.textContent = `${st.pct}%`; goBtn.disabled = true; dl.style.display = 'none';
     } else {
-      clearInterval(pollTimer); pollTimer = null; goBtn.disabled = false; mainBtn.textContent = 'Render';
+      clearInterval(pollTimer); pollTimer = null; goBtn.disabled = false; mainBtn.textContent = 'Gerar';
       if (st.stage === 'done') {
         const fname = st.fileName || 'place_story.mp4';
-        stEl.textContent = `Done · ${fname}`;
+        stEl.textContent = `Pronto · ${fname}`;
         dl.href = `./api/render/download?t=${Date.now()}`;
         dl.download = fname;
         dl.style.display = 'block';
@@ -272,7 +272,7 @@ export function mountEditor(ctx) {
           const a = document.createElement('a'); a.href = dl.href; a.download = fname; a.click();
         }
       }
-      else if (st.stage === 'error') { stEl.textContent = `Error: ${(st.error || '').slice(0, 80)}`; }
+      else if (st.stage === 'error') { stEl.textContent = `Erro: ${(st.error || '').slice(0, 80)}`; }
     }
   }
 
@@ -295,7 +295,7 @@ export function mountEditor(ctx) {
       progWrap.style.display = 'flex';
       dl.style.display = 'none';
       fill.style.width = '2%';
-      goBtn.textContent = 'Cancel Render';
+      goBtn.textContent = 'Cancelar';
       try {
         const blob = await renderBrowserMp4({
           canvas: ctx.canvas, plan, lat: ctx.lat, lon: ctx.lon, width: W, height: H, fps: 30,
@@ -304,26 +304,26 @@ export function mountEditor(ctx) {
           onProgress: p => {
             fill.style.width = `${p.pct}%`;
             stEl.textContent = p.text;
-            mainBtn.textContent = p.stage === 'done' ? 'Render' : `${p.pct}%`;
+            mainBtn.textContent = p.stage === 'done' ? 'Gerar' : `${p.pct}%`;
           },
         });
         if (lastBlobUrl) URL.revokeObjectURL(lastBlobUrl);
         lastBlobUrl = URL.createObjectURL(blob);
         const mb = (blob.size / 1048576).toFixed(1);
-        stEl.textContent = `Done · ${fileName} (${mb} MB)`;
+        stEl.textContent = `Pronto · ${fileName} (${mb} MB)`;
         dl.href = lastBlobUrl; dl.download = fileName; dl.style.display = 'block';
         // Trigger immediate download
         const a = document.createElement('a'); a.href = lastBlobUrl; a.download = fileName; a.click();
       } catch (e) {
         if (e?.name === 'AbortError') {
-          stEl.textContent = 'Cancelled.';
+          stEl.textContent = 'Cancelado.';
         } else {
-          stEl.textContent = `Error: ${String(e?.message || e).slice(0, 90)}`;
+          stEl.textContent = `Erro: ${String(e?.message || e).slice(0, 90)}`;
         }
       } finally {
         browserRenderAbort = null;
-        goBtn.textContent = 'Render MP4';
-        mainBtn.textContent = 'Render';
+        goBtn.textContent = 'Gerar MP4';
+        mainBtn.textContent = 'Gerar';
         if (wasPath) setViewMode(true);
       }
       return;
@@ -428,7 +428,7 @@ export function mountEditor(ctx) {
     const savedList = getSavedEventsList();
     const btn = document.getElementById('placesPopBtn');
     if (btn) {
-      btn.textContent = showP ? `Places (${savedList.length})` : 'Places (Off)';
+      btn.textContent = showP ? `Lugares (${savedList.length})` : 'Lugares (desligado)';
       btn.classList.toggle('muted-off', !showP);
     }
     const sw = document.getElementById('placesMasterSw');
