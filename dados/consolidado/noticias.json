@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-11T12:24:25Z",
+ "coletadoEm": "2026-12-12T03:34:53Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 48,
+ "total": 47,
  "itens": [
   {
    "id": "a7623c6694",
@@ -100,18 +100,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "esgoto"
-   ]
-  },
-  {
-   "id": "9f4618d3a1",
-   "titulo": "Maricá, cidade dormitório já era; vem aí Plaza Shopping, MARAEY e Hotel - News",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2pWTDNuX0VqRFlZMFhsY0J5MFBJblpsdkZIVHVuN3ZENUNtejd4QXI3al96WXZRQzdzd3JiX2xWd0JYQm16ZF95NjNGZU9CdXNGYVNjUE5CTVU0RG9kOFhrekU2MGRxWXBfOE11aEswdm1iT1hYd1lpNHpYQzdOYTJ1NzZncDdBb0lxbHBtRmJpSE82N1Rvdk5NemFmTkpPNmdsaE1OTmloUGhGbG5aLXhPN2Q3anZ1TGhITFB3VXdUTUpP?oc=5",
-   "linkOriginal": "https://www.gbnews.com.br/single-post/maric%C3%A1-cidade-dormit%C3%B3rio-j%C3%A1-era-vem-a%C3%AD-plaza-shopping-maraey-e-hotel",
-   "data": "2026-08-18",
-   "veiculo": "News",
-   "dominioVeiculo": "https://www.gbnews.com.br",
-   "temas": [
-    "hoteis"
    ]
   },
   {
@@ -295,6 +283,18 @@
    ]
   },
   {
+   "id": "6cd0439ac4",
+   "titulo": "Maricá planeja teleférico no Farol de Ponta Negra - A Seguir Niterói",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDdlMzFSd3dXSkcwTkFzZ0pVYjZicnZLclhsQ1pJRHh5OVU3c3dSdVA4UUljU083S2J3THg1R0FHOUFKMnFCaGdZS1BuYVo2MUhJLXJENHNSLUJHWXVOS0lISTNwTERlZU5UV3ducTlkekY2OEpObkxadEV0RExTc1VXSkpQWE1KSXBORTYwX1dIaTg?oc=5",
+   "linkOriginal": "https://aseguirniteroi.com.br/noticias/marica-planeja-teleferico-no-farol-de-ponta-negra/",
+   "data": "2025-12-26",
+   "veiculo": "A Seguir Niterói",
+   "dominioVeiculo": "https://aseguirniteroi.com.br",
+   "temas": [
+    "vlt"
+   ]
+  },
+  {
    "id": "aa3ea2fe6b",
    "titulo": "Prefeitura de Maricá firma acordo para instalação de teleféricos em Ponta Negra - O Dia",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjQxbzNfZ3VwaUN6NUtNUzVYdTF0Ni1ScWIySTRTUFJ5dm1aNjNZdXpXbFBTUnpCVWx6MjdjWnFjdS1DckpvTWRPUzhpMUhpRjZCZmlILURKekxZcmN0SUpmLTJ6ZkwzZWk1dzVydXpWZ1NaNV9lMG1qTXFGRjg2eko4V3JCV2NlcjdXWG91bTF1eEdYbGk5OWpJYjdrTDFSV1AxUU1wYTdRTmhtR3BTc2szZHBLd09raEFCNEdVcWgwdllmU19EVWhB0gHPAUFVX3lxTE9XeklrUnpCTUlfNnR5RWJIbmd1bk1weDFucUZ6bUgtWkwtSndVWVk4UkJRSEw3YkRBdDJ2dW9GT2Q1Z1NNT0xZNENVUjBsWUZQd2pkb3I3MklfQldNLTRNbXhQMVhZdW80MHNFSS1reXNZd0o3RHBFQXR0RFNJYnlpZnVfTExoakNGaC15YzBTX2pWTC02LTZpeU1KQ2cxWUdFNUY3LVF1QUxSRE9ocGZBZVlsUmUxYmhOU21RbExMaVVrOHp2WGx0MndtakxJRQ?oc=5",
@@ -394,7 +394,7 @@
    "id": "61ade27153",
    "titulo": "Crianças visitam Aeroporto de Maricá e conhecem rotina da aviação, segurança e oportunidades profissionais - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWNVTkUzcWFSMDFVUWhYYzNPR1FrZlpIam1ZWE5WTGs2YVhKenVJbkZfcTBYeVk0MWx4Y2lPVFdwS0VLZ3hnRGtpcFo3QkJEd0xaWnlHX0xTVUlyYUZQOFdnZUhJS2ZwenU3Mi05SnNmenR0d094WGRvRlJqVFVfNUxFSWd6b0JseXZMejdidWxRcHBIdU9xX0dfS2JnM2NwR20zVWNzRU5qWl9NQVlYRWI2UGpFWjZ4ZExSd2tBSlVRaWfSAcMBQVVfeXFMTUljVU5FM3FhUjAxVVFoWGMzT0dRa2ZaSGptWVhOVkxrNmFYSnp1SW5GX3EwWHlZNDFseGNpT1RXcEtFS2d4Z0RraXBaN0JCRHdMWlp5R19MU1VJcmFGUDhXZ2VISUtmcHp1NzItOUpzZnp0dHdPeFhkb0ZSalRVXzVMRUlnem9CbHl2THo3YnVsUXBwSHVPcV9HX0tiZzNjcEdtM1Vjc0VOalpfTUFZWEViNlBqRVo2eGRMUndrQUpVUWln?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://aeroin.net/criancas-visitam-aeroporto-de-marica-e-conhecem-rotina-da-aviacao-seguranca-e-oportunidades-profissionais/",
    "data": "2025-08-22",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -412,18 +412,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "foguetes"
-   ]
-  },
-  {
-   "id": "e802711db7",
-   "titulo": "Hotel Maricá: Codemar avança com obra do novo hotel que terá 166 apartamentos; confira! - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVk9xeEFpRjFpWUZhN0otZHY0Nmt4cnFMNkhPUnlBY050RzZsNjY0QlQ5LWc1UTI3V1o4Si1pMTVEa3lNTVBpWEc0aEtWZHdJVm5VTmFITk40T3p4dE1BV01fQko1MXZxbXExSk1BS2JubVh4VUFWTlVTdElaZS1Fam5McC1ZWmhLZHNJb0U2cDFqQmJ1MWxzaFo1al9hZ3NrOUhpLXMxQjNVNUxldjRmQmpFYWtvWVdnLXJLeC16emZ4N1Mtanc?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/hotel-marica-codemar-avanca-com-obra-do-novo-hotel-que-tera-166-apartamentos-confira/",
-   "data": "2025-07-07",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "hoteis"
    ]
   },
   {
