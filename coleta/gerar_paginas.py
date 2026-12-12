@@ -82,7 +82,7 @@ h2{font:400 26px/1.1 var(--disp);text-transform:uppercase;margin:0 0 12px}
 .pill.warn{border-color:#B45309;color:#8A3F05}
 .big{font:400 clamp(56px,9vw,96px)/1 var(--disp);margin:14px 0 0}.big small{font:700 17px var(--body);display:block;color:var(--muted-fg)}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font:400 20px var(--disp);text-transform:uppercase;text-decoration:none;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);background:var(--hot);color:#fff}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font:400 20px var(--disp);text-transform:uppercase;text-decoration:none;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--hot);background:var(--ink);color:var(--paper)}
 .btn.alt{background:var(--card);color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:18px}
 .card{background:var(--card);border:2px solid var(--ink);padding:18px 20px}
