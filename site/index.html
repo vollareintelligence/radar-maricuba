@@ -182,10 +182,10 @@ nav.menu a.mob-only{display:none}
 .cta-main{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
   min-height:48px;padding:10px 22px;
-  background:var(--hot);color:#111;
+  background:var(--ink);color:var(--paper);
   font-family:var(--disp);font-size:20px;text-transform:uppercase;letter-spacing:.5px;
   text-decoration:none;border:2px solid var(--ink);
-  box-shadow:4px 4px 0 var(--ink);
+  box-shadow:4px 4px 0 var(--hot);
   transition:transform .15s var(--ease),box-shadow .15s var(--ease),background-color .15s var(--ease);
 }
 .cta-main:hover{background:var(--ink);color:var(--paper);transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--hot)}
@@ -299,10 +299,10 @@ section>.wrap>h2::before{content:".";color:var(--hot)}
   cursor:pointer;
   transition:background-color .15s var(--ease),color .15s var(--ease),transform .12s var(--ease);
 }
-.seg button:hover,.btn:hover{background:var(--hot);color:#111}
+.seg button:hover,.btn:hover{background:var(--ink);color:var(--paper)}
 .seg button:active,.btn:active{transform:translateY(1px)}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-.btn.primary{background:var(--hot);color:#111;border-color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--paper);border-color:var(--ink);box-shadow:4px 4px 0 var(--hot)}
 input[type=search],select{
   font:inherit;font-weight:700;font-size:15px;
   min-height:44px;padding:8px 12px;border-radius:0;
@@ -490,7 +490,7 @@ ul.rec li{background:var(--card);border:1.5px solid var(--ink);border-radius:0;p
   padding:8px 12px;cursor:pointer;min-height:44px;margin-bottom:6px;
   transition:background-color .15s var(--ease),color .15s var(--ease);
 }
-.pod .ver:hover,.pod .ver:focus-visible{background:var(--hot);color:#111}
+.pod .ver:hover,.pod .ver:focus-visible{background:var(--ink);color:var(--paper)}
 .pod .of{font-size:12px;margin-bottom:8px}
 .pod .deg{
   width:100%;color:#fff;font-family:var(--disp);
@@ -685,7 +685,7 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
     display:inline-flex;align-items:center;justify-content:center;flex:none;
     min-height:44px;padding:0 13px;
     font-family:var(--disp);font-size:17px;text-transform:uppercase;letter-spacing:.5px;
-    background:var(--hot);color:#111;border:2px solid var(--paper);cursor:pointer;
+    background:var(--ink);color:var(--paper);border:2px solid var(--hot);cursor:pointer;
   }
   nav.menu{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding-bottom:10px}
   header.top.open nav.menu{display:flex}
@@ -707,7 +707,7 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
     font-family:var(--disp);font-size:20px;line-height:1.1;text-transform:uppercase;
     text-decoration:none;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--hot);
   }
-  .atalhos a.zap{background:var(--hot);color:#111;grid-column:1/-1}
+  .atalhos a.zap{background:var(--ink);color:var(--paper);border-color:var(--hot);grid-column:1/-1}
   .stats{margin-top:-26px;gap:10px}
   .stat{padding:12px 14px}
   .mapbox{height:400px}
@@ -973,10 +973,10 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
     <div class="t3d-top"><b>Maricá em 3D</b><span>As obras paralisadas sobre o relevo da cidade. Gire, aproxime e compare o satélite de 2016 com o mapa de hoje.</span><a href="terreno/" target="_blank" rel="noopener">Tela cheia ↗</a></div>
     <div class="t3d-box">
       <img src="terreno/capa.webp" alt="Maquete 3D de Maricá vista do mar, com a serra, as lagoas e a orla" loading="lazy">
-      <button type="button" class="t3d-on" aria-label="Explorar Maricá em 3D aqui na página">Toque para explorar o 3D</button>
+      <button type="button" class="t3d-on" aria-label="Explorar Maricá em 3D aqui na página"><span>Toque para explorar o 3D</span></button>
     </div>
   </div>
-  <style>.t3d{margin:14px 0 22px}.t3d-top{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-bottom:10px}.t3d-top b{font-size:1.25em}.t3d-top span{flex:1 1 320px;opacity:.85}.t3d-top a{color:var(--hot);font-weight:700;white-space:nowrap}.t3d-box{position:relative;height:min(72vh,600px);min-height:360px;border-radius:8px;overflow:hidden;background:#111}.t3d-box img,.t3d-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;display:block}.t3d-on{position:absolute;inset:0;z-index:2;width:100%;height:100%;border:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.55));color:#fff;font:inherit;font-weight:700;font-size:1.05em;display:flex;align-items:flex-end;justify-content:center;padding-bottom:22px;cursor:pointer}.t3d-on:focus-visible{outline:3px solid var(--hot);outline-offset:-3px}.t3d.ativo .t3d-on{display:none}</style>
+  <style>.t3d{margin:14px 0 22px}.t3d-top{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-bottom:10px}.t3d-top b{font-size:1.25em}.t3d-top span{flex:1 1 320px;opacity:.85}.t3d-top a{color:var(--hot-text);font-weight:700;white-space:nowrap}.t3d-box{position:relative;height:min(72vh,600px);min-height:360px;border:2px solid var(--ink);overflow:hidden;background:#111}.t3d-box img,.t3d-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;display:block}.t3d-on{position:absolute;inset:0;z-index:2;width:100%;height:100%;border:0;background:none;color:var(--paper);font:inherit;display:flex;align-items:flex-end;justify-content:center;padding-bottom:24px;cursor:pointer}.t3d-on span{background:var(--ink);color:var(--paper);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--hot);padding:10px 18px;font-family:var(--disp);font-size:20px;text-transform:uppercase;letter-spacing:.5px}.t3d-on:hover span{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--hot)}.t3d-on:focus-visible{outline:3px solid var(--hot);outline-offset:-3px}.t3d.ativo .t3d-on{display:none}</style>
   <script>(function(){var r=document.getElementById('t3d'),box=r.querySelector('.t3d-box'),bt=r.querySelector('.t3d-on'),f;
   function carrega(){if(f)return;f=document.createElement('iframe');f.src='terreno/';f.title='Maricá em 3D: obras paralisadas sobre o relevo';f.allow='fullscreen';f.loading='eager';box.appendChild(f);f.onload=function(){var i=box.querySelector('img');if(i)i.remove()}}
   if('IntersectionObserver'in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){carrega();o.disconnect()}},{rootMargin:'300px'});o.observe(r)}else carrega();

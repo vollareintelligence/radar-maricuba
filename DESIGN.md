@@ -57,6 +57,7 @@ Fontes **self-hosted** em `site/fonts/` (carregamento instantâneo em 4G, zero d
 - **Hierarquia de Superfícies (sem poluição de sombras):**
   - **Sombra dura offset** (`5px 5px 0 var(--hot)` ou `4px 4px 0 var(--ink)`) reservada a elementos de destaque: Painel do Hero, KPIs de resumo (`.stat`), contadores do Gastômetro (`.gc`) e Pódio.
   - **Cards de dados densos** (rankings, tabelas, listas, filtros): borda limpa `2px solid var(--ink)` sem sombra pesada, usando divisores finos e espaço negativo.
+  - **Botões de ação (decisão do Theo, 11/12/2026):** CTA principal (`.cta-main`), `.btn.primary`, botão `Menu` do celular, atalho de WhatsApp e botões das páginas de vereador usam **fundo `Tinta` com texto `Papel` e o vermelho só na sombra dura** (`4px 4px 0 var(--hot)`) ou na borda. Hover de botões comuns também vira `Tinta`/`Papel`. Motivo: texto escuro ou branco sobre `--hot` (`#D93A1E`) dá ~4,1:1, abaixo do mínimo WCAG AA (4,5:1); `Papel` sobre `Tinta` dá 15,5:1. **Nunca texto sobre `--hot` em botão.**
   - **Unificação total:** `border-radius: 0` em toda a interface do Tema Cartaz (incluindo Promessas, Natal, Empresas, Tabelas e Modal de ficha), mantendo círculos apenas para avatares/fotos e marcadores semânticos de mapa.
 
 ---
