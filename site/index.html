@@ -969,11 +969,18 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
 <section id="obras"><div class="wrap">
   <h2>Mapa das obras de Maricá</h2>
   <p class="lead">Todas as obras que a Prefeitura publica com localização: concluídas, em andamento e paralisadas. A situação é a que o próprio órgão declara. Toque num ponto para ver o que é, onde fica e a fonte oficial.</p>
-  <a class="card terreno3d" href="terreno/" aria-label="Abrir Maricá em 3D: obras paralisadas sobre o relevo da cidade">
-    <img src="terreno/capa.webp" width="640" height="300" loading="lazy" alt="Maquete 3D de Maricá vista do mar, com a serra, as lagoas e a orla">
-    <span><b>Novo: Maricá em 3D</b>As obras paralisadas sobre o relevo da cidade, com passeio guiado. Compare o satélite de 2016 com o mapa de hoje. <u>Abrir o mapa 3D →</u></span>
-  </a>
-  <style>.terreno3d{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:center;padding:12px;margin:14px 0;text-decoration:none;color:inherit}.terreno3d img{width:100%;height:auto;border-radius:6px;display:block}.terreno3d b{display:block;font-size:1.15em;margin-bottom:4px}.terreno3d u{display:inline-block;margin-top:8px;color:var(--hot);font-weight:700}.terreno3d:focus-visible{outline:3px solid var(--hot);outline-offset:2px}@media(max-width:600px){.terreno3d{grid-template-columns:1fr}}</style>
+  <div class="t3d" id="t3d">
+    <div class="t3d-top"><b>Maricá em 3D</b><span>As obras paralisadas sobre o relevo da cidade. Gire, aproxime e compare o satélite de 2016 com o mapa de hoje.</span><a href="terreno/" target="_blank" rel="noopener">Tela cheia ↗</a></div>
+    <div class="t3d-box">
+      <img src="terreno/capa.webp" alt="Maquete 3D de Maricá vista do mar, com a serra, as lagoas e a orla" loading="lazy">
+      <button type="button" class="t3d-on" aria-label="Explorar Maricá em 3D aqui na página">Toque para explorar o 3D</button>
+    </div>
+  </div>
+  <style>.t3d{margin:14px 0 22px}.t3d-top{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-bottom:10px}.t3d-top b{font-size:1.25em}.t3d-top span{flex:1 1 320px;opacity:.85}.t3d-top a{color:var(--hot);font-weight:700;white-space:nowrap}.t3d-box{position:relative;height:min(72vh,600px);min-height:360px;border-radius:8px;overflow:hidden;background:#111}.t3d-box img,.t3d-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;display:block}.t3d-on{position:absolute;inset:0;z-index:2;width:100%;height:100%;border:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.55));color:#fff;font:inherit;font-weight:700;font-size:1.05em;display:flex;align-items:flex-end;justify-content:center;padding-bottom:22px;cursor:pointer}.t3d-on:focus-visible{outline:3px solid var(--hot);outline-offset:-3px}.t3d.ativo .t3d-on{display:none}</style>
+  <script>(function(){var r=document.getElementById('t3d'),box=r.querySelector('.t3d-box'),bt=r.querySelector('.t3d-on'),f;
+  function carrega(){if(f)return;f=document.createElement('iframe');f.src='terreno/';f.title='Maricá em 3D: obras paralisadas sobre o relevo';f.allow='fullscreen';f.loading='eager';box.appendChild(f);f.onload=function(){var i=box.querySelector('img');if(i)i.remove()}}
+  if('IntersectionObserver'in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){carrega();o.disconnect()}},{rootMargin:'300px'});o.observe(r)}else carrega();
+  bt.addEventListener('click',function(){carrega();r.classList.add('ativo')});})();</script>
   <div class="big3" id="oTot"></div>
   <div class="controls"><div class="seg" id="oSit" role="group" aria-label="Filtrar o mapa por situação"></div></div>
   <div class="legend" id="oLeg" style="margin:0 0 10px"></div>
