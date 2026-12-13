@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-12T10:40:22Z",
+ "coletadoEm": "2026-12-13T08:48:00Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 48,
+ "total": 49,
  "itens": [
   {
    "id": "a7623c6694",
@@ -139,6 +139,18 @@
    ]
   },
   {
+   "id": "f9c19f0bd1",
+   "titulo": "Maricá: Hotel N13, projeto de Niemeyer, deve iniciar obras em 2026 - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWmd4d3JSdDNzcVUtNnpWU3FtNUlPT3RZQlItT1FUZlh4Rm9vZzJBSVdDMVdCVzVveHNLaW9PN3o2VjJtWlg4cUUxVU92Q0Fya182NkxjQzR3WTdQXzhlWUhSWmZuMkZtRWc1VGY2eUpIdjg1RzVFeXl4R05Ud043Z01BbkxHSTFjaGdHcUpTYnl0R3VleFh0YlZQbmUwNjhuaXcyMGFuWm1IckRaLTFxQ2s0VTgtenNQOVVCb1JJM2xJVVdsWlQxcEl3?oc=5",
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/quaqua-afirma-que-obras-do-hotel-n13-projetado-por-oscar-niemeyer-comecam-ainda-em-2026/",
+   "data": "2026-08-06",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
+   "temas": [
+    "hoteis"
+   ]
+  },
+  {
    "id": "9e918058d0",
    "titulo": "“Veja e creia”: Quaquá mostra obras do MARAEY e anuncia novas contratações - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzRjazVjV3JzeUg0eUVxTGtTY0x5TExaZkhuYU96ZUMyVmRYc1BaZFRES3NMaFBFQnJHQkk3T0wtTnRHdUxoSjBpMlE0dzBFT2ZQZ2U0NEFTN3h1VmREOEZHOTVTZGs1SURjQ1l2NmxfNURfNzdUdkhveEdPQ2hLb2w1T0MwSWpza291bjhQRV9ROVc1ZUNybHcyS2hueHJMOE9VdExPaWl5U2w2MjNzaV8zUTQ?oc=5",
@@ -148,18 +160,6 @@
    "dominioVeiculo": "https://maricainfo.com",
    "temas": [
     "hoteis"
-   ]
-  },
-  {
-   "id": "7df1a12f20",
-   "titulo": "VLT de Maricá avança com Licença Prévia para projeto da CODEMAR - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVRKU3V1aW55T29OZnFvUHRSNlJnMDlfcGt0MUZDSTIycDdjZmhqR1B4Qll5QXJBdkliVE1OVjEyVXRQVzU3YVU3WlpuZTUzTngxQ3E3UTZaUTF2cHRKbGo5QU0yenVFQVBjNjBFSWdKUE1LS0s3LUVqaE1mc3I3Y19LVXp5OWhaZ2RwcA?oc=5",
-   "linkOriginal": "https://maricainfo.com/transporte/vlt-de-marica-avanca-com-licenca-previa-ambiental/",
-   "data": "2026-07-11",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "vlt"
    ]
   },
   {
@@ -307,13 +307,13 @@
    ]
   },
   {
-   "id": "1bdf926006",
-   "titulo": "Maricá terá teleféricos em Ponta Negra - A Tribuna RJ",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1lJWHNSbEJiTlJtZTEtOHUtQXZ3MThOakVVamNBV1pFaXZMc1VmNjQ0VUVTN2VFY29tMDVPNE5CMS1fV2dudG5DZTBNN1lydXM2YVEyLWdOejlSNGxyOFlfU3ZwejBSeHZDRHR5OWRuTDlOY1dtanlzVU00eUFOTzRR?oc=5",
-   "linkOriginal": "https://www.atribunarj.com.br/materia/marica-tera-telefericos-em-ponta-negra",
+   "id": "aa3ea2fe6b",
+   "titulo": "Prefeitura de Maricá firma acordo para instalação de teleféricos em Ponta Negra - O Dia",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjQxbzNfZ3VwaUN6NUtNUzVYdTF0Ni1ScWIySTRTUFJ5dm1aNjNZdXpXbFBTUnpCVWx6MjdjWnFjdS1DckpvTWRPUzhpMUhpRjZCZmlILURKekxZcmN0SUpmLTJ6ZkwzZWk1dzVydXpWZ1NaNV9lMG1qTXFGRjg2eko4V3JCV2NlcjdXWG91bTF1eEdYbGk5OWpJYjdrTDFSV1AxUU1wYTdRTmhtR3BTc2szZHBLd09raEFCNEdVcWgwdllmU19EVWhB0gHPAUFVX3lxTE9XeklrUnpCTUlfNnR5RWJIbmd1bk1weDFucUZ6bUgtWkwtSndVWVk4UkJRSEw3YkRBdDJ2dW9GT2Q1Z1NNT0xZNENVUjBsWUZQd2pkb3I3MklfQldNLTRNbXhQMVhZdW80MHNFSS1reXNZd0o3RHBFQXR0RFNJYnlpZnVfTExoakNGaC15YzBTX2pWTC02LTZpeU1KQ2cxWUdFNUY3LVF1QUxSRE9ocGZBZVlsUmUxYmhOU21RbExMaVVrOHp2WGx0MndtakxJRQ?oc=5",
+   "linkOriginal": "https://odia.ig.com.br/marica/2025/12/7181084-prefeitura-de-marica-firma-acordo-para-instalacao-de-telefericos-em-ponta-negra.html",
    "data": "2025-12-17",
-   "veiculo": "A Tribuna RJ",
-   "dominioVeiculo": "https://www.atribunarj.com.br",
+   "veiculo": "O Dia",
+   "dominioVeiculo": "https://odia.ig.com.br",
    "temas": [
     "vlt"
    ]
@@ -406,7 +406,7 @@
    "id": "61ade27153",
    "titulo": "Crianças visitam Aeroporto de Maricá e conhecem rotina da aviação, segurança e oportunidades profissionais - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWNVTkUzcWFSMDFVUWhYYzNPR1FrZlpIam1ZWE5WTGs2YVhKenVJbkZfcTBYeVk0MWx4Y2lPVFdwS0VLZ3hnRGtpcFo3QkJEd0xaWnlHX0xTVUlyYUZQOFdnZUhJS2ZwenU3Mi05SnNmenR0d094WGRvRlJqVFVfNUxFSWd6b0JseXZMejdidWxRcHBIdU9xX0dfS2JnM2NwR20zVWNzRU5qWl9NQVlYRWI2UGpFWjZ4ZExSd2tBSlVRaWfSAcMBQVVfeXFMTUljVU5FM3FhUjAxVVFoWGMzT0dRa2ZaSGptWVhOVkxrNmFYSnp1SW5GX3EwWHlZNDFseGNpT1RXcEtFS2d4Z0RraXBaN0JCRHdMWlp5R19MU1VJcmFGUDhXZ2VISUtmcHp1NzItOUpzZnp0dHdPeFhkb0ZSalRVXzVMRUlnem9CbHl2THo3YnVsUXBwSHVPcV9HX0tiZzNjcEdtM1Vjc0VOalpfTUFZWEViNlBqRVo2eGRMUndrQUpVUWln?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://aeroin.net/criancas-visitam-aeroporto-de-marica-e-conhecem-rotina-da-aviacao-seguranca-e-oportunidades-profissionais/",
    "data": "2025-08-22",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -439,13 +439,13 @@
    ]
   },
   {
-   "id": "6ee57c658e",
-   "titulo": "Com obras terminando, Aeroporto de Maricá-RJ abre licitação para concessão de uso de novos hangares - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlYtX0JlYldRSVZ6MmN5eGJUM29fQjhYVU40ZTdLMVhuMndpVklmTU5VRWQ0UGpjSW1Eakkya0RTTmk2MGhRN3hJem9CTGtHbjlZQ0JvSXV4dEZLUElkLXN0Nk5EOGxoRE9rdlVMSW5JLTR4dmtWUkpoMjBia19XYThYaE0yQllHVDMxWGRGVUhzMGQwVlgxQ3c2N3FTWVFWWUc4YTZ3eDBvNWhfX1RpbzVSdExxWmg1UlHSAboBQVVfeXFMT2ZWLV9CZWJXUUlWejJjeXhiVDNvX0I4WFVONGU3SzFYbjJ3aVZJZk1OVUVkNFBqY0ltRGpJMmtEU05pNjBoUTd4SXpvQkxrR245WUNCb0l1eHRGS1BJZC1zdDZORDhsaERPa3ZVTEluSS00eHZrVlJKaDIwYmtfV2E4WGhNMkJZR1QzMVhkRlVIczBkMFZYMUN3NjdxU1lRVllHOGE2d3gwbzVoX19UaW81UnRMcVpoNVJR?oc=5",
-   "linkOriginal": null,
+   "id": "1e23db2ae8",
+   "titulo": "Aeroporto de Maricá abre licitação para concessão de uso de novos hangares - Aeroflap",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1M1U0hqc2xybEpiTHVLODVETmdINWtrVzJ2eGhBbHJoWGZfbDdubjFLVi14Z0x1aGRISm8zdXdJMW1lOUdyenIxSmVteVNVeFJUMnotaGktZnU3XzhvZ202QzUyZWduMU9iTzd2T0F5R2hjbGt2Z2VsX05LRmZCNTgtNGpWZnpSZnN6LU1FQ2xBQjZlcVVzcVBtYzFnZTJpSHdZVS1R?oc=5",
+   "linkOriginal": "https://www.aeroflap.com.br/aeroporto-de-marica-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
    "data": "2025-06-20",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
+   "veiculo": "Aeroflap",
+   "dominioVeiculo": "https://www.aeroflap.com.br",
    "temas": [
     "aeroporto"
    ]
@@ -466,7 +466,7 @@
    "id": "798a0b7373",
    "titulo": "Aeroporto de Maricá (RJ) bate recorde de 40 mil movimentações e cresce como polo logístico na região - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1N3VDZOeWVpbUx3Njh1M1YwcUpMdzExdWpFdHpqY0IxczVPOUQyNXZBWC1STnpNa1BJSFNOMHlPYW5mUWJ0d3QwMGh2OVRFSkkzbDViZnFhcEZlaG5NcGhEeTdJaDNYUmtXSVdwQ1czdGM3cHpES3Q2NzFrZW50OXRaemhQUnhUNXFvbk9sQnQ1Zm1UbUdIYmc0VktIS2o2UFZLWnFPZ1ppdU0tcDlhRWVQckl2NHg5QXfSAboBQVVfeXFMTTdTd1Q2TnllaW1MdzY4dTNWMHFKTHcxMXVqRXR6amNCMXM1TzlEMjV2QVgtUk56TWtQSUhTTjB5T2FuZlFidHd0MDBodjlURUpJM2w1YmZxYXBGZWhuTXBoRHk3SWgzWFJrV0lXcENXM3RjN3B6REt0Njcxa2VudDl0WnpoUFJ4VDVxb25PbEJ0NWZtVG1HSGJnNFZLSEtqNlBWS1pxT2daaXVNLXA5YUVlUHJJdjR4OUF3?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-rj-bate-recorde-de-40-mil-movimentacoes-e-cresce-como-polo-logistico-na-regiao/",
    "data": "2025-05-26",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -499,10 +499,22 @@
    ]
   },
   {
+   "id": "9a7205a989",
+   "titulo": "Quaquá anuncia corredor VLT como um dos novos projetos para o aniversário de Maricá - Diário do Rio",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGhER0NGM0dVT09tMEludjl6c1JjaWRVUUNRTER4NXhrQUpQc0xEVHdLSFJyUVZLS0VIME1VekotRlFPZnY2emxfcHI1RmJIb0RHd1UtdFNxa0Z2TVgyR0k5TllUOHpQSkljYzBZYnVmaFpNU1hyckRfdzUtLVc5LUJUcUxnRkp6X2FFOGtlUkdDWjdHMkM1RjBfSkxuUTB5d2ZXakc3b1BIaTlFVjJneHFBcENWUzBRSEhHakN3WQ?oc=5",
+   "linkOriginal": "https://www.diariodorio.com/quaqua-anuncia-corredor-vlt-como-um-dos-novos-projetos-para-o-aniversario-de-marica/index.html",
+   "data": "2025-04-15",
+   "veiculo": "Diário do Rio",
+   "dominioVeiculo": "https://www.diariodorio.com",
+   "temas": [
+    "vlt"
+   ]
+  },
+  {
    "id": "9eca568e90",
    "titulo": "Maricá (RJ) inicia estudo para viabilidade do Teleférico na Pedra de Inoã - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMVNVTmVSY2tlVm1leXZrZEc2bkd3YzQ5SUZYMnE2ZjZ3VVMyUlo4d0RhRXJEY1NMUXlMVy1LVWpvTGh3WGc2c3Nmc21NLXBCWVR5ck9pOXVaMkJ6NV9mejdoc0ZZNzR3dloyX1dib1VNbWZfb3V5bkVJbEFWcFBYMlFXRUpyZ2Rlb2hsWVp5Y1VLcnBMdnJhM1J2RjBPOF9HQm5wT1NoQVRKTExHVXRYZUdrU3g?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-rj-inicia-estudo-para-viabilidade-do-teleferico-na-pedra-de-inoa/",
    "data": "2025-04-15",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
