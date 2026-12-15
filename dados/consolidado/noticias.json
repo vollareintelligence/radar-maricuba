@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-14T09:02:43Z",
+ "coletadoEm": "2026-12-15T07:52:34Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 49,
+ "total": 48,
  "itens": [
   {
    "id": "a7623c6694",
@@ -178,7 +178,7 @@
    "id": "a144d434a2",
    "titulo": "Maricá-RJ apresenta expansão do aeroporto e programa de formação de pilotos durante o Aviação Day da ANAC - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemM3clp1R29HU0pLVmc0QVpKZkd5aERNT3NWUXF6ejViRDdhZjNvajF0LXZ5M05iZ0h3bkF4ZFA0UGx1S0I3eVIySWFpVXhzbDYwZjFoVS1fSGhNUzV4Tzk2SVByX0xyZEFDbk8xemFCcUdiV25qQUE0cFJSYmpEQWdFNDFGM0tnd3RSUWQtcVRNelRkUWdrakRjQXFnTGFPTjNzNlYwbWJHNld0V1dYa2lMNVZNb1BBLTdZLWlWaUFPcVHSAcMBQVVfeXFMT3pjN3JadUdvR1NKS1ZnNEFaSmZHeWhETU9zVlFxeno1YkQ3YWYzb2oxdC12eTNOYmdId25BeGRQNFBsdUtCN3lSMklhaVV4c2w2MGYxaFUtX0hoTVM1eE85NklQcl9McmRBQ25PMXphQnFHYlduakFBNHBSUmJqREFnRTQxRjNLZ3d0UlFkLXFUTXpUZFFna2pEY0FxZ0xhT04zczZWMG1iRzZXdFdXWGtpTDVWTW9QQS03WS1pVmlBT3FR?oc=5",
-   "linkOriginal": "https://aeroin.net/marica-rj-apresenta-expansao-do-aeroporto-e-programa-de-formacao-de-pilotos-durante-o-aviacao-day-da-anac/",
+   "linkOriginal": null,
    "data": "2026-07-06",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -322,7 +322,7 @@
    "id": "56aff5e5d7",
    "titulo": "Prefeitura de Maricá amplia Aeroporto Municipal e anuncia formação de pilotos e mecânicos de aeronaves por meio do Passaporte Universitário - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQU1c0dlhfWmxjMWt3cXV6S1Rpb2FrTGFJZ2VlVXhfWWhRd2NNejExWGVJWmczRFgtbWFLQmNIazFkcW1SbEd6R08zUDdLMnVJRHA3SC1jSUlEMkVJdmh3dUZ4RkNYdHMtc0VSMVdVOGZNei1TdjE0WFlQd0Jkd2h6NWI3NVNYYVNGTHJ4RjlZMzkyUXNRaGJKM1d4N25ZcFloRjUwZzY0enRfWUNVVDE4N3Eyd3JOYW5hSnAtOHlFRkVlTE9Ldi1wYjQtVW9veEQ5VGpycGk1VFVHczhhRGJ2T05fRGt2aWFmZnZ4eHhYUjhxRGZmakV2NjRYcWdNUXBaTDNpZk9sNTk?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.marica.rj.gov.br/noticia/prefeitura-de-marica-amplia-aeroporto-municipal-e-anuncia-formacao-de-pilotos-e-mecanicos-de-aeronaves-por-meio-do-passaporte-universitario/",
    "data": "2025-12-10",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -379,18 +379,6 @@
    ]
   },
   {
-   "id": "7cbf03f921",
-   "titulo": "Maricá avança em projeto para instalação de base de lançamentos espaciais nas Ilhas Maricás - Prensa de Babel",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTXpaNmthbXRtemN1MnkwUTBYUTNnZHRTOHNWQTFVZzg0S19EYlFNTW8zR0h3LVo4c2FISGxzcFMzSXE0a3lIZzVOb09iTy14MXdJSUdaMTAyX0p6QUV1UHhBZWlzTVIzOEw0Q1R6TDRiMUdaU3RKT3NoTkFKMjZpeUZJYw?oc=5",
-   "linkOriginal": "https://prensadebabel.com.br/marica-base-lancamentos-espaciais-ilhas-maricas/",
-   "data": "2025-08-22",
-   "veiculo": "Prensa de Babel",
-   "dominioVeiculo": "https://prensadebabel.com.br",
-   "temas": [
-    "foguetes"
-   ]
-  },
-  {
    "id": "2eaa5f9b84",
    "titulo": "Maricá investe no futuro: projeto de base de lançamento de satélites ganha força na cidade - ErreJota Notícias",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa3NYMTVVWTZQcHZHRVFPVllkNnFQT0QxaFpNUlozNy1sb1VMQVJ3NVF6U2VMSTNEN1pIZXZKalY5S0x0NHQzNWZUUmdwMkZNUU5Sakc2M0E2SWxvNEN4ZUlnUEt4Rk1LN1FxbXdoZlA0c0VkNDVEVXlkdVdPWmZ6c1pEdWw4eURxQnphZEktVFlJb2JfeVFkWkgtdG93cVRKTGFpTThZR3hpYTEwX0YtWExWLUJMdlZPRFV1VmVfdw?oc=5",
@@ -418,7 +406,7 @@
    "id": "803e53494a",
    "titulo": "Maricá é destaque na Folha de São Paulo com projeto para construção de base de lançamentos de foguetes - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanBzM3M0bW1OdmtTTWFxd0FtQUZLWXhMVWVGNTVBdTE1cnk1a0JqV3Q1ZUQxSUpjWUlhME1rNTdCTGIycVhQRWU1cjctMmRIQm93ODNsZzl6bVJuZVJWNUkyWC1EVzBmUWFURmU1aTNQa2pzVm1BTHBvaUo0UXRDQWEtX2hhMl9VcjEtNkxqR2o3YUZGbEptbGRNWlBYTHNVa0dOS2p0aVBNWGFRcnZyTmFNN2ZhazZtOUZfZWZKdktCYlJlQU1zbjhXcDFSTDZDTktUVzh0Zw?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-e-destaque-na-folha-de-sao-paulo-com-projeto-para-construcao-de-base-de-lancamentos-de-foguetes/",
    "data": "2025-08-10",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -442,7 +430,7 @@
    "id": "1e23db2ae8",
    "titulo": "Aeroporto de Maricá abre licitação para concessão de uso de novos hangares - Aeroflap",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1M1U0hqc2xybEpiTHVLODVETmdINWtrVzJ2eGhBbHJoWGZfbDdubjFLVi14Z0x1aGRISm8zdXdJMW1lOUdyenIxSmVteVNVeFJUMnotaGktZnU3XzhvZ202QzUyZWduMU9iTzd2T0F5R2hjbGt2Z2VsX05LRmZCNTgtNGpWZnpSZnN6LU1FQ2xBQjZlcVVzcVBtYzFnZTJpSHdZVS1R?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.aeroflap.com.br/aeroporto-de-marica-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
    "data": "2025-06-20",
    "veiculo": "Aeroflap",
    "dominioVeiculo": "https://www.aeroflap.com.br",
@@ -490,7 +478,7 @@
    "id": "a03f25535c",
    "titulo": "Maricá na rota do vinho? Quaquá anuncia rótulo com nome da cidade e a construção de uma vinícola-hotel - Extra online",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ29BYk9lUUJtb1o4ZlR3VVhjaVNCaXlXanB2OXRHbXlHTVY1YTAtRUdma3ZlZk9GcEI3WkVYcHZ6MEtVWHplUkNZS1FlenFsUmtqMWdOeGlSWG9OU0Y0UmQxQm0zeHJVbHNtYUxXX0hnOC1ndHM5M2ZmV2llaFRmSmphTUN1QlpNeENIbjRpdm1UcGhhU1BiVjlPVFd0Y2lHYWR0NmJ4cHVWU2ZIbS1KemdPd3ZfRjA2a0lzeUliMnYtUTFGb01jRmxvdGY0T2R4dTdEeUhhYzk1emNFMzRLcFNGTHpqQmstaVV6QjRMNU5RZGZIRWlWXy1n0gGIAkFVX3lxTFBOb1BBYlJMMm85VUhqX3VlVWZjRWhEYTQ3YXE1RnZ4dEw3Uk1EWFI2MFYwZGRIT3lXUDlvdjREa2g3dXJaNU1zZGRNV0c1VGVQZTl0dmJxLU5PbXpqQXp6N0ttVXRYU0hSYlBDNzdETFYyTnpuUGxNUG5IWHdaYzlVbDhNU1dKU1VNZFY3MnZtbUVtelUzaUxCOWtHSnduLTdWcXpybUw5WmdHVXhqNTlpQ0NNQkpDbFlRdWZReEhWTzVjelZzVWRKZ25rUExDTTEyVTF4cVV2cDJOTzd0U3o1Y2Nvb010NzlVYW10Y3IyYk9uUDRwZUVPVkI5NkFfbU92a3JCbDh0UQ?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://extra.globo.com/rio/cidades/marica/noticia/2025/05/marica-na-rota-do-vinho-quaqua-anuncia-rotulo-com-nome-da-cidade-e-a-construcao-de-uma-vinicola-hotel.ghtml",
    "data": "2025-05-02",
    "veiculo": "Extra online",
    "dominioVeiculo": "https://extra.globo.com",
@@ -514,7 +502,7 @@
    "id": "9eca568e90",
    "titulo": "Maricá (RJ) inicia estudo para viabilidade do Teleférico na Pedra de Inoã - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMVNVTmVSY2tlVm1leXZrZEc2bkd3YzQ5SUZYMnE2ZjZ3VVMyUlo4d0RhRXJEY1NMUXlMVy1LVWpvTGh3WGc2c3Nmc21NLXBCWVR5ck9pOXVaMkJ6NV9mejdoc0ZZNzR3dloyX1dib1VNbWZfb3V5bkVJbEFWcFBYMlFXRUpyZ2Rlb2hsWVp5Y1VLcnBMdnJhM1J2RjBPOF9HQm5wT1NoQVRKTExHVXRYZUdrU3g?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-rj-inicia-estudo-para-viabilidade-do-teleferico-na-pedra-de-inoa/",
    "data": "2025-04-15",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
