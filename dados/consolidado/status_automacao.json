@@ -1,36 +1,34 @@
 {
-  "verificadoEm": "2026-12-16 01:49 BRT",
+  "verificadoEm": "2026-12-16 06:15 BRT",
   "verificadoData": "2026-12-16",
   "noticias": {
     "ok": true,
     "codigo": 0,
-    "resumo": "NOTICIAS: 48 itens; falhas: 0",
+    "resumo": "NOTICIAS: 49 itens; falhas: 0",
     "erro": ""
   },
   "fontes": {
     "prefeitura_dados_abertos": {
       "url": "https://transparencia.marica.rj.gov.br/governo-digital/dados-abertos/links-e-arquivos",
-      "ok": false,
-      "status": 0,
-      "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "ok": true,
+      "status": 200
     },
     "prefeitura_despesas": {
       "url": "https://transparencia.marica.rj.gov.br/e-cidade/despesas/padrao",
-      "ok": false,
-      "status": 0,
-      "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "ok": true,
+      "status": 200
     },
     "prefeitura_servidores": {
       "url": "https://transparencia.marica.rj.gov.br/e-cidade/servidores",
       "ok": false,
-      "status": 0,
-      "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "status": 404,
+      "erro": "HTTP 404"
     },
     "prefeitura_sancoes": {
       "url": "https://transparencia.marica.rj.gov.br/sancoes-administrativas",
       "ok": false,
-      "status": 0,
-      "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "status": 404,
+      "erro": "HTTP 404"
     },
     "camara_sicam": {
       "url": "https://marica.sicam.app/areapublica",
