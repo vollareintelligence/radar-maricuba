@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-17T01:29:45Z",
+ "coletadoEm": "2026-12-17T16:47:16Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 49,
+ "total": 45,
  "itens": [
   {
    "id": "a7623c6694",
@@ -16,18 +16,6 @@
    "dominioVeiculo": "https://www.firjan.com.br",
    "temas": [
     "foguetes"
-   ]
-  },
-  {
-   "id": "160fe05e11",
-   "titulo": "Vereadora pede rede de esgoto e de água para rua do Parque Nanci, em Maricá - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUlBBR01TeVlvSmdod3l3eVJSYUR1VzhReWR3WXh3SHBydm5ISEVha05YVW51NmczeW5Fd0RTb1BhUHlYVXVJdjU5UXpWcFZ4M0Iwbk13akNtQW5XeUJOaV81YmpSTHgwRTU4Sy1VZlVVckozVWRtNDI1NFdsTDlwZER6bjNoT19EM2FV?oc=5",
-   "linkOriginal": "https://maricainfo.com/bairros/vereadora-pede-rede-esgoto-agua-parque-nanci-marica/",
-   "data": "2026-11-26",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "esgoto"
    ]
   },
   {
@@ -50,18 +38,6 @@
    "data": "2026-10-29",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
-   "temas": [
-    "asfalto"
-   ]
-  },
-  {
-   "id": "9be2e4b5ec",
-   "titulo": "Maricá avança com mais de 7 km de asfalto em Itaipuaçu - Jornal O Fluminense",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLWhvYXpQZHZyTkxNblloMDFFRFI1UjZkaEo5N2ZNUzVqcVVYQ1ZZSTVYdlJFWC1WdW1xOFVIWUI3TXJha0dvUGYxbUpTZWVOQVVWNUNGYlNDek9TYUZfdHRzeXZ6Rjl4QXJFOEJKYjMzQ2pmcnQtQkdhdEtpQjB4N2hzTTFqWmdYdFE?oc=5",
-   "linkOriginal": "https://ofluminense.com.br/marica-sete-quilometros-asfalto-jardim-atlantico-leste/",
-   "data": "2026-10-17",
-   "veiculo": "Jornal O Fluminense",
-   "dominioVeiculo": "https://ofluminense.com.br",
    "temas": [
     "asfalto"
    ]
@@ -112,18 +88,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "esgoto"
-   ]
-  },
-  {
-   "id": "9f4618d3a1",
-   "titulo": "Maricá, cidade dormitório já era; vem aí Plaza Shopping, MARAEY e Hotel - gbnews.com.br",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2pWTDNuX0VqRFlZMFhsY0J5MFBJblpsdkZIVHVuN3ZENUNtejd4QXI3al96WXZRQzdzd3JiX2xWd0JYQm16ZF95NjNGZU9CdXNGYVNjUE5CTVU0RG9kOFhrekU2MGRxWXBfOE11aEswdm1iT1hYd1lpNHpYQzdOYTJ1NzZncDdBb0lxbHBtRmJpSE82N1Rvdk5NemFmTkpPNmdsaE1OTmloUGhGbG5aLXhPN2Q3anZ1TGhITFB3VXdUTUpP?oc=5",
-   "linkOriginal": "https://www.gbnews.com.br/single-post/maric%C3%A1-cidade-dormit%C3%B3rio-j%C3%A1-era-vem-a%C3%AD-plaza-shopping-maraey-e-hotel",
-   "data": "2026-08-18",
-   "veiculo": "gbnews.com.br",
-   "dominioVeiculo": "https://www.gbnews.com.br",
-   "temas": [
-    "hoteis"
    ]
   },
   {
@@ -190,7 +154,7 @@
    "id": "7df1a12f20",
    "titulo": "VLT de Maricá avança com Licença Prévia para projeto da CODEMAR - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVRKU3V1aW55T29OZnFvUHRSNlJnMDlfcGt0MUZDSTIycDdjZmhqR1B4Qll5QXJBdkliVE1OVjEyVXRQVzU3YVU3WlpuZTUzTngxQ3E3UTZaUTF2cHRKbGo5QU0yenVFQVBjNjBFSWdKUE1LS0s3LUVqaE1mc3I3Y19LVXp5OWhaZ2RwcA?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://maricainfo.com/transporte/vlt-de-marica-avanca-com-licenca-previa-ambiental/",
    "data": "2026-07-11",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
@@ -202,7 +166,7 @@
    "id": "a144d434a2",
    "titulo": "Maricá-RJ apresenta expansão do aeroporto e programa de formação de pilotos durante o Aviação Day da ANAC - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemM3clp1R29HU0pLVmc0QVpKZkd5aERNT3NWUXF6ejViRDdhZjNvajF0LXZ5M05iZ0h3bkF4ZFA0UGx1S0I3eVIySWFpVXhzbDYwZjFoVS1fSGhNUzV4Tzk2SVByX0xyZEFDbk8xemFCcUdiV25qQUE0cFJSYmpEQWdFNDFGM0tnd3RSUWQtcVRNelRkUWdrakRjQXFnTGFPTjNzNlYwbWJHNld0V1dYa2lMNVZNb1BBLTdZLWlWaUFPcVHSAcMBQVVfeXFMT3pjN3JadUdvR1NKS1ZnNEFaSmZHeWhETU9zVlFxeno1YkQ3YWYzb2oxdC12eTNOYmdId25BeGRQNFBsdUtCN3lSMklhaVV4c2w2MGYxaFUtX0hoTVM1eE85NklQcl9McmRBQ25PMXphQnFHYlduakFBNHBSUmJqREFnRTQxRjNLZ3d0UlFkLXFUTXpUZFFna2pEY0FxZ0xhT04zczZWMG1iRzZXdFdXWGtpTDVWTW9QQS03WS1pVmlBT3FR?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://aeroin.net/marica-rj-apresenta-expansao-do-aeroporto-e-programa-de-formacao-de-pilotos-durante-o-aviacao-day-da-anac/",
    "data": "2026-07-06",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -316,18 +280,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "esgoto"
-   ]
-  },
-  {
-   "id": "6cd0439ac4",
-   "titulo": "Maricá planeja teleférico no Farol de Ponta Negra - A Seguir Niterói",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDdlMzFSd3dXSkcwTkFzZ0pVYjZicnZLclhsQ1pJRHh5OVU3c3dSdVA4UUljU083S2J3THg1R0FHOUFKMnFCaGdZS1BuYVo2MUhJLXJENHNSLUJHWXVOS0lISTNwTERlZU5UV3ducTlkekY2OEpObkxadEV0RExTc1VXSkpQWE1KSXBORTYwX1dIaTg?oc=5",
-   "linkOriginal": "https://aseguirniteroi.com.br/noticias/marica-planeja-teleferico-no-farol-de-ponta-negra/",
-   "data": "2025-12-26",
-   "veiculo": "A Seguir Niterói",
-   "dominioVeiculo": "https://aseguirniteroi.com.br",
-   "temas": [
-    "vlt"
    ]
   },
   {
