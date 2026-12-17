@@ -1,11 +1,35 @@
 {
- "coletadoEm": "2026-12-17T16:47:16Z",
+ "coletadoEm": "2026-12-17T23:43:22Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 45,
+ "total": 48,
  "itens": [
+  {
+   "id": "993eea1cef",
+   "titulo": "Maricá realiza desapropriações em plano que prevê novo terminal no aeroporto e ligação com a RJ-106 - Maricá Info",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3Z3SXNkZlV6N3B2cjA5MXg1YkxjdXZOZC1WOE9SVWNEMnRENXJNXzRWZU5nWnhSNkJBSkxUU2pta3FVRWxqZV94blB0LVFyLW45UVVySmZmUFhvS0ZrMGI2dlNqVGw2MFFwY1AtWGVIRFNRQUhVVW85c2Q2RFdnOTBvamxTeU9lX0I1RTZjbmpQWVJoTlpmX1dvS0hCWWY4UUJEaHNFa3NUT21oQWxCY1MydElTZDNpTVlxaTRfd1dfOEo5R3ZXbHdGd0s?oc=5",
+   "linkOriginal": "https://maricainfo.com/noticias/marica-realiza-desapropriacoes-em-plano-que-preve-novo-terminal-no-aeroporto-e-ligacao-com-a-rj-106/",
+   "data": "2026-12-17",
+   "veiculo": "Maricá Info",
+   "dominioVeiculo": "https://maricainfo.com",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
+   "id": "a93aa432ab",
+   "titulo": "Maricá prevê ampliar aeroporto e criar acesso direto à RJ-106 - ErreJota Notícias",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXExUkl3S3pPamZqT0ZkR2Z3cHhwS2ozNWJmeWdkNXZHNl9NSDNTSjZuSkNuX2NUQzNhWHZsYmZzRTJNcnlNSkpUa3BvY1BQc1M5MUhoRTZJdWFmOTVETmdRNnVPakJ3RGtLQVZHX1ZOd3VueGt5c2ZXZlVocmxMeUx4YXNhMkF6TFFpZnp6ZEs3dl84TWJQUFBB?oc=5",
+   "linkOriginal": "https://errejotanoticias.com.br/marica-preve-ampliar-aeroporto-e-criar-acesso-direto-a-rj-106/",
+   "data": "2026-12-17",
+   "veiculo": "ErreJota Notícias",
+   "dominioVeiculo": "https://errejotanoticias.com.br",
+   "temas": [
+    "aeroporto"
+   ]
+  },
   {
    "id": "a7623c6694",
    "titulo": "Firjan SENAI conclui projeto que mapeou a biodiversidade das Ilhas Maricás e alcançou mais de 22 mil pessoas - Firjan",
@@ -38,6 +62,18 @@
    "data": "2026-10-29",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
+   "temas": [
+    "asfalto"
+   ]
+  },
+  {
+   "id": "9be2e4b5ec",
+   "titulo": "Maricá avança com mais de 7 km de asfalto em Itaipuaçu - Jornal O Fluminense",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLWhvYXpQZHZyTkxNblloMDFFRFI1UjZkaEo5N2ZNUzVqcVVYQ1ZZSTVYdlJFWC1WdW1xOFVIWUI3TXJha0dvUGYxbUpTZWVOQVVWNUNGYlNDek9TYUZfdHRzeXZ6Rjl4QXJFOEJKYjMzQ2pmcnQtQkdhdEtpQjB4N2hzTTFqWmdYdFE?oc=5",
+   "linkOriginal": "https://ofluminense.com.br/marica-sete-quilometros-asfalto-jardim-atlantico-leste/",
+   "data": "2026-10-17",
+   "veiculo": "Jornal O Fluminense",
+   "dominioVeiculo": "https://ofluminense.com.br",
    "temas": [
     "asfalto"
    ]
