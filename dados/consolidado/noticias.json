@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-18T16:26:30Z",
+ "coletadoEm": "2026-12-18T23:47:27Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 46,
+ "total": 45,
  "itens": [
   {
    "id": "993eea1cef",
@@ -28,18 +28,6 @@
    "dominioVeiculo": "https://errejotanoticias.com.br",
    "temas": [
     "aeroporto"
-   ]
-  },
-  {
-   "id": "a7623c6694",
-   "titulo": "Firjan SENAI conclui projeto que mapeou a biodiversidade das Ilhas Maricás e alcançou mais de 22 mil pessoas - Firjan",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2ZJRUJNcGZuZUx3TnVqTXMyNGVfVkUxSTAtSmZIWDNxeTVJTl82QlJ4OElzNkpZQ2tUYkRMb3VSTlhpMzhKX0NmNHZaa29ldFVPaTdxRVNlSzFDaHoyLVJLcHRpQ25yUUdTNVN4el9rSlI5RjMtaEVYNGpybGNqNUVBWE1BOU9XcndFaU80ZVNjZ3ppSFpLai1sX1pTQlBvV3lxUFRpNGpvaDJydkpSVVBEQ2FrNGswMFFkMmpxRk4?oc=5",
-   "linkOriginal": "https://www.firjan.com.br/noticias/firjan-senai-conclui-projeto-que-mapeou-biodiversidade-das-ilhas-maricas-e-alcancou-mais",
-   "data": "2026-12-14",
-   "veiculo": "Firjan",
-   "dominioVeiculo": "https://www.firjan.com.br",
-   "temas": [
-    "foguetes"
    ]
   },
   {
