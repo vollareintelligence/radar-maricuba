@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-17T23:43:22Z",
+ "coletadoEm": "2026-12-18T16:26:30Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 48,
+ "total": 46,
  "itens": [
   {
    "id": "993eea1cef",
@@ -43,18 +43,6 @@
    ]
   },
   {
-   "id": "67404629ab",
-   "titulo": "Plaza Maricá Shopping deve ser inaugurado em 2028 e terá cinema, hotel e cerca de 100 lojas - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaGU3N0w3SFlmU09aUmE0bG1GemNWYUs3ZkFmTlVCOU4wMmdjQ0VHd3oyem5PSXN2LVJWa1RCclNLSTNzal9xdGtKTkIyM05TSFVwalNhX0JkM05tY2dpX0FEaXpDUTdwenNXUnlmc3IwVU1HcXZCUDNUb0lKOFdDdFk1SmZvclFiVUY4dmgzY3FXSHR5NVozZ19PZm1nWER2c2RaeV8xdXA5SGVTR0RHT3dibmdNNTNYVVdULWs4WFE?oc=5",
-   "linkOriginal": "https://maricainfo.com/economia/plaza-marica-shopping-deve-ser-inaugurado-em-2028-e-tera-cinema-hotel-e-cerca-de-100-lojas/",
-   "data": "2026-11-06",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "hoteis"
-   ]
-  },
-  {
    "id": "837c8b26ce",
    "titulo": "Maricá intensifica obras de pavimentação e drenagem no Jardim Atlântico Leste, em Itaipuaçu - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2xwaHhKN1l1dlU4T3M4dWdqdnprVG9OQ0o3ellpakhvNy1wZEdQZnE0RWVmRkt6TVRzbFRhaFNJdmM3dWg5X3g3dkhHa19YeG94TUx6N05Fb0g4TnFYb2lmai15YzlDV0dRQmtrdUtxdHkzSjJUdnNsNDdJVHVtM0E3VFlHSW1RVzlKZkZ3V3lKeXpfTG1hQ1JhRXMtYXZXSFlYM016YnZ6UklrSHdkbGM2OG9DZE05ZGZlUDRLcGtMNW04VlFZ?oc=5",
@@ -62,18 +50,6 @@
    "data": "2026-10-29",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
-   "temas": [
-    "asfalto"
-   ]
-  },
-  {
-   "id": "9be2e4b5ec",
-   "titulo": "Maricá avança com mais de 7 km de asfalto em Itaipuaçu - Jornal O Fluminense",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLWhvYXpQZHZyTkxNblloMDFFRFI1UjZkaEo5N2ZNUzVqcVVYQ1ZZSTVYdlJFWC1WdW1xOFVIWUI3TXJha0dvUGYxbUpTZWVOQVVWNUNGYlNDek9TYUZfdHRzeXZ6Rjl4QXJFOEJKYjMzQ2pmcnQtQkdhdEtpQjB4N2hzTTFqWmdYdFE?oc=5",
-   "linkOriginal": "https://ofluminense.com.br/marica-sete-quilometros-asfalto-jardim-atlantico-leste/",
-   "data": "2026-10-17",
-   "veiculo": "Jornal O Fluminense",
-   "dominioVeiculo": "https://ofluminense.com.br",
    "temas": [
     "asfalto"
    ]
