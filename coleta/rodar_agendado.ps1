@@ -12,8 +12,11 @@ function Log($m) { "$(Get-Date -Format 'HH:mm:ss') $m" | Tee-Object -FilePath $l
 Log 'inicio'
 git checkout -q -- dados site 2>&1 | Out-Null
 git checkout -q Designer-Eleitoral 2>&1 | Out-Null
-git pull -q --ff-only origin Designer-Eleitoral 2>&1 | ForEach-Object { Log $_ }
-if ($LASTEXITCODE -ne 0) { Log 'FALHA: git pull'; exit 1 }
+# Esta copia so serve para coletar: comeca sempre igual ao GitHub. Uma coleta antiga que nao subiu
+# e refeita agora, entao nao trava mais o robo (foi o que parou a coleta de 12/12 a 17/12).
+git fetch -q origin Designer-Eleitoral 2>&1 | ForEach-Object { Log $_ }
+if ($LASTEXITCODE -ne 0) { Log 'FALHA: git fetch'; exit 1 }
+git reset -q --hard origin/Designer-Eleitoral 2>&1 | ForEach-Object { Log $_ }
 
 # Camara, Prefeitura e noticias do site da Camara sao independentes: se uma falhar, a outra ainda publica.
 $ok = 0
@@ -42,6 +45,9 @@ git diff --cached --quiet
 if ($LASTEXITCODE -eq 0) { Log 'sem mudancas; nada a publicar'; exit 0 }
 
 git -c user.name='Lupa Marica (auto)' -c user.email='lupa@local' commit -q -m ("chore(auto): coleta Camara+Prefeitura (" + (Get-Date -Format 'yyyy-MM-dd HH:mm') + ")")
+# A rotina na nuvem pode ter publicado noticias durante a coleta: encaixa por cima antes de enviar.
+git pull -q --rebase origin Designer-Eleitoral 2>&1 | ForEach-Object { Log $_ }
+if ($LASTEXITCODE -ne 0) { git rebase --abort 2>&1 | Out-Null; Log 'FALHA: conflito com a nuvem; a proxima rodada refaz'; exit 1 }
 git push -q origin Designer-Eleitoral 2>&1 | ForEach-Object { Log $_ }
 if ($LASTEXITCODE -ne 0) { Log 'FALHA: git push'; exit 1 }
 Log 'publicado'
