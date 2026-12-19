@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-18T23:47:27Z",
+ "coletadoEm": "2026-12-19T15:33:16Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 45,
+ "total": 44,
  "itens": [
   {
    "id": "993eea1cef",
@@ -62,18 +62,6 @@
    "data": "2026-10-16",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
-   "temas": [
-    "asfalto"
-   ]
-  },
-  {
-   "id": "798f15a00a",
-   "titulo": "Quaquá reforça meta de concluir pavimentação de todas as ruas de Maricá até 2028: “maior pacote de obras da história” - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbFhnUnRNSXBGaFZfOUs2NGJwTG9BMzNVWnMwWGtjbUh2UEg4RTlKa1ZwbjRpMG9XVHl3XzlrN3lqSnM1RGp5MmtQSmJSTnJEM25TWFJDdUcwRjQ2R2NJSDBZR3hpMld4T1p5V1RCcnZsM2ZaZmxvLTdCcU9ieWl3VklzRDB1N21tdjZWQTZlYks4WWx3MFN4VDQzb3AwYjJfWnd2LV9TVktsenBKc0hHN1FoRVRNM3U4bkpPck93bVkyNXVNMndRMU4xWUw4ZExWZkdjSEdsODJQR0Np?oc=5",
-   "linkOriginal": "https://maricainfo.com/obras/quaqua-reforca-meta-de-concluir-pavimentacao-de-todas-as-ruas-de-marica-ate-2028-maior-pacote-de-obras-da-historia/",
-   "data": "2026-10-06",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
    "temas": [
     "asfalto"
    ]
@@ -327,6 +315,7 @@
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
    "temas": [
+    "aeroporto",
     "roda"
    ]
   },
