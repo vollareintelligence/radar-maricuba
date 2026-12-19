@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-19T15:33:16Z",
+ "coletadoEm": "2026-12-19T23:14:42Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 44,
+ "total": 43,
  "itens": [
   {
    "id": "993eea1cef",
@@ -79,6 +79,18 @@
    ]
   },
   {
+   "id": "9f4618d3a1",
+   "titulo": "Maricá, cidade dormitório já era; vem aí Plaza Shopping, MARAEY e Hotel - gbnews.com.br",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2pWTDNuX0VqRFlZMFhsY0J5MFBJblpsdkZIVHVuN3ZENUNtejd4QXI3al96WXZRQzdzd3JiX2xWd0JYQm16ZF95NjNGZU9CdXNGYVNjUE5CTVU0RG9kOFhrekU2MGRxWXBfOE11aEswdm1iT1hYd1lpNHpYQzdOYTJ1NzZncDdBb0lxbHBtRmJpSE82N1Rvdk5NemFmTkpPNmdsaE1OTmloUGhGbG5aLXhPN2Q3anZ1TGhITFB3VXdUTUpP?oc=5",
+   "linkOriginal": "https://www.gbnews.com.br/single-post/maric%C3%A1-cidade-dormit%C3%B3rio-j%C3%A1-era-vem-a%C3%AD-plaza-shopping-maraey-e-hotel",
+   "data": "2026-08-18",
+   "veiculo": "gbnews.com.br",
+   "dominioVeiculo": "https://www.gbnews.com.br",
+   "temas": [
+    "hoteis"
+   ]
+  },
+  {
    "id": "612ab5b684",
    "titulo": "Maricá anuncia hotel de 25 andares projetado por Niemeyer - Poder360",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONzdmTXFYeXlwS2RiSGYzZ0tsZU9rd0dXWW0yVHo5eE9ucDRqM09KVWpuTVczeGU2d2pNYWpaTjA5RVltQXV2c0NOU25yX29lUVlVa09Fek9IbVRITklRWnBvcm5kZmdVLUl5bXd1NFo4Uzg1NTE2WlZ3Qm9qaTBFMTFpUjIwZWl0cjlwTG1OTUUwVXdzYy1sR0ozSE9SSEtO?oc=5",
@@ -148,18 +160,6 @@
    "dominioVeiculo": "https://maricainfo.com",
    "temas": [
     "vlt"
-   ]
-  },
-  {
-   "id": "a144d434a2",
-   "titulo": "Maricá-RJ apresenta expansão do aeroporto e programa de formação de pilotos durante o Aviação Day da ANAC - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemM3clp1R29HU0pLVmc0QVpKZkd5aERNT3NWUXF6ejViRDdhZjNvajF0LXZ5M05iZ0h3bkF4ZFA0UGx1S0I3eVIySWFpVXhzbDYwZjFoVS1fSGhNUzV4Tzk2SVByX0xyZEFDbk8xemFCcUdiV25qQUE0cFJSYmpEQWdFNDFGM0tnd3RSUWQtcVRNelRkUWdrakRjQXFnTGFPTjNzNlYwbWJHNld0V1dYa2lMNVZNb1BBLTdZLWlWaUFPcVHSAcMBQVVfeXFMT3pjN3JadUdvR1NKS1ZnNEFaSmZHeWhETU9zVlFxeno1YkQ3YWYzb2oxdC12eTNOYmdId25BeGRQNFBsdUtCN3lSMklhaVV4c2w2MGYxaFUtX0hoTVM1eE85NklQcl9McmRBQ25PMXphQnFHYlduakFBNHBSUmJqREFnRTQxRjNLZ3d0UlFkLXFUTXpUZFFna2pEY0FxZ0xhT04zczZWMG1iRzZXdFdXWGtpTDVWTW9QQS03WS1pVmlBT3FR?oc=5",
-   "linkOriginal": "https://aeroin.net/marica-rj-apresenta-expansao-do-aeroporto-e-programa-de-formacao-de-pilotos-durante-o-aviacao-day-da-anac/",
-   "data": "2026-07-06",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aeroporto"
    ]
   },
   {
@@ -507,18 +507,6 @@
    "data": "2025-04-11",
    "veiculo": "DefesaNet",
    "dominioVeiculo": "https://www.defesanet.com.br",
-   "temas": [
-    "aviões"
-   ]
-  },
-  {
-   "id": "e50ab0c215",
-   "titulo": "'Nova Embraer' brasileira mira fábrica em Maricá, no Rio de Janeiro - AIRWAY",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmI0bHg4UjdLTlNBSzRJU3ZadUFnbk9TODdHN1UzUjNHVTVzSUlhU3hEN1ZfY01qMFZCV25pUF85N2kyTkhRNmR0NHZTUnlQbld0SFZTY0duWXBkM2owRWR1YmQ2QU45QUt1T0VSRjNGN0xibjg4d2plaEx3U0hhOUxwTUJXQ3FhaVduMGZIOXE0QmtqQmc?oc=5",
-   "linkOriginal": "https://www.airway.com.br/nova-embraer-brasileira-mira-fabrica-em-marica-no-rio-de-janeiro/",
-   "data": "2025-04-10",
-   "veiculo": "AIRWAY",
-   "dominioVeiculo": "https://www.airway.com.br",
    "temas": [
     "aviões"
    ]
