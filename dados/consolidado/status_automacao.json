@@ -1,6 +1,6 @@
 {
-  "verificadoEm": "2026-12-19 20:14 BRT",
-  "verificadoData": "2026-12-19",
+  "verificadoEm": "2026-12-20 12:44 BRT",
+  "verificadoData": "2026-12-20",
   "noticias": {
     "ok": true,
     "codigo": 0,
@@ -15,9 +15,8 @@
     },
     "prefeitura_despesas": {
       "url": "https://transparencia.marica.rj.gov.br/e-cidade/despesas/padrao",
-      "ok": false,
-      "status": 500,
-      "erro": "HTTP 500"
+      "ok": true,
+      "status": 200
     },
     "prefeitura_servidores": {
       "url": "https://transparencia.marica.rj.gov.br/e-cidade/servidores",
