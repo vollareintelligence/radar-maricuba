@@ -38,7 +38,8 @@ MESES_PT = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho',
 
 meses = []
 for m, g in st[st.id.isin(tit)].groupby('m'):
-    n_sess = g.data.nunique()
+    # Bases anteriores podem não trazer os IDs; nas novas, duas sessões num dia contam separadas.
+    n_sess = g['id_sessao' if 'id_sessao' in g else 'data'].nunique()
     fechado = m < ultima[:7]
     if not fechado or n_sess < MIN_SESSOES:
         continue

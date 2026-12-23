@@ -1,142 +1,220 @@
-import os
-import json
+"""Atualiza o índice de sessões do SICAM sem substituir o último CSV íntegro."""
 import csv
-import urllib.request
+import json
+import os
+import sys
+import tempfile
 import time
-from datetime import datetime
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
-import os as _os, time as _time
-from pathlib import Path as _P
-ROOT = str(_P(__file__).resolve().parents[2])
-CACHE_DIR = _os.environ.get('LUPA_CACHE_DIR', _os.path.join(ROOT, 'dados', 'cache'))
-OUTPUT_DIR = _os.path.join(ROOT, 'dados', 'brutos')
-_os.makedirs(CACHE_DIR, exist_ok=True)
-_os.makedirs(OUTPUT_DIR, exist_ok=True)
+ROOT = Path(__file__).resolve().parents[2]
+CACHE_DIR = Path(os.environ.get('LUPA_CACHE_DIR', ROOT / 'dados' / 'cache'))
+OUTPUT_DIR = ROOT / 'dados' / 'brutos'
+PRIMEIRO_ANO = 2025
+try:
+    BRASILIA = ZoneInfo('America/Sao_Paulo')
+except ZoneInfoNotFoundError:
+    # O Windows pode não ter a base IANA no ambiente Python. Brasília usa UTC−3.
+    BRASILIA = timezone(timedelta(hours=-3), 'BRT')
 
-def _fresco(path, horas):
-    """Cache válido se existe e tem menos de `horas` horas."""
-    return _os.path.exists(path) and (_time.time() - _os.path.getmtime(path)) < horas * 3600
-USER_AGENT = 'RadarMaricuba/0.1 (coleta de dados publicos; contato: theobarros.com.br)'
-HEADERS = {'User-Agent': USER_AGENT}
-
-def fetch_json(url, cache_filename):
-    cache_path = os.path.join(CACHE_DIR, cache_filename)
-    if _fresco(cache_path, 6):
-        with open(cache_path, 'r', encoding='utf-8') as f:
-            return json.load(f)
-    
-    print(f"Fetching {url} -> {cache_filename}")
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read().decode('utf-8'))
-    
-    with open(cache_path, 'w', encoding='utf-8') as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-    
-    time.sleep(2.5)
-    return data
-
-sessoes_all = []
-
-for ano in [2025, 2026]:
-    url = f'https://marica.sicam.app/integracao/?Pautas/{ano}/Json'
-    data = fetch_json(url, f'pautas_{ano}.json')
-    lista = data.get('Lista', [])
-    print(f"Ano {ano}: {len(lista)} sessoes encontradas.")
-    
-    for item in lista:
-        id_sessao = item.get('Id')
-        tipo = item.get('Tipo', '')
-        raw_data = item.get('Data', '')
-        
-        # Split Data and Hora
-        partes = raw_data.split(' - ')
-        data_str = partes[0].strip() if len(partes) > 0 else ''
-        hora_str = partes[1].strip() if len(partes) > 1 else ''
-        
-        numero = item.get('Numero', '')
-        presidente = item.get('Presidente', '')
-        
-        # Pauta
-        arq_pauta = item.get('Arquivo') or ''
-        tem_pauta = 'sim' if arq_pauta or item.get('Pauta') else 'não'
-        url_pauta = ''
-        if arq_pauta:
-            url_pauta = f"https://marica.sicam.app{arq_pauta}" if arq_pauta.startswith('/') else arq_pauta
-        elif item.get('Pauta'):
-            p = item.get('Pauta')
-            url_pauta = f"https://marica.sicam.app{p}" if p.startswith('/') else p
-
-        # Ata
-        caminho_ata = (item.get('CaminhoAta') or '').strip()
-        tem_ata = 'sim' if caminho_ata else 'não'
-        url_ata = caminho_ata
-
-        # Presenca
-        ficha = (item.get('Ficha') or '').strip()
-        tem_presenca = 'sim' if ficha else 'não'
-        url_presenca = f"https://marica.sicam.app{ficha}" if ficha.startswith('/') else ficha
-
-        # Votacao
-        votacao_campo = (item.get('Votacao') or '').strip()
-        tem_votacao = 'sim' if votacao_campo else 'não'
-        url_votacao = f"https://marica.sicam.app/areapublica/?votacao/{id_sessao}" if tem_votacao == 'sim' else ''
-
-        sessoes_all.append({
-            'id_sessao': id_sessao,
-            'data': data_str,
-            'hora': hora_str,
-            'tipo': tipo,
-            'numero': numero,
-            'presidente': presidente,
-            'tem_pauta': tem_pauta,
-            'tem_ata': tem_ata,
-            'tem_presenca': tem_presenca,
-            'tem_votacao': tem_votacao,
-            'url_pauta': url_pauta,
-            'url_ata': url_ata,
-            'url_presenca': url_presenca,
-            'url_votacao': url_votacao
-        })
-
-# Sort sessions chronologically
-def parse_date_sort(s):
-    try:
-        d = s['data']
-        dia, mes, ano = d.split('/')
-        h = s['hora'] if s['hora'] else '00:00:00'
-        return datetime.strptime(f"{ano}-{mes}-{dia} {h}", "%Y-%m-%d %H:%M:%S")
-    except Exception:
-        return datetime.min
-
-sessoes_all.sort(key=parse_date_sort)
-
-csv_path = os.path.join(OUTPUT_DIR, 'sessoes.csv')
-fieldnames = [
+SICAM = 'https://marica.sicam.app'
+HEADERS = {'User-Agent': 'RadarMaricuba/0.1 (coleta de dados publicos; contato: theobarros.com.br)'}
+CAMPOS = (
     'id_sessao', 'data', 'hora', 'tipo', 'numero', 'presidente',
     'tem_pauta', 'tem_ata', 'tem_presenca', 'tem_votacao',
-    'url_pauta', 'url_ata', 'url_presenca', 'url_votacao'
-]
+    'url_pauta', 'url_ata', 'url_presenca', 'url_votacao',
+)
+CAMPOS_FONTE = ('Id', 'Data', 'Tipo', 'Numero', 'Presidente', 'Arquivo', 'Pauta', 'CaminhoAta', 'Ficha', 'Votacao')
 
-with open(csv_path, 'w', encoding='utf-8', newline='') as f:
-    writer = csv.DictWriter(f, fieldnames=fieldnames)
+
+def anos_da_coleta(agora=None):
+    if agora is not None and agora.utcoffset() is None:
+        raise ValueError('a referência de tempo precisa ter fuso horário')
+    ano = (agora.astimezone(BRASILIA) if agora is not None else datetime.now(BRASILIA)).year
+    if ano < PRIMEIRO_ANO:
+        raise ValueError(f'ano corrente {ano} anterior ao início da série ({PRIMEIRO_ANO})')
+    return range(PRIMEIRO_ANO, ano + 1)
+
+
+def id_valido(valor):
+    if type(valor) is int and valor > 0:
+        return valor
+    if isinstance(valor, str) and valor.isascii() and valor.isdecimal() and int(valor) > 0:
+        return int(valor)
+    raise ValueError('ID da sessão ausente ou inválido')
+
+
+def data_e_hora(raw):
+    if not isinstance(raw, str):
+        raise ValueError('data da sessão ausente ou inválida')
+    dia, _, hora = raw.partition(' - ')
+    dt = datetime.strptime(dia.strip(), '%d/%m/%Y')
+    hora = hora.strip()
+    if not hora:
+        return dt, ''
+    # O feed já publicou "1230" em uma sessão extraordinária (12:30:00).
+    if len(hora) == 4 and hora.isascii() and hora.isdecimal():
+        hora = hora[:2] + ':' + hora[2:]
+    partes = hora.split(':')
+    if len(partes) not in (2, 3) or any(
+        len(p) != 2 or not p.isascii() or not p.isdecimal() for p in partes
+    ):
+        raise ValueError(f'hora da sessão inválida: {hora!r}')
+    hh, mm, ss = map(int, partes if len(partes) == 3 else [*partes, '00'])
+    dt = dt.replace(hour=hh, minute=mm, second=ss)
+    return dt, dt.strftime('%H:%M:%S')
+
+
+def texto(item, chave):
+    valor = item.get(chave)
+    if valor is None:
+        return ''
+    if not isinstance(valor, str):
+        raise ValueError(f'campo {chave} deveria conter texto')
+    return valor.strip()
+
+
+def url_absoluta(url):
+    return SICAM + url if url.startswith('/') else url
+
+
+def linhas_do_feed(data, ano, ids_anteriores):
+    if not isinstance(data, dict) or not isinstance(data.get('Lista'), list):
+        raise ValueError('resposta do SICAM sem uma lista de sessões válida')
+    if 'Total' in data and (type(data['Total']) is not int or data['Total'] != len(data['Lista'])):
+        raise ValueError('total do SICAM não confere com a lista de sessões')
+    sessoes = {}
+    for pos, item in enumerate(data['Lista'], 1):
+        try:
+            if not isinstance(item, dict):
+                raise ValueError('registro não é um objeto')
+            id_sessao = id_valido(item.get('Id'))
+            dt, hora = data_e_hora(item.get('Data'))
+            if dt.year != ano:
+                raise ValueError(f'data de {dt.year} na resposta para {ano}')
+            if id_sessao in sessoes:
+                raise ValueError(f'ID {id_sessao} repetido')
+
+            pauta = texto(item, 'Arquivo') or texto(item, 'Pauta')
+            ata = texto(item, 'CaminhoAta')
+            ficha = texto(item, 'Ficha')
+            tem_votacao = bool(texto(item, 'Votacao'))
+            sessoes[id_sessao] = dt, {
+                'id_sessao': id_sessao,
+                'data': dt.strftime('%d/%m/%Y'),
+                'hora': hora,
+                'tipo': texto(item, 'Tipo'),
+                'numero': item.get('Numero', ''),
+                'presidente': texto(item, 'Presidente'),
+                'tem_pauta': 'sim' if pauta else 'não',
+                'tem_ata': 'sim' if ata else 'não',
+                'tem_presenca': 'sim' if ficha else 'não',
+                'tem_votacao': 'sim' if tem_votacao else 'não',
+                'url_pauta': url_absoluta(pauta),
+                'url_ata': ata,
+                'url_presenca': url_absoluta(ficha),
+                'url_votacao': f'{SICAM}/areapublica/?votacao/{id_sessao}' if tem_votacao else '',
+            }
+        except ValueError as exc:
+            raise ValueError(f'registro {pos}: {exc}') from exc
+
+    ausentes = ids_anteriores - sessoes.keys()
+    if ausentes:
+        exemplos = ', '.join(map(str, sorted(ausentes)[:5]))
+        raise ValueError(f'{len(ausentes)} sessão(ões) do CSV anterior ausente(s) (IDs: {exemplos})')
+    return sessoes
+
+
+def gravar_atomicamente(caminho, escrever):
+    caminho.parent.mkdir(parents=True, exist_ok=True)
+    temporario = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            dir=caminho.parent, prefix=f'.{caminho.name}.', suffix='.tmp',
+            mode='w', encoding='utf-8', newline='', delete=False,
+        ) as arquivo:
+            temporario = Path(arquivo.name)
+            escrever(arquivo)
+        # Fechar antes de substituir também evita um bloqueio de arquivo no Windows.
+        os.replace(temporario, caminho)
+    finally:
+        if temporario is not None:
+            temporario.unlink(missing_ok=True)
+
+
+def carregar_ano(ano, ids_anteriores):
+    cache = CACHE_DIR / f'pautas_{ano}.json'
+    if cache.exists() and 0 <= time.time() - cache.stat().st_mtime < 6 * 3600:
+        try:
+            return linhas_do_feed(json.loads(cache.read_text(encoding='utf-8')), ano, ids_anteriores)
+        except (ValueError, OSError) as exc:
+            print(f'Ano {ano}: cache recusado ({exc}); consultando a fonte.')
+
+    url = f'{SICAM}/integracao/?Pautas/{ano}/Json'
+    print(f'Ano {ano}: consultando {url}', flush=True)
+    pedido = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(pedido, timeout=20) as resposta:
+        data = json.load(resposta)
+    sessoes = linhas_do_feed(data, ano, ids_anteriores)
+    cache_validado = {
+        'Lista': [{chave: item.get(chave) for chave in CAMPOS_FONTE} for item in data['Lista']],
+        'Total': len(sessoes),
+    }
+    gravar_atomicamente(cache, lambda f: json.dump(cache_validado, f, ensure_ascii=False, indent=2))
+    time.sleep(2.5)
+    return sessoes
+
+
+def ler_historico(caminho):
+    historico = {}
+    if caminho.exists():
+        with caminho.open(encoding='utf-8', newline='') as arquivo:
+            leitor = csv.DictReader(arquivo)
+            if not {'id_sessao', 'data'}.issubset(leitor.fieldnames or ()):
+                raise ValueError('CSV anterior sem as colunas id_sessao e data')
+            for linha in leitor:
+                id_sessao = id_valido(linha['id_sessao'])
+                ano = datetime.strptime(linha['data'] or '', '%d/%m/%Y').year
+                historico.setdefault(ano, set()).add(id_sessao)
+    return historico
+
+
+def escrever_csv(arquivo, sessoes):
+    writer = csv.DictWriter(arquivo, fieldnames=CAMPOS)
     writer.writeheader()
-    writer.writerows(sessoes_all)
+    writer.writerows(linha for _, linha in sessoes)
 
-print(f"\nSalvo {len(sessoes_all)} sessoes em {csv_path}")
 
-# Breakdown by type
-tipos_count = {}
-for s in sessoes_all:
-    t = s['tipo']
-    tipos_count[t] = tipos_count.get(t, 0) + 1
+def main(agora=None):
+    destino = OUTPUT_DIR / 'sessoes.csv'
+    etapa = 'leitura do CSV anterior'
+    try:
+        historico = ler_historico(destino)
+        anos = anos_da_coleta(agora)
+        if set(historico).difference(anos):
+            raise ValueError('CSV anterior contém ano fora do intervalo da coleta')
+        sessoes = {}
+        for ano in anos:
+            etapa = f'consulta de {ano}'
+            lote = carregar_ano(ano, historico.get(ano, set()))
+            repetidos = sessoes.keys() & lote.keys()
+            if repetidos:
+                raise ValueError(f'ID {min(repetidos)} repetido em anos diferentes')
+            sessoes.update(lote)
+            print(f'Ano {ano}: {len(lote)} sessões válidas.')
+        ordem = sorted(sessoes.values(), key=lambda s: (s[0], s[1]['id_sessao']))
+        etapa = 'salvamento do CSV'
+        gravar_atomicamente(destino, lambda f: escrever_csv(f, ordem))
+    except (OSError, ValueError, csv.Error) as exc:
+        print(f'ERRO na {etapa}: {exc}. O CSV anterior não foi substituído.', file=sys.stderr)
+        return 1
 
-print("\nContagem por tipo de sessão:")
-for t, c in tipos_count.items():
-    print(f"  {t}: {c}")
+    print(f'Salvo {len(sessoes)} sessões em {destino}')
+    return 0
 
-# Check date gaps for 2026 Tuesdays/Wednesdays/etc. (Câmara usually has regular session days)
-print("\nVerificando sessões de 2026 próximas a outubro:")
-for s in sessoes_all:
-    if '/10/2026' in s['data'] or '/11/2026' in s['data']:
-        print(f"  ID {s['id_sessao']} | {s['data']} {s['hora']} | {s['tipo']} nº {s['numero']} | Votacao: {s['tem_votacao']}")
+
+if __name__ == '__main__':
+    sys.exit(main())
