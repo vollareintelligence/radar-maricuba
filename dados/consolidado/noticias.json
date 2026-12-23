@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-22T17:38:39Z",
+ "coletadoEm": "2026-12-23T00:36:33Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 44,
+ "total": 43,
  "itens": [
   {
    "id": "993eea1cef",
@@ -127,6 +127,18 @@
    ]
   },
   {
+   "id": "573b28e861",
+   "titulo": "Maricá-RJ apresenta expansão do aeroporto e projetos aeroespaciais na maior feira de aviação da América Latina - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU05WWEoxSWNENlVqOGF1cGx1VEpFeHJ4X3RlN1V1VGlfekpJbEtJeV9rN3AwTVg4S1ZPY1dNT0prdkRCSS01NDk3SU5GdURBWk95NWhieHBxaUxBTmNQUzFIRVIzSW1iZ2ZxamRyZ1dicGVDWm44Ujh2cjdIdXpleWpiWnpxSklhZE81XzRaTV9DQ01zcC1PRjZDZnJTNW5ibFpCYUFYUzhRYllUdWlCVnVNbW5xWnBudWpwSkhGNWwxdGF2ZVNEVXVB0gHKAUFVX3lxTE1TTlZYSjFJY0Q2VWo4YXVwbHVUSkV4cnhfdGU3VXVUaV96SklsS0l5X2s3cDBNWDhLVk9jV01PSmt2REJJLTU0OTdJTkZ1REFaT3k1aGJ4cHFpTEFOY1BTMUhFUjNJbWJnZnFqZHJnV2JwZUNabjhSOHZyN0h1emV5amJaenFKSWFkTzVfNFpNX0NDTXNwLU9GNkNmclM1bmJsWkJhQVhTOFFiWVR1aUJWdU1tbnFacG51anBKSEY1bDF0YXZlU0RVdUE?oc=5",
+   "linkOriginal": "https://aeroin.net/marica-rj-apresenta-expansao-do-aeroporto-e-projetos-aeroespaciais-na-maior-feira-de-aviacao-da-america-latina/",
+   "data": "2026-08-07",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
    "id": "f9c19f0bd1",
    "titulo": "Maricá: Hotel N13, projeto de Niemeyer, deve iniciar obras em 2026 - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWmd4d3JSdDNzcVUtNnpWU3FtNUlPT3RZQlItT1FUZlh4Rm9vZzJBSVdDMVdCVzVveHNLaW9PN3o2VjJtWlg4cUUxVU92Q0Fya182NkxjQzR3WTdQXzhlWUhSWmZuMkZtRWc1VGY2eUpIdjg1RzVFeXl4R05Ud043Z01BbkxHSTFjaGdHcUpTYnl0R3VleFh0YlZQbmUwNjhuaXcyMGFuWm1IckRaLTFxQ2s0VTgtenNQOVVCb1JJM2xJVVdsWlQxcEl3?oc=5",
@@ -151,18 +163,6 @@
    ]
   },
   {
-   "id": "a144d434a2",
-   "titulo": "Maricá-RJ apresenta expansão do aeroporto e programa de formação de pilotos durante o Aviação Day da ANAC - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemM3clp1R29HU0pLVmc0QVpKZkd5aERNT3NWUXF6ejViRDdhZjNvajF0LXZ5M05iZ0h3bkF4ZFA0UGx1S0I3eVIySWFpVXhzbDYwZjFoVS1fSGhNUzV4Tzk2SVByX0xyZEFDbk8xemFCcUdiV25qQUE0cFJSYmpEQWdFNDFGM0tnd3RSUWQtcVRNelRkUWdrakRjQXFnTGFPTjNzNlYwbWJHNld0V1dYa2lMNVZNb1BBLTdZLWlWaUFPcVHSAcMBQVVfeXFMT3pjN3JadUdvR1NKS1ZnNEFaSmZHeWhETU9zVlFxeno1YkQ3YWYzb2oxdC12eTNOYmdId25BeGRQNFBsdUtCN3lSMklhaVV4c2w2MGYxaFUtX0hoTVM1eE85NklQcl9McmRBQ25PMXphQnFHYlduakFBNHBSUmJqREFnRTQxRjNLZ3d0UlFkLXFUTXpUZFFna2pEY0FxZ0xhT04zczZWMG1iRzZXdFdXWGtpTDVWTW9QQS03WS1pVmlBT3FR?oc=5",
-   "linkOriginal": "https://aeroin.net/marica-rj-apresenta-expansao-do-aeroporto-e-programa-de-formacao-de-pilotos-durante-o-aviacao-day-da-anac/",
-   "data": "2026-07-06",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aeroporto"
-   ]
-  },
-  {
    "id": "59c7330d0d",
    "titulo": "Maricá apresenta projetos de ampliação do aeroporto e qualificação de jovens em encontro nacional da aviação - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdDMxR2ZxT1BQNGxuaFZ0dVRYcGhTSE5zNWZxdHdNcktPbzktdW9rdUhwbi1NVndpa2hCdzlPM0gzelZjMW55dURLblBHaERjY3FqWHFaMEVMX29YS3k5VktCTnJERmt5blRWLXNPV3VaZW5uSFNReFhJSGRzOFQwYm0za2l0a0wwa3JodHRIeEhPX3Z0b3BTd1BxN19vbGVMdHZPdkNZQnQ2Qm0yVDJWMElWSnJ5WkQzNEs2ZnFSaXJzNS1RWWFCTThxanNqU2oyUFBraGRCZEo3NG1lN2ZV?oc=5",
@@ -182,18 +182,6 @@
    "data": "2026-06-29",
    "veiculo": "Panrotas",
    "dominioVeiculo": "https://www.panrotas.com.br",
-   "temas": [
-    "hoteis"
-   ]
-  },
-  {
-   "id": "90a267d5a0",
-   "titulo": "Grupo português negocia construção de novo hotel resort em Maricá - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXpZX1N4SWtmc05ZMlEzbDFBV0Y0ckNtTHB3ZTd0ZkgyQVNpQUxDVXlLbDlORDFsM2hXY096MEg2NDVaeWRocWRaV3NVeGEzLWx2QzlYSWpnbUM3allfSmtSUEtkbjhOM083SmtRdkxZOTBmak1qSlZmZ1R1ZUhUVkg5ZjlVSkY4S25UaEktSTUxSFptR2d0eE9WWm5xekp1emtsQVNJNmpfdGZN?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/grupo-portugues-negocia-construcao-de-novo-hotel-resort-em-marica/",
-   "data": "2026-06-12",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
    "temas": [
     "hoteis"
    ]
@@ -283,13 +271,13 @@
    ]
   },
   {
-   "id": "1bdf926006",
-   "titulo": "Maricá terá teleféricos em Ponta Negra - A Tribuna RJ",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1lJWHNSbEJiTlJtZTEtOHUtQXZ3MThOakVVamNBV1pFaXZMc1VmNjQ0VUVTN2VFY29tMDVPNE5CMS1fV2dudG5DZTBNN1lydXM2YVEyLWdOejlSNGxyOFlfU3ZwejBSeHZDRHR5OWRuTDlOY1dtanlzVU00eUFOTzRR?oc=5",
-   "linkOriginal": "https://www.atribunarj.com.br/materia/marica-tera-telefericos-em-ponta-negra",
+   "id": "aa3ea2fe6b",
+   "titulo": "Prefeitura de Maricá firma acordo para instalação de teleféricos em Ponta Negra - O Dia",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjQxbzNfZ3VwaUN6NUtNUzVYdTF0Ni1ScWIySTRTUFJ5dm1aNjNZdXpXbFBTUnpCVWx6MjdjWnFjdS1DckpvTWRPUzhpMUhpRjZCZmlILURKekxZcmN0SUpmLTJ6ZkwzZWk1dzVydXpWZ1NaNV9lMG1qTXFGRjg2eko4V3JCV2NlcjdXWG91bTF1eEdYbGk5OWpJYjdrTDFSV1AxUU1wYTdRTmhtR3BTc2szZHBLd09raEFCNEdVcWgwdllmU19EVWhB0gHPAUFVX3lxTE9XeklrUnpCTUlfNnR5RWJIbmd1bk1weDFucUZ6bUgtWkwtSndVWVk4UkJRSEw3YkRBdDJ2dW9GT2Q1Z1NNT0xZNENVUjBsWUZQd2pkb3I3MklfQldNLTRNbXhQMVhZdW80MHNFSS1reXNZd0o3RHBFQXR0RFNJYnlpZnVfTExoakNGaC15YzBTX2pWTC02LTZpeU1KQ2cxWUdFNUY3LVF1QUxSRE9ocGZBZVlsUmUxYmhOU21RbExMaVVrOHp2WGx0MndtakxJRQ?oc=5",
+   "linkOriginal": "https://odia.ig.com.br/marica/2025/12/7181084-prefeitura-de-marica-firma-acordo-para-instalacao-de-telefericos-em-ponta-negra.html",
    "data": "2025-12-17",
-   "veiculo": "A Tribuna RJ",
-   "dominioVeiculo": "https://www.atribunarj.com.br",
+   "veiculo": "O Dia",
+   "dominioVeiculo": "https://odia.ig.com.br",
    "temas": [
     "vlt"
    ]
