@@ -548,6 +548,17 @@ ul.rec li{background:var(--card);border:1.5px solid var(--ink);border-radius:0;p
 #prefeitura .card a,#prefeitura details a{color:var(--hot-text)}
 #prefeitura .card .note,#prefeitura .card .source,#prefeitura details .note,#prefeitura details .source{color:var(--muted-fg)}
 #prefeitura .explain{background:#1D1B18;border-left:7px solid var(--hot)}
+#orcamento-2027{margin:18px 0 22px;scroll-margin-top:92px}
+.orcamento-kicker{margin:0 0 4px;color:var(--muted-fg);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.orcamento-titulo{margin:0;font:400 clamp(23px,4vw,36px)/1.12 var(--disp);text-transform:uppercase}
+.orcamento-metricas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px;margin:16px 0 10px}
+.orcamento-metricas div{min-width:0;padding:8px 0 9px;border-top:1px solid var(--line)}
+.orcamento-metricas dt{color:var(--muted-fg);font-weight:700}
+.orcamento-metricas dd{margin:2px 0 0;font:400 clamp(20px,3vw,30px)/1.2 var(--disp);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.orcamento-metricas .orcamento-funcao dd{font:700 clamp(17px,2.4vw,22px)/1.2 var(--body);font-variant-numeric:tabular-nums}
+#orcamento-2027 .source{margin:0}
+#orcamento-2027 a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:560px){.orcamento-metricas{grid-template-columns:1fr}}
 .big3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:12px 0 18px}
 .big3 .stat b{font-size:clamp(24px,3.2vw,32px)}
 
@@ -832,7 +843,7 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
       <div class="stamp" id="stamp"></div>
     </aside>
   </div>
-  <div class="atalhos" aria-label="Atalhos"><a href="#gastometro">Gastômetro</a><a href="#cidadao">Cidadão Fiscalizador</a><a href="#vereadores">Meu vereador</a><a href="/prefeitura/">Para onde vai o dinheiro</a><a href="/prefeitura/#empresas">Quem mais recebe</a><a href="#obras">Mapa das obras</a><a id="zap" class="zap" href="#" target="_blank" rel="noopener">Compartilhar no WhatsApp</a></div>
+  <div class="atalhos" aria-label="Atalhos"><a href="#gastometro">Gastômetro</a><a href="#cidadao">Cidadão Fiscalizador</a><a href="#vereadores">Meu vereador</a><a href="/prefeitura/">Para onde vai o dinheiro</a><a href="/prefeitura/#orcamento-2027">Orçamento de 2027</a><a href="/prefeitura/#empresas">Quem mais recebe</a><a href="#obras">Mapa das obras</a><a id="zap" class="zap" href="#" target="_blank" rel="noopener">Compartilhar no WhatsApp</a></div>
 </div></div>
 <div class="wrap"><div class="stats" id="stats" aria-label="Resumo da base"></div></div>
 
@@ -867,6 +878,7 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
 
 <section id="rankings"><div class="wrap">
   <h2>Rankings por indicador</h2>
+  <p class="note"><b>Sessões de <time datetime="2026-12-15">15/12/2026</time>:</b> o SICAM tem dois registros distintos para o mesmo dia. Consulte as votações da <a href="https://marica.sicam.app/areapublica/votacao/511" target="_blank" rel="noopener">sessão ordinária</a> e da <a href="https://marica.sicam.app/areapublica/votacao/512" target="_blank" rel="noopener">sessão extraordinária</a>.</p>
   <p class="lead">Não existe uma nota única, porque ela esconderia escolhas. Aqui cada indicador aparece separado, e você inverte a ordem quando quiser. Quem tem poucas sessões no período fica separado ao final, para não distorcer a comparação.</p>
   <div class="controls">
     <div class="seg" id="segInd" role="group" aria-label="Indicador"></div>
@@ -920,6 +932,18 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
 
 <section id="prefeitura"><div class="wrap">
   <h2>Prefeitura: para onde vai o dinheiro</h2>
+  <article class="card" id="orcamento-2027" aria-labelledby="orcamento-2027-titulo">
+    <p class="orcamento-kicker">Lei Orçamentária Anual</p>
+    <h3 class="orcamento-titulo" id="orcamento-2027-titulo">Orçamento inicial de 2027</h3>
+    <dl class="orcamento-metricas">
+      <div><dt>Receita estimada</dt><dd>R$ 9.178.023.781,57</dd></div>
+      <div><dt>Despesa fixada</dt><dd>R$ 8.834.362.330,35</dd></div>
+      <div class="orcamento-funcao"><dt>Educação (despesa por função)</dt><dd>R$ 1.971.962.848,15</dd></div>
+      <div class="orcamento-funcao"><dt>Saúde (despesa por função)</dt><dd>R$ 1.149.882.751,44</dd></div>
+    </dl>
+    <p class="note"><b>Orçamento não é pagamento.</b> A lei estima o que o município pode arrecadar e fixa quanto pode gastar. Educação e Saúde já fazem parte do total de despesas. A execução pode ser diferente.</p>
+    <p class="source">Fonte: <a href="https://www.marica.rj.gov.br/wp-content/uploads/2026/12/DOM_EXT_022_18-12-2026__.pdf#page=3" target="_blank" rel="noopener">Lei municipal nº 3.832/2026, arts. 2º, 5º e 7º</a>. Publicada em <time datetime="2026-12-18">18/12/2026</time>, com efeitos a partir de <time datetime="2027-01-01">01/01/2027</time>.</p>
+  </article>
   <p class="lead">Dados do portal da transparência da Prefeitura, em linguagem simples. Os valores de 2026 vão até a data da consulta e não são comparáveis a um ano fechado.</p>
   <div class="explain"><b>Como ler:</b> <i>empenhado</i> é o valor que a Prefeitura reservou para um gasto. <i>Liquidado</i> é o serviço ou produto já entregue e conferido. <i>Pago</i> é o dinheiro que realmente saiu. A Lupa Maricá usa o <b>pago</b> nos gráficos.</div>
   <div class="big3" id="pTot"></div>
@@ -1000,7 +1024,7 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
   <p class="lead">Cada assunto tem a sua página, com link próprio para compartilhar.</p>
   <style>.exp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:14px}@media(max-width:600px){.exp{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.exp a{padding:12px}.exp b{font-size:20px}.exp span{font-size:13.5px}}.exp a{display:block;background:var(--card);border:2px solid var(--ink);padding:18px 18px 16px;color:var(--ink);text-decoration:none;transition:transform .15s var(--ease),box-shadow .15s var(--ease)}.exp a:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--hot)}.exp a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}.exp b{display:block;font:400 26px/1.1 var(--disp);text-transform:uppercase;margin-bottom:6px}.exp span{font-size:15px;color:var(--muted-fg)}.exp u{display:inline-block;margin-top:10px;color:var(--hot-text);font-weight:700;text-decoration:none}</style>
   <div class="exp">
-    <a href="/prefeitura/"><b>Prefeitura</b><span>Para onde vai o dinheiro, as empresas que mais recebem e o Natal Brasilidade.</span><br><u>Abrir →</u></a>
+    <a href="/prefeitura/"><b>Prefeitura</b><span>Orçamento inicial de 2027, pagamentos, empresas que mais recebem e Natal Brasilidade.</span><br><u>Abrir →</u></a>
     <a href="/obras/"><b>Obras</b><span>Mapa das obras e das obras paralisadas, com o motivo informado. Inclui Maricá em 3D.</span><br><u>Abrir →</u></a>
     <a href="/promessas/"><b>Promessas</b><span>As promessas do prefeito, uma a uma, com a situação e a fonte.</span><br><u>Abrir →</u></a>
     <a href="/camara/"><b>Câmara</b><span>Rankings por indicador, o seu ranking, pedidos ao longo do tempo e problemas nos bairros.</span><br><u>Abrir →</u></a>
@@ -1513,7 +1537,9 @@ try{const a=PF.despesas[2025].total.pago,b=PF.despesas[2026].total.pago;$('#hero
   if(SC){const mx=SC.itens[0].pago;const top=SC.itens.slice(0,10);
    document.getElementById('gsec').innerHTML='<h3>Secretarias de Maricá que mais pagaram em 2026 (01/01 a '+dt(SC.dataBase)+')</h3><ol class="gsl">'+top.map(x=>'<li><span class="gsn">'+x.nome+'</span><span class="gsb"><i style="width:'+Math.max(2,x.pago/mx*100).toFixed(1)+'%"></i></span><b>'+brl2(x.pago/1e6,1)+' mi</b></li>').join('')+'</ol><p class="gnota" style="margin-top:10px">Valor pago, não empenhado. Mostra onde o dinheiro passa, não se foi bem ou mal gasto. As '+(SC.n-10)+' demais somam '+brl2((SC.totalPago-top.reduce((a,x)=>a+x.pago,0))/1e6,1)+' mi. Critério: '+SC.regra+' A soma por órgão de 2026 confere com o total de cada instituição (maior diferença R$ '+fmt(SC.conferencia.maiorDiferencia,2)+'). 2025 não é usado aqui porque a visão por órgão não bate com o total e a causa não foi confirmada.</p>';}
   const ent=document.getElementById('gentrega');
-  ent.innerHTML='<h3>O que a Câmara entregou no mesmo período (01/2025 a '+dt(M2.coletaAte)+')</h3><div class="gl">'+
+  const ateSessoes=(window.DADOS.placar||{}).ultimaSessao;
+  ent.innerHTML='<h3>O que a Câmara entregou desde janeiro de 2025</h3><p class="gnota">'+
+    (ateSessoes?'Sessões até '+dt(ateSessoes)+'. ':'')+'Documentos protocolados até '+dt(M2.coletaAte)+'.</p><div class="gl">'+
    [[fmt(M2.sessoes),'sessões realizadas'],[fmt(M2.proposicoes),'documentos legislativos'],[fmt(sm('lei')),'projetos de lei e afins'],[fmt(sm('bairro')),'pedidos de obra e serviço nos bairros'],[fmt(sm('cobranca')),'cobranças ao Executivo'],[fmt(sm('homenagem')),'homenagens e moções']].map(([n,l])=>'<div><b>'+n+'</b><span>'+l+'</span></div>').join('')+'</div>'+
    '<p class="gnota" style="margin-top:10px">Números do SICAM, o sistema da Câmara. Documentos legislativos incluem projetos, indicações, requerimentos e moções. A classificação por tipo é da Lupa Maricá e está explicada em "Como lemos os dados".</p>';
   document.getElementById('gnota').innerHTML='<b>Como ler os contadores.</b> Estimativa que avança no ritmo médio de pagamentos de 2026 ('+G.diasAno2026+' dias, até '+dt(G.dataBase)+'). O valor real só muda quando o portal publica um novo pagamento. A última conferência no portal foi em '+periodo+' e, depois de 45 dias sem nova coleta, o contador para de avançar.'+

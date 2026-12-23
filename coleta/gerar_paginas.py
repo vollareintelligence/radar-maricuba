@@ -325,7 +325,7 @@ def main():
 SECOES = {
     'prefeitura': dict(ids=['prefeitura', 'empresas', 'natal'], nome='Prefeitura',
                        titulo='Prefeitura de Maricá: para onde vai o dinheiro e quem mais recebe | Lupa Maricá',
-                       desc='Pagamentos da Prefeitura de Maricá por área e secretaria, as empresas que mais recebem e quanto custou o Natal Brasilidade. Dados oficiais com fonte em cada número.'),
+                       desc='Orçamento inicial de 2027, pagamentos da Prefeitura de Maricá, empresas que mais recebem e quanto custou o Natal Brasilidade. Dados oficiais com fonte em cada número.'),
     'obras': dict(ids=['obras'], nome='Obras',
                   titulo='Obras de Maricá: mapa das obras e obras paralisadas | Lupa Maricá',
                   desc='Mapa das obras públicas de Maricá, com as obras paralisadas, o motivo informado e a fonte oficial da Prefeitura. Veja também Maricá em 3D.'),

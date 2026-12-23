@@ -46,7 +46,8 @@ pr['d'] = pd.to_datetime(pr.data, dayfirst=True)
 
 # ---------- sessões válidas para presença ----------
 sem_reg = set(pre.loc[pre.nome_como_aparece == 'sem registro', 'id_sessao'])
-validas = ses[(ses.tipo.isin(['Ordinária', 'Extraordinária'])) & (~ses.id_sessao.isin(sem_reg))].sort_values('d')
+validas = ses[ses.tipo.isin(['Ordinária', 'Extraordinária']) & ~ses.id_sessao.isin(sem_reg)]
+validas = validas.sort_values(['d', 'hora', 'id_sessao'], na_position='first')
 ordem = list(validas.id_sessao)
 data_sessao = dict(zip(ses.id_sessao, ses.d))
 presentes = defaultdict(set)
@@ -138,7 +139,7 @@ for v in ver.itertuples():
             i = j
         else:
             i += 1
-    status_sessoes += [dict(id=pid, data=str(data_sessao[s].date()), st=st, motivo=(jdates[pid][data_sessao[s].normalize()][0] if st == 'J' else None)) for s, st in status]
+    status_sessoes += [dict(id=pid, id_sessao=int(s), data=str(data_sessao[s].date()), st=st, motivo=(jdates[pid][data_sessao[s].normalize()][0] if st == 'J' else None)) for s, st in status]
     c = defaultdict(int)
     for _, st in status:
         c[st] += 1
