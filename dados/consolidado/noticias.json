@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-25T00:26:45Z",
+ "coletadoEm": "2026-12-25T17:18:58Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 46,
+ "total": 45,
  "itens": [
   {
    "id": "a93aa432ab",
@@ -280,18 +280,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "hoteis"
-   ]
-  },
-  {
-   "id": "3c2a28e836",
-   "titulo": "Maricá terá roda-gigante maior que a do Rio de Janeiro - Agenda Bafafá",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTThJenZHdnRLd2I4RldPdU9VbFBpZzlzdy1wdkg3bjJmRFdweDJqR0x6ZXhObGtWczdEaVFKMlJHQWIya1dZWnQ1RXpHS25mcG1SQ3VoUzI2NVNxaXA2MW81OWJkZy1mcTRCWWhHblV3emxmYlZJZ011OGZhdWkzM0k4emRaazRwWlo2MWpVSTJXek9Jd2lxV3Q1Q2ZEM3RSa0stUg?oc=5",
-   "linkOriginal": "https://bafafa.com.br/mais-coisas/jornal-bafafa/marica-tera-roda-gigante-maior-que-a-do-rio-de-janeiro",
-   "data": "2026-01-14",
-   "veiculo": "Agenda Bafafá",
-   "dominioVeiculo": "https://bafafa.com.br",
-   "temas": [
-    "roda"
    ]
   },
   {
