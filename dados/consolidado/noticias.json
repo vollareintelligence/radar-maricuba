@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-26T16:34:14Z",
+ "coletadoEm": "2026-12-26T23:50:36Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 44,
+ "total": 45,
  "itens": [
   {
    "id": "a93aa432ab",
@@ -70,7 +70,7 @@
    "id": "9f4618d3a1",
    "titulo": "Maricá, cidade dormitório já era; vem aí Plaza Shopping, MARAEY e Hotel - gbnews.com.br",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2pWTDNuX0VqRFlZMFhsY0J5MFBJblpsdkZIVHVuN3ZENUNtejd4QXI3al96WXZRQzdzd3JiX2xWd0JYQm16ZF95NjNGZU9CdXNGYVNjUE5CTVU0RG9kOFhrekU2MGRxWXBfOE11aEswdm1iT1hYd1lpNHpYQzdOYTJ1NzZncDdBb0lxbHBtRmJpSE82N1Rvdk5NemFmTkpPNmdsaE1OTmloUGhGbG5aLXhPN2Q3anZ1TGhITFB3VXdUTUpP?oc=5",
-   "linkOriginal": "https://www.gbnews.com.br/single-post/maric%C3%A1-cidade-dormit%C3%B3rio-j%C3%A1-era-vem-a%C3%AD-plaza-shopping-maraey-e-hotel",
+   "linkOriginal": null,
    "data": "2026-08-18",
    "veiculo": "gbnews.com.br",
    "dominioVeiculo": "https://www.gbnews.com.br",
@@ -112,6 +112,18 @@
    "dominioVeiculo": "https://colunadogilson.com.br",
    "temas": [
     "asfalto"
+   ]
+  },
+  {
+   "id": "573b28e861",
+   "titulo": "Maricá-RJ apresenta expansão do aeroporto e projetos aeroespaciais na maior feira de aviação da América Latina - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU05WWEoxSWNENlVqOGF1cGx1VEpFeHJ4X3RlN1V1VGlfekpJbEtJeV9rN3AwTVg4S1ZPY1dNT0prdkRCSS01NDk3SU5GdURBWk95NWhieHBxaUxBTmNQUzFIRVIzSW1iZ2ZxamRyZ1dicGVDWm44Ujh2cjdIdXpleWpiWnpxSklhZE81XzRaTV9DQ01zcC1PRjZDZnJTNW5ibFpCYUFYUzhRYllUdWlCVnVNbW5xWnBudWpwSkhGNWwxdGF2ZVNEVXVB0gHKAUFVX3lxTE1TTlZYSjFJY0Q2VWo4YXVwbHVUSkV4cnhfdGU3VXVUaV96SklsS0l5X2s3cDBNWDhLVk9jV01PSmt2REJJLTU0OTdJTkZ1REFaT3k1aGJ4cHFpTEFOY1BTMUhFUjNJbWJnZnFqZHJnV2JwZUNabjhSOHZyN0h1emV5amJaenFKSWFkTzVfNFpNX0NDTXNwLU9GNkNmclM1bmJsWkJhQVhTOFFiWVR1aUJWdU1tbnFacG51anBKSEY1bDF0YXZlU0RVdUE?oc=5",
+   "linkOriginal": "https://aeroin.net/marica-rj-apresenta-expansao-do-aeroporto-e-projetos-aeroespaciais-na-maior-feira-de-aviacao-da-america-latina/",
+   "data": "2026-08-07",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
    ]
   },
   {
@@ -214,7 +226,7 @@
    "id": "eb6e7d6bbf",
    "titulo": "Maricá fecha parceria para desenvolver aeronaves e mira setor aeronáutico - ErreJota Notícias",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGU4S1JZcVhWQzRETnNEdEthblF0aEZIUkFtSWVpM2xWWWZveURHanU1blQ1S1VlbkRKNFBIVngzSnh2UC1zdmgzYW5kdmV3YWE5bDJiUXhuLWlfOGFKS2VETWVIQVdsOU1JcWNja3E3Skg5a1B0YTJzRTFaS1pLc25NdzczNzJYdG84S09BY2NkUTRTRWprX2ZrVmNTb2k3aHY2X1U0OFhEUQ?oc=5",
-   "linkOriginal": "https://errejotanoticias.com.br/marica-fecha-parceria-para-desenvolver-aeronaves-e-mira-setor-aeronautico/",
+   "linkOriginal": null,
    "data": "2026-03-18",
    "veiculo": "ErreJota Notícias",
    "dominioVeiculo": "https://errejotanoticias.com.br",
