@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-26T23:50:36Z",
+ "coletadoEm": "2026-12-27T17:03:39Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 45,
+ "total": 47,
  "itens": [
   {
    "id": "a93aa432ab",
@@ -70,7 +70,7 @@
    "id": "9f4618d3a1",
    "titulo": "Maricá, cidade dormitório já era; vem aí Plaza Shopping, MARAEY e Hotel - gbnews.com.br",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2pWTDNuX0VqRFlZMFhsY0J5MFBJblpsdkZIVHVuN3ZENUNtejd4QXI3al96WXZRQzdzd3JiX2xWd0JYQm16ZF95NjNGZU9CdXNGYVNjUE5CTVU0RG9kOFhrekU2MGRxWXBfOE11aEswdm1iT1hYd1lpNHpYQzdOYTJ1NzZncDdBb0lxbHBtRmJpSE82N1Rvdk5NemFmTkpPNmdsaE1OTmloUGhGbG5aLXhPN2Q3anZ1TGhITFB3VXdUTUpP?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.gbnews.com.br/single-post/maric%C3%A1-cidade-dormit%C3%B3rio-j%C3%A1-era-vem-a%C3%AD-plaza-shopping-maraey-e-hotel",
    "data": "2026-08-18",
    "veiculo": "gbnews.com.br",
    "dominioVeiculo": "https://www.gbnews.com.br",
@@ -226,7 +226,7 @@
    "id": "eb6e7d6bbf",
    "titulo": "Maricá fecha parceria para desenvolver aeronaves e mira setor aeronáutico - ErreJota Notícias",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGU4S1JZcVhWQzRETnNEdEthblF0aEZIUkFtSWVpM2xWWWZveURHanU1blQ1S1VlbkRKNFBIVngzSnh2UC1zdmgzYW5kdmV3YWE5bDJiUXhuLWlfOGFKS2VETWVIQVdsOU1JcWNja3E3Skg5a1B0YTJzRTFaS1pLc25NdzczNzJYdG84S09BY2NkUTRTRWprX2ZrVmNTb2k3aHY2X1U0OFhEUQ?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://errejotanoticias.com.br/marica-fecha-parceria-para-desenvolver-aeronaves-e-mira-setor-aeronautico/",
    "data": "2026-03-18",
    "veiculo": "ErreJota Notícias",
    "dominioVeiculo": "https://errejotanoticias.com.br",
@@ -280,6 +280,18 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "hoteis"
+   ]
+  },
+  {
+   "id": "3c2a28e836",
+   "titulo": "Maricá terá roda-gigante maior que a do Rio de Janeiro - Agenda Bafafá",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTThJenZHdnRLd2I4RldPdU9VbFBpZzlzdy1wdkg3bjJmRFdweDJqR0x6ZXhObGtWczdEaVFKMlJHQWIya1dZWnQ1RXpHS25mcG1SQ3VoUzI2NVNxaXA2MW81OWJkZy1mcTRCWWhHblV3emxmYlZJZ011OGZhdWkzM0k4emRaazRwWlo2MWpVSTJXek9Jd2lxV3Q1Q2ZEM3RSa0stUg?oc=5",
+   "linkOriginal": "https://bafafa.com.br/mais-coisas/jornal-bafafa/marica-tera-roda-gigante-maior-que-a-do-rio-de-janeiro",
+   "data": "2026-01-14",
+   "veiculo": "Agenda Bafafá",
+   "dominioVeiculo": "https://bafafa.com.br",
+   "temas": [
+    "roda"
    ]
   },
   {
@@ -410,6 +422,18 @@
    "data": "2025-06-20",
    "veiculo": "AERO Magazine",
    "dominioVeiculo": "https://aeromagazine.uol.com.br",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
+   "id": "6ee57c658e",
+   "titulo": "Com obras terminando, Aeroporto de Maricá-RJ abre licitação para concessão de uso de novos hangares - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlYtX0JlYldRSVZ6MmN5eGJUM29fQjhYVU40ZTdLMVhuMndpVklmTU5VRWQ0UGpjSW1Eakkya0RTTmk2MGhRN3hJem9CTGtHbjlZQ0JvSXV4dEZLUElkLXN0Nk5EOGxoRE9rdlVMSW5JLTR4dmtWUkpoMjBia19XYThYaE0yQllHVDMxWGRGVUhzMGQwVlgxQ3c2N3FTWVFWWUc4YTZ3eDBvNWhfX1RpbzVSdExxWmg1UlHSAboBQVVfeXFMT2ZWLV9CZWJXUUlWejJjeXhiVDNvX0I4WFVONGU3SzFYbjJ3aVZJZk1OVUVkNFBqY0ltRGpJMmtEU05pNjBoUTd4SXpvQkxrR245WUNCb0l1eHRGS1BJZC1zdDZORDhsaERPa3ZVTEluSS00eHZrVlJKaDIwYmtfV2E4WGhNMkJZR1QzMVhkRlVIczBkMFZYMUN3NjdxU1lRVllHOGE2d3gwbzVoX19UaW81UnRMcVpoNVJR?oc=5",
+   "linkOriginal": "https://aeroin.net/com-obras-terminando-aeroporto-de-marica-rj-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
+   "data": "2025-06-20",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
    "temas": [
     "aeroporto"
    ]
