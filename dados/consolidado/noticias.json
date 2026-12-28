@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-27T17:03:39Z",
+ "coletadoEm": "2026-12-28T00:05:54Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 47,
+ "total": 49,
  "itens": [
   {
    "id": "a93aa432ab",
@@ -16,6 +16,18 @@
    "dominioVeiculo": "https://errejotanoticias.com.br",
    "temas": [
     "aeroporto"
+   ]
+  },
+  {
+   "id": "a7623c6694",
+   "titulo": "Firjan SENAI conclui projeto que mapeou a biodiversidade das Ilhas Maricás e alcançou mais de 22 mil pessoas - Firjan",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2ZJRUJNcGZuZUx3TnVqTXMyNGVfVkUxSTAtSmZIWDNxeTVJTl82QlJ4OElzNkpZQ2tUYkRMb3VSTlhpMzhKX0NmNHZaa29ldFVPaTdxRVNlSzFDaHoyLVJLcHRpQ25yUUdTNVN4el9rSlI5RjMtaEVYNGpybGNqNUVBWE1BOU9XcndFaU80ZVNjZ3ppSFpLai1sX1pTQlBvV3lxUFRpNGpvaDJydkpSVVBEQ2FrNGswMFFkMmpxRk4?oc=5",
+   "linkOriginal": "https://www.firjan.com.br/noticias/firjan-senai-conclui-projeto-que-mapeou-biodiversidade-das-ilhas-maricas-e-alcancou-mais",
+   "data": "2026-12-14",
+   "veiculo": "Firjan",
+   "dominioVeiculo": "https://www.firjan.com.br",
+   "temas": [
+    "foguetes"
    ]
   },
   {
@@ -58,7 +70,7 @@
    "id": "116f685832",
    "titulo": "Maricá avança no saneamento com nova rede de esgoto em Santa Paula - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLWliNElPSzJYa2RZREN4c18tQzZTYzhHTjhpalRKUEJHN2V3Mm1aYXVlNkFjR3VERnpmcldpc3ZqZW5DRHFYS3RfSDN6WDA0ZUstZlZ4MmpmTFJvUHNJSmFGZFczVUNFdzlBRFhNYTZBWmZTdlpsdWZ3eVg0azZqUFQzQ29BajZHVGx3a05kaVVNSnU1ZTRsNDEtbnVfQUxKN1dPMGZkOA?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-avanca-no-saneamento-com-nova-rede-de-esgoto-em-santa-paula/",
+   "linkOriginal": null,
    "data": "2026-09-02",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -106,7 +118,7 @@
    "id": "80021dd1be",
    "titulo": "Cresce o número de quebra-molas à medida que o asfalto avança em Maricá - Coluna do Gilson",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdThyeXA3TmNfWk02ek9ZT0o4NVotVXE0djFGeGFuUHJVcktZa0Fjb1NQaGdnNUh4cGdOdzhQTUoyUFdxRFhmbTE2NVdQb1BkVjZmRXgyTV9zdDlVd1JQLWZQYkZlY1RObWJnWjFPUTdEM3QwQUdmT3FRWjN1QUNTUVV3UWJVWTNTT0pHbDZHdGd2NnpXWE9WNVZSUU9seng5aWdmYQ?oc=5",
-   "linkOriginal": "https://colunadogilson.com.br/cresce-o-numero-de-quebra-molas-a-medida-que-o-asfalto-avanca-em-marica/",
+   "linkOriginal": null,
    "data": "2026-08-12",
    "veiculo": "Coluna do Gilson",
    "dominioVeiculo": "https://colunadogilson.com.br",
@@ -304,6 +316,18 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "esgoto"
+   ]
+  },
+  {
+   "id": "6cd0439ac4",
+   "titulo": "Maricá planeja teleférico no Farol de Ponta Negra - A Seguir Niterói",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDdlMzFSd3dXSkcwTkFzZ0pVYjZicnZLclhsQ1pJRHh5OVU3c3dSdVA4UUljU083S2J3THg1R0FHOUFKMnFCaGdZS1BuYVo2MUhJLXJENHNSLUJHWXVOS0lISTNwTERlZU5UV3ducTlkekY2OEpObkxadEV0RExTc1VXSkpQWE1KSXBORTYwX1dIaTg?oc=5",
+   "linkOriginal": "https://aseguirniteroi.com.br/noticias/marica-planeja-teleferico-no-farol-de-ponta-negra/",
+   "data": "2025-12-26",
+   "veiculo": "A Seguir Niterói",
+   "dominioVeiculo": "https://aseguirniteroi.com.br",
+   "temas": [
+    "vlt"
    ]
   },
   {
