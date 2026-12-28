@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-28T00:05:54Z",
+ "coletadoEm": "2026-12-28T20:58:50Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 49,
+ "total": 46,
  "itens": [
   {
    "id": "a93aa432ab",
@@ -70,7 +70,7 @@
    "id": "116f685832",
    "titulo": "Maricá avança no saneamento com nova rede de esgoto em Santa Paula - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLWliNElPSzJYa2RZREN4c18tQzZTYzhHTjhpalRKUEJHN2V3Mm1aYXVlNkFjR3VERnpmcldpc3ZqZW5DRHFYS3RfSDN6WDA0ZUstZlZ4MmpmTFJvUHNJSmFGZFczVUNFdzlBRFhNYTZBWmZTdlpsdWZ3eVg0azZqUFQzQ29BajZHVGx3a05kaVVNSnU1ZTRsNDEtbnVfQUxKN1dPMGZkOA?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-avanca-no-saneamento-com-nova-rede-de-esgoto-em-santa-paula/",
    "data": "2026-09-02",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -118,24 +118,12 @@
    "id": "80021dd1be",
    "titulo": "Cresce o número de quebra-molas à medida que o asfalto avança em Maricá - Coluna do Gilson",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdThyeXA3TmNfWk02ek9ZT0o4NVotVXE0djFGeGFuUHJVcktZa0Fjb1NQaGdnNUh4cGdOdzhQTUoyUFdxRFhmbTE2NVdQb1BkVjZmRXgyTV9zdDlVd1JQLWZQYkZlY1RObWJnWjFPUTdEM3QwQUdmT3FRWjN1QUNTUVV3UWJVWTNTT0pHbDZHdGd2NnpXWE9WNVZSUU9seng5aWdmYQ?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://colunadogilson.com.br/cresce-o-numero-de-quebra-molas-a-medida-que-o-asfalto-avanca-em-marica/",
    "data": "2026-08-12",
    "veiculo": "Coluna do Gilson",
    "dominioVeiculo": "https://colunadogilson.com.br",
    "temas": [
     "asfalto"
-   ]
-  },
-  {
-   "id": "573b28e861",
-   "titulo": "Maricá-RJ apresenta expansão do aeroporto e projetos aeroespaciais na maior feira de aviação da América Latina - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU05WWEoxSWNENlVqOGF1cGx1VEpFeHJ4X3RlN1V1VGlfekpJbEtJeV9rN3AwTVg4S1ZPY1dNT0prdkRCSS01NDk3SU5GdURBWk95NWhieHBxaUxBTmNQUzFIRVIzSW1iZ2ZxamRyZ1dicGVDWm44Ujh2cjdIdXpleWpiWnpxSklhZE81XzRaTV9DQ01zcC1PRjZDZnJTNW5ibFpCYUFYUzhRYllUdWlCVnVNbW5xWnBudWpwSkhGNWwxdGF2ZVNEVXVB0gHKAUFVX3lxTE1TTlZYSjFJY0Q2VWo4YXVwbHVUSkV4cnhfdGU3VXVUaV96SklsS0l5X2s3cDBNWDhLVk9jV01PSmt2REJJLTU0OTdJTkZ1REFaT3k1aGJ4cHFpTEFOY1BTMUhFUjNJbWJnZnFqZHJnV2JwZUNabjhSOHZyN0h1emV5amJaenFKSWFkTzVfNFpNX0NDTXNwLU9GNkNmclM1bmJsWkJhQVhTOFFiWVR1aUJWdU1tbnFacG51anBKSEY1bDF0YXZlU0RVdUE?oc=5",
-   "linkOriginal": "https://aeroin.net/marica-rj-apresenta-expansao-do-aeroporto-e-projetos-aeroespaciais-na-maior-feira-de-aviacao-da-america-latina/",
-   "data": "2026-08-07",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aeroporto"
    ]
   },
   {
@@ -235,18 +223,6 @@
    ]
   },
   {
-   "id": "eb6e7d6bbf",
-   "titulo": "Maricá fecha parceria para desenvolver aeronaves e mira setor aeronáutico - ErreJota Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGU4S1JZcVhWQzRETnNEdEthblF0aEZIUkFtSWVpM2xWWWZveURHanU1blQ1S1VlbkRKNFBIVngzSnh2UC1zdmgzYW5kdmV3YWE5bDJiUXhuLWlfOGFKS2VETWVIQVdsOU1JcWNja3E3Skg5a1B0YTJzRTFaS1pLc25NdzczNzJYdG84S09BY2NkUTRTRWprX2ZrVmNTb2k3aHY2X1U0OFhEUQ?oc=5",
-   "linkOriginal": "https://errejotanoticias.com.br/marica-fecha-parceria-para-desenvolver-aeronaves-e-mira-setor-aeronautico/",
-   "data": "2026-03-18",
-   "veiculo": "ErreJota Notícias",
-   "dominioVeiculo": "https://errejotanoticias.com.br",
-   "temas": [
-    "aviões"
-   ]
-  },
-  {
    "id": "064dcabf96",
    "titulo": "Maricá firma parceria inédita para produzir aeronaves no município - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc01SUEZDQ2V5VzFkZ2F1dV9MUlpXWnJsM0VBX3FKMUcyVGNMTlhYZTVzcktTYWZySVE3YTVxT3IwVUZpVzQxRkw2N1RlMG1GeEM1S0pqaGdUUmZNeUtMUldSQk5EbjZGWUllY3VBQXNJOEpzQ3l4RzlFMklHMHFGREUxU01oNzd4OGNncGRxeXZmZFNsMHJ3WnYyekU4OEV0NUc0WDlJMA?oc=5",
@@ -268,18 +244,6 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "asfalto"
-   ]
-  },
-  {
-   "id": "e427044c64",
-   "titulo": "Maricá anuncia projeto do hotel N13 – Niemeyer 13 na orla da Barra de Maricá - Mercado e Eventos",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXdZbFdOSDV2UmJ4aUE4Mm8tR2NHTmZFRmltN2ZLT1ZpcktwSk9hcjNDb2JvWm9tV3NSTmZ6V2s3Y2xRN05oMGNaOXdsUEVzakREUU9DbFZGdzdVYUptY1ItRXpTZlJOZ19QMVJuMWZqZTk0R2h6MnpJTjRqYnFSWTF6dUpFZmdneWJLYVNROEQ4MzFYZkY1bDE0ZkFJaUNTSXlKRS1CVVRSYk9ac2ExcjdERE5ScGRfN3BSTDZ6NA?oc=5",
-   "linkOriginal": "https://www.mercadoeeventos.com.br/hotelaria-2/marica-anuncia-projeto-do-hotel-n13-niemeyer-13-na-orla-da-barra-de-marica/",
-   "data": "2026-02-04",
-   "veiculo": "Mercado e Eventos",
-   "dominioVeiculo": "https://www.mercadoeeventos.com.br",
-   "temas": [
-    "hoteis"
    ]
   },
   {
@@ -331,13 +295,13 @@
    ]
   },
   {
-   "id": "aa3ea2fe6b",
-   "titulo": "Prefeitura de Maricá firma acordo para instalação de teleféricos em Ponta Negra - O Dia",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjQxbzNfZ3VwaUN6NUtNUzVYdTF0Ni1ScWIySTRTUFJ5dm1aNjNZdXpXbFBTUnpCVWx6MjdjWnFjdS1DckpvTWRPUzhpMUhpRjZCZmlILURKekxZcmN0SUpmLTJ6ZkwzZWk1dzVydXpWZ1NaNV9lMG1qTXFGRjg2eko4V3JCV2NlcjdXWG91bTF1eEdYbGk5OWpJYjdrTDFSV1AxUU1wYTdRTmhtR3BTc2szZHBLd09raEFCNEdVcWgwdllmU19EVWhB0gHPAUFVX3lxTE9XeklrUnpCTUlfNnR5RWJIbmd1bk1weDFucUZ6bUgtWkwtSndVWVk4UkJRSEw3YkRBdDJ2dW9GT2Q1Z1NNT0xZNENVUjBsWUZQd2pkb3I3MklfQldNLTRNbXhQMVhZdW80MHNFSS1reXNZd0o3RHBFQXR0RFNJYnlpZnVfTExoakNGaC15YzBTX2pWTC02LTZpeU1KQ2cxWUdFNUY3LVF1QUxSRE9ocGZBZVlsUmUxYmhOU21RbExMaVVrOHp2WGx0MndtakxJRQ?oc=5",
-   "linkOriginal": "https://odia.ig.com.br/marica/2025/12/7181084-prefeitura-de-marica-firma-acordo-para-instalacao-de-telefericos-em-ponta-negra.html",
+   "id": "1bdf926006",
+   "titulo": "Maricá terá teleféricos em Ponta Negra - A Tribuna RJ",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1lJWHNSbEJiTlJtZTEtOHUtQXZ3MThOakVVamNBV1pFaXZMc1VmNjQ0VUVTN2VFY29tMDVPNE5CMS1fV2dudG5DZTBNN1lydXM2YVEyLWdOejlSNGxyOFlfU3ZwejBSeHZDRHR5OWRuTDlOY1dtanlzVU00eUFOTzRR?oc=5",
+   "linkOriginal": "https://www.atribunarj.com.br/materia/marica-tera-telefericos-em-ponta-negra",
    "data": "2025-12-17",
-   "veiculo": "O Dia",
-   "dominioVeiculo": "https://odia.ig.com.br",
+   "veiculo": "A Tribuna RJ",
+   "dominioVeiculo": "https://www.atribunarj.com.br",
    "temas": [
     "vlt"
    ]
@@ -451,13 +415,13 @@
    ]
   },
   {
-   "id": "6ee57c658e",
-   "titulo": "Com obras terminando, Aeroporto de Maricá-RJ abre licitação para concessão de uso de novos hangares - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlYtX0JlYldRSVZ6MmN5eGJUM29fQjhYVU40ZTdLMVhuMndpVklmTU5VRWQ0UGpjSW1Eakkya0RTTmk2MGhRN3hJem9CTGtHbjlZQ0JvSXV4dEZLUElkLXN0Nk5EOGxoRE9rdlVMSW5JLTR4dmtWUkpoMjBia19XYThYaE0yQllHVDMxWGRGVUhzMGQwVlgxQ3c2N3FTWVFWWUc4YTZ3eDBvNWhfX1RpbzVSdExxWmg1UlHSAboBQVVfeXFMT2ZWLV9CZWJXUUlWejJjeXhiVDNvX0I4WFVONGU3SzFYbjJ3aVZJZk1OVUVkNFBqY0ltRGpJMmtEU05pNjBoUTd4SXpvQkxrR245WUNCb0l1eHRGS1BJZC1zdDZORDhsaERPa3ZVTEluSS00eHZrVlJKaDIwYmtfV2E4WGhNMkJZR1QzMVhkRlVIczBkMFZYMUN3NjdxU1lRVllHOGE2d3gwbzVoX19UaW81UnRMcVpoNVJR?oc=5",
-   "linkOriginal": "https://aeroin.net/com-obras-terminando-aeroporto-de-marica-rj-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
+   "id": "1e23db2ae8",
+   "titulo": "Aeroporto de Maricá abre licitação para concessão de uso de novos hangares - Aeroflap",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1M1U0hqc2xybEpiTHVLODVETmdINWtrVzJ2eGhBbHJoWGZfbDdubjFLVi14Z0x1aGRISm8zdXdJMW1lOUdyenIxSmVteVNVeFJUMnotaGktZnU3XzhvZ202QzUyZWduMU9iTzd2T0F5R2hjbGt2Z2VsX05LRmZCNTgtNGpWZnpSZnN6LU1FQ2xBQjZlcVVzcVBtYzFnZTJpSHdZVS1R?oc=5",
+   "linkOriginal": "https://www.aeroflap.com.br/aeroporto-de-marica-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
    "data": "2025-06-20",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
+   "veiculo": "Aeroflap",
+   "dominioVeiculo": "https://www.aeroflap.com.br",
    "temas": [
     "aeroporto"
    ]
