@@ -1,0 +1,50 @@
+name: Coleta oficial na nuvem (teste)
+
+# Roda a mesma coleta do PC (coleta/rodar_agendado.ps1) no GitHub e grava o resultado nesta branch.
+# Não publica nada: o site só muda quando a branch for mesclada em Designer-Eleitoral.
+on:
+  push:
+    branches: ['coleta/oficial-na-nuvem']
+    paths: ['.github/workflows/coleta-oficial.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta-oficial
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      PYTHONUTF8: '1'
+      TZ: America/Sao_Paulo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas beautifulsoup4 requests openpyxl pillow numpy lxml
+      - name: Coletar (cada fonte é independente)
+        run: |
+          ok=0
+          for alvo in atualizar_camara atualizar_prefeitura buscar_camara_noticias baixar_sancoes_federais cruzar_sancoes; do
+            echo "::group::$alvo"
+            if timeout 9000 python -u "coleta/$alvo.py"; then ok=$((ok+1)); r=OK; else r=FALHA; fi
+            echo "::endgroup::"
+            echo "$alvo: $r" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+          [ "$ok" -gt 0 ]
+      - name: Reconstruir e passar pela porta de qualidade
+        run: |
+          python -I coleta/build_dados.py
+          python -I coleta/qualidade.py
+      - name: Gravar nesta branch
+        run: |
+          git config user.name "Lupa Maricá Bot"
+          git config user.email "bot@lupamarica.com"
+          git add dados site/dados.js site/sitemap.xml site/index.html site/vereador site/vereadores site/prefeitura site/obras site/promessas site/camara
+          git diff --cached --stat | tail -40
+          git diff --cached --quiet || { git commit -qm "chore(auto): coleta Camara+Prefeitura na nuvem ($(date '+%Y-%m-%d %H:%M'))"; git push origin HEAD:${GITHUB_REF_NAME}; }
