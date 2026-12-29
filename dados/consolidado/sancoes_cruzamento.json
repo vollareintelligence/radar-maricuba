@@ -1,19 +1,19 @@
 {
- "geradoEm": "2026-12-11",
+ "geradoEm": "2026-12-29",
  "natureza": "INDÍCIOS A VERIFICAR NA FONTE PRIMÁRIA. Estar na lista não prova irregularidade: o alcance da sanção varia.",
  "listas_federais_em": {
-  "ceis": "20261210",
-  "cnep": "20261210"
+  "ceis": "20261228",
+  "cnep": "20261228"
  },
- "cnpjs_contratados": 1381,
- "cnpjs_em_alguma_lista": 86,
+ "cnpjs_contratados": 1393,
+ "cnpjs_em_alguma_lista": 87,
  "indicios_fortes": 5,
  "alertas_outros_entes": 20,
  "regra": "CNPJ contratado em contratos.csv que consta no CEIS/CNEP. \"Indício forte\" = o contrato começou dentro do período de uma sanção que, pela regra, vale para Maricá (inidoneidade, que vale para todos os entes, ou sanção aplicada pelo próprio município). \"Alerta outros entes\" = impedimento/suspensão aplicado por outro ente, que em regra não vincula Maricá; fica como informação.",
  "achados": [
   {
    "cnpj": "51659136000149",
-   "contratado": "SOUL DIST DE PROD E EQUIP INDUST LTDA",
+   "contratado": "SOUL DISTRIBUIDORA DE PRODUTOS E EQUIPAM",
    "contratos": 5,
    "valor_contratado": 107477.73999999999,
    "sancoes": [
@@ -22,29 +22,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "19/06/2026",
-     "fim": "19/06/2028",
-     "orgao_sancionador": "SERVIÇO MUN. DE AGUA E SANEA BAS E INFRAE.",
-     "esfera": "MUNICIPAL",
-     "uf": "SC",
-     "contratos_assinados_durante_a_sancao": [
-      {
-       "ano": 2026,
-       "numero": "98",
-       "valor": 778.92
-      }
-     ]
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "01/04/2026",
-     "fim": "01/04/2028",
-     "orgao_sancionador": "EAM-TRIBUNAL DE JUSTICA DO ESTADO DO AMAZONAS",
-     "esfera": "ESTADUAL",
-     "uf": "AM",
+     "inicio": "20/01/2026",
+     "fim": "20/01/2028",
+     "orgao_sancionador": "COMITE PARALIMPICO BRASILEIRO - SP",
+     "esfera": "FEDERAL",
+     "uf": "SP",
      "contratos_assinados_durante_a_sancao": [
       {
        "ano": 2026,
@@ -91,10 +73,90 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "20/01/2026",
-     "fim": "20/01/2028",
-     "orgao_sancionador": "COMITE PARALIMPICO BRASILEIRO - SP",
-     "esfera": "FEDERAL",
+     "inicio": "01/04/2026",
+     "fim": "01/04/2028",
+     "orgao_sancionador": "EAM-TRIBUNAL DE JUSTICA DO ESTADO DO AMAZONAS",
+     "esfera": "ESTADUAL",
+     "uf": "AM",
+     "contratos_assinados_durante_a_sancao": [
+      {
+       "ano": 2026,
+       "numero": "121",
+       "valor": 709.92
+      },
+      {
+       "ano": 2026,
+       "numero": "164",
+       "valor": 738.47
+      },
+      {
+       "ano": 2026,
+       "numero": "206",
+       "valor": 6116.64
+      },
+      {
+       "ano": 2026,
+       "numero": "98",
+       "valor": 778.92
+      }
+     ]
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "19/06/2026",
+     "fim": "19/06/2028",
+     "orgao_sancionador": "SERVIÇO MUN. DE AGUA E SANEA BAS E INFRAE.",
+     "esfera": "MUNICIPAL",
+     "uf": "SC",
+     "contratos_assinados_durante_a_sancao": [
+      {
+       "ano": 2026,
+       "numero": "206",
+       "valor": 6116.64
+      },
+      {
+       "ano": 2026,
+       "numero": "98",
+       "valor": 778.92
+      }
+     ]
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "03/11/2026",
+     "fim": "03/11/2028",
+     "orgao_sancionador": "PREFEITURA MUNICIPAL DE BORDA DA MATA - MG",
+     "esfera": "MUNICIPAL",
+     "uf": "MG",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "07/12/2026",
+     "fim": "07/11/2027",
+     "orgao_sancionador": "PREFEITURA MUNICIPAL DE TANGARA DA SERRA - MT",
+     "esfera": "MUNICIPAL",
+     "uf": "MT",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "12/01/2026",
+     "fim": "12/01/2028",
+     "orgao_sancionador": "ESP-SECRETARIA ADMINISTRACAO PENITENCIARIA",
+     "esfera": "ESTADUAL",
      "uf": "SP",
      "contratos_assinados_durante_a_sancao": [
       {
@@ -124,11 +186,74 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "12/01/2026",
-     "fim": "12/01/2028",
-     "orgao_sancionador": "ESP-SECRETARIA ADMINISTRACAO PENITENCIARIA",
-     "esfera": "ESTADUAL",
-     "uf": "SP",
+     "inicio": "27/11/2026",
+     "fim": "26/11/2028",
+     "orgao_sancionador": "PREFEITURA MUNICIPAL DE LIMOEIRO - PE",
+     "esfera": "MUNICIPAL",
+     "uf": "PE",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "24/08/2026",
+     "fim": "24/08/2028",
+     "orgao_sancionador": "Prefeitura Municipal de Toritama (PE)",
+     "esfera": "MUNICIPAL",
+     "uf": "PE",
+     "contratos_assinados_durante_a_sancao": [
+      {
+       "ano": 2026,
+       "numero": "98",
+       "valor": 778.92
+      }
+     ]
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "25/04/2026",
+     "fim": "24/04/2029",
+     "orgao_sancionador": "Prefeitura Municipal de Campestre (MG)",
+     "esfera": "MUNICIPAL",
+     "uf": "MG",
+     "contratos_assinados_durante_a_sancao": [
+      {
+       "ano": 2026,
+       "numero": "121",
+       "valor": 709.92
+      },
+      {
+       "ano": 2026,
+       "numero": "164",
+       "valor": 738.47
+      },
+      {
+       "ano": 2026,
+       "numero": "206",
+       "valor": 6116.64
+      },
+      {
+       "ano": 2026,
+       "numero": "98",
+       "valor": 778.92
+      }
+     ]
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "12/11/2025",
+     "fim": "12/05/2027",
+     "orgao_sancionador": "Prefeitura Municipal de Camanducaia (MG)",
+     "esfera": "MUNICIPAL",
+     "uf": "MG",
      "contratos_assinados_durante_a_sancao": [
       {
        "ano": 2026,
@@ -185,57 +310,17 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "03/11/2026",
-     "fim": "03/11/2028",
-     "orgao_sancionador": "PREFEITURA MUNICIPAL DE BORDA DA MATA - MG",
-     "esfera": "MUNICIPAL",
-     "uf": "MG",
-     "contratos_assinados_durante_a_sancao": []
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "12/11/2025",
-     "fim": "12/05/2027",
-     "orgao_sancionador": "Prefeitura Municipal de Camanducaia (MG)",
-     "esfera": "MUNICIPAL",
-     "uf": "MG",
-     "contratos_assinados_durante_a_sancao": [
-      {
-       "ano": 2026,
-       "numero": "121",
-       "valor": 709.92
-      },
-      {
-       "ano": 2026,
-       "numero": "164",
-       "valor": 738.47
-      },
-      {
-       "ano": 2026,
-       "numero": "206",
-       "valor": 6116.64
-      },
-      {
-       "ano": 2026,
-       "numero": "98",
-       "valor": 778.92
-      }
-     ]
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
      "inicio": "19/06/2026",
      "fim": "19/06/2028",
      "orgao_sancionador": "SEMASA",
      "esfera": "MUNICIPAL",
      "uf": "SC",
      "contratos_assinados_durante_a_sancao": [
+      {
+       "ano": 2026,
+       "numero": "206",
+       "valor": 6116.64
+      },
       {
        "ano": 2026,
        "numero": "98",
@@ -269,69 +354,6 @@
        "numero": "206",
        "valor": 6116.64
       },
-      {
-       "ano": 2026,
-       "numero": "98",
-       "valor": 778.92
-      }
-     ]
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "27/11/2026",
-     "fim": "26/11/2028",
-     "orgao_sancionador": "PREFEITURA MUNICIPAL DE LIMOEIRO - PE",
-     "esfera": "MUNICIPAL",
-     "uf": "PE",
-     "contratos_assinados_durante_a_sancao": []
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "25/04/2026",
-     "fim": "24/04/2029",
-     "orgao_sancionador": "Prefeitura Municipal de Campestre (MG)",
-     "esfera": "MUNICIPAL",
-     "uf": "MG",
-     "contratos_assinados_durante_a_sancao": [
-      {
-       "ano": 2026,
-       "numero": "121",
-       "valor": 709.92
-      },
-      {
-       "ano": 2026,
-       "numero": "164",
-       "valor": 738.47
-      },
-      {
-       "ano": 2026,
-       "numero": "206",
-       "valor": 6116.64
-      },
-      {
-       "ano": 2026,
-       "numero": "98",
-       "valor": 778.92
-      }
-     ]
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "24/08/2026",
-     "fim": "24/08/2028",
-     "orgao_sancionador": "Prefeitura Municipal de Toritama (PE)",
-     "esfera": "MUNICIPAL",
-     "uf": "PE",
-     "contratos_assinados_durante_a_sancao": [
       {
        "ano": 2026,
        "numero": "98",
@@ -491,7 +513,7 @@
    "cnpj": "02913444001620",
    "contratado": "REDE SOL FUEL DISTRIBUIDORA S/A",
    "contratos": 11,
-   "valor_contratado": 62512399.95,
+   "valor_contratado": 62512399.949999996,
    "sancoes": [
     {
      "cadastro": "CEIS",
@@ -532,24 +554,6 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "10/04/2026",
-     "fim": "10/04/2027",
-     "orgao_sancionador": "TRIBUNAL DE CONTAS DA UNIAO",
-     "esfera": "FEDERAL",
-     "uf": "DF",
-     "contratos_assinados_durante_a_sancao": [
-      {
-       "ano": 2026,
-       "numero": "270",
-       "valor": 418000.0
-      }
-     ]
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
      "inicio": "04/05/2026",
      "fim": "03/05/2027",
      "orgao_sancionador": "MINISTÉRIO DO TRABALHO E EMPREGO",
@@ -565,14 +569,32 @@
     },
     {
      "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "10/04/2026",
+     "fim": "10/04/2027",
+     "orgao_sancionador": "TRIBUNAL DE CONTAS DA UNIAO",
+     "esfera": "FEDERAL",
+     "uf": "DF",
+     "contratos_assinados_durante_a_sancao": [
+      {
+       "ano": 2026,
+       "numero": "270",
+       "valor": 418000.0
+      }
+     ]
+    },
+    {
+     "cadastro": "CEIS",
      "categoria": "Suspensão",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "17/12/2025",
-     "fim": "17/12/2026",
-     "orgao_sancionador": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+     "inicio": "11/02/2026",
+     "fim": "11/02/2027",
+     "orgao_sancionador": "COMPANHIA NACIONAL DE ABASTECIMENTO",
      "esfera": "FEDERAL",
-     "uf": "GO",
+     "uf": "BA",
      "contratos_assinados_durante_a_sancao": [
       {
        "ano": 2026,
@@ -592,24 +614,6 @@
      "esfera": "MUNICIPAL",
      "uf": "SC",
      "contratos_assinados_durante_a_sancao": []
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Suspensão",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "11/02/2026",
-     "fim": "11/02/2027",
-     "orgao_sancionador": "COMPANHIA NACIONAL DE ABASTECIMENTO",
-     "esfera": "FEDERAL",
-     "uf": "BA",
-     "contratos_assinados_durante_a_sancao": [
-      {
-       "ano": 2026,
-       "numero": "270",
-       "valor": 418000.0
-      }
-     ]
     }
    ],
    "indicio_forte": false,
@@ -1118,6 +1122,29 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
+     "inicio": "27/05/2026",
+     "fim": "26/05/2028",
+     "orgao_sancionador": "DEPARTAMENTO DE POLICIA FEDERAL",
+     "esfera": "FEDERAL",
+     "uf": "DF",
+     "contratos_assinados_durante_a_sancao": [
+      {
+       "ano": 2026,
+       "numero": "191",
+       "valor": 3669.63
+      },
+      {
+       "ano": 2026,
+       "numero": "100",
+       "valor": 758.92
+      }
+     ]
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
      "inicio": "22/01/2026",
      "fim": "22/01/2027",
      "orgao_sancionador": "PREFEITURA DE FARROUPILHA",
@@ -1164,11 +1191,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "27/05/2026",
-     "fim": "26/05/2028",
-     "orgao_sancionador": "DEPARTAMENTO DE POLICIA FEDERAL",
-     "esfera": "FEDERAL",
-     "uf": "DF",
+     "inicio": "18/11/2025",
+     "fim": "18/05/2027",
+     "orgao_sancionador": "Prefeitura Municipal de Cachoeirinha (PE)",
+     "esfera": "MUNICIPAL",
+     "uf": "PE",
      "contratos_assinados_durante_a_sancao": [
       {
        "ano": 2026,
@@ -1192,29 +1219,6 @@
      "orgao_sancionador": "Prefeitura Municipal de Guaporé (RS)",
      "esfera": "MUNICIPAL",
      "uf": "RS",
-     "contratos_assinados_durante_a_sancao": [
-      {
-       "ano": 2026,
-       "numero": "191",
-       "valor": 3669.63
-      },
-      {
-       "ano": 2026,
-       "numero": "100",
-       "valor": 758.92
-      }
-     ]
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "18/11/2025",
-     "fim": "18/05/2027",
-     "orgao_sancionador": "Prefeitura Municipal de Cachoeirinha (PE)",
-     "esfera": "MUNICIPAL",
-     "uf": "PE",
      "contratos_assinados_durante_a_sancao": [
       {
        "ano": 2026,
@@ -1256,6 +1260,18 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
+     "inicio": "31/07/2026",
+     "fim": "30/07/2027",
+     "orgao_sancionador": "TRIBUNAL SUPERIOR DO TRABALHO TST",
+     "esfera": "FEDERAL",
+     "uf": "SC",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
      "inicio": "10/03/2026",
      "fim": "10/10/2027",
      "orgao_sancionador": "PREFEITURA MUNICIPAL DE GUARULHOS - SP",
@@ -1268,18 +1284,6 @@
        "valor": 1500.52
       }
      ]
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "31/07/2026",
-     "fim": "30/07/2027",
-     "orgao_sancionador": "TRIBUNAL SUPERIOR DO TRABALHO TST",
-     "esfera": "FEDERAL",
-     "uf": "SC",
-     "contratos_assinados_durante_a_sancao": []
     }
    ],
    "indicio_forte": false,
@@ -1292,18 +1296,6 @@
    "contratos": 1,
    "valor_contratado": 3450.0,
    "sancoes": [
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "12/03/2026",
-     "fim": "12/03/2028",
-     "orgao_sancionador": "PI - FUNDAÇÃO MUNICIPAL DE SAÚDE DE TERESINA",
-     "esfera": "MUNICIPAL",
-     "uf": "PI",
-     "contratos_assinados_durante_a_sancao": []
-    },
     {
      "cadastro": "CEIS",
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
@@ -1333,11 +1325,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "01/06/2026",
-     "fim": "01/06/2027",
-     "orgao_sancionador": "Prefeitura Municipal de João Pessoa (PB)",
+     "inicio": "12/03/2026",
+     "fim": "12/03/2028",
+     "orgao_sancionador": "PI - FUNDAÇÃO MUNICIPAL DE SAÚDE DE TERESINA",
      "esfera": "MUNICIPAL",
-     "uf": "PB",
+     "uf": "PI",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -1350,6 +1342,48 @@
      "orgao_sancionador": "UNIVERSIDADE FEDERAL DE SANTA MARIA",
      "esfera": "FEDERAL",
      "uf": "RS",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "10/09/2025",
+     "fim": "10/09/2028",
+     "orgao_sancionador": "PREFEITURA MUNICIPAL DE SAO JOAQUIM DA BARRA - SP",
+     "esfera": "MUNICIPAL",
+     "uf": "SP",
+     "contratos_assinados_durante_a_sancao": [
+      {
+       "ano": 2025,
+       "numero": "40",
+       "valor": 3450.0
+      }
+     ]
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Suspensão",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "09/11/2026",
+     "fim": "09/11/2027",
+     "orgao_sancionador": "Empresa Brasileira de Correios e Telégrafos - DF",
+     "esfera": "FEDERAL",
+     "uf": "DF",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "01/06/2026",
+     "fim": "01/06/2027",
+     "orgao_sancionador": "Prefeitura Municipal de João Pessoa (PB)",
+     "esfera": "MUNICIPAL",
+     "uf": "PB",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -1375,36 +1409,6 @@
      "esfera": "MUNICIPAL",
      "uf": "SP",
      "contratos_assinados_durante_a_sancao": []
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Suspensão",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "09/11/2026",
-     "fim": "09/11/2027",
-     "orgao_sancionador": "Empresa Brasileira de Correios e Telégrafos",
-     "esfera": "FEDERAL",
-     "uf": "DF",
-     "contratos_assinados_durante_a_sancao": []
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "10/09/2025",
-     "fim": "10/09/2028",
-     "orgao_sancionador": "PREFEITURA MUNICIPAL DE SAO JOAQUIM DA BARRA - SP",
-     "esfera": "MUNICIPAL",
-     "uf": "SP",
-     "contratos_assinados_durante_a_sancao": [
-      {
-       "ano": 2025,
-       "numero": "40",
-       "valor": 3450.0
-      }
-     ]
     }
    ],
    "indicio_forte": false,
@@ -1499,6 +1503,29 @@
    "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=49531675000156"
   },
   {
+   "cnpj": "19758842000135",
+   "contratado": "LCM CONSTRUCAO E COMERCIO S A",
+   "contratos": 2,
+   "valor_contratado": 54840127.99,
+   "sancoes": [
+    {
+     "cadastro": "CEIS",
+     "categoria": "Suspensão",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "10/12/2026",
+     "fim": "10/06/2027",
+     "orgao_sancionador": "DEPARTAMENTO NACIONAL DE INFRAEST.TRANSPORTES",
+     "esfera": "FEDERAL",
+     "uf": "DF",
+     "contratos_assinados_durante_a_sancao": []
+    }
+   ],
+   "indicio_forte": false,
+   "alerta_outros_entes": false,
+   "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=19758842000135"
+  },
+  {
    "cnpj": "01953247000195",
    "contratado": "INSTITUTO CARIOCA DE ATIVIDADES",
    "contratos": 1,
@@ -1529,14 +1556,14 @@
    "sancoes": [
     {
      "cadastro": "CEIS",
-     "categoria": "Suspensão/Interdição das atividades com prazo determinado",
+     "categoria": "Suspensão/Interdição das atividades sem prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "25/05/2026",
-     "fim": "26/05/2027",
-     "orgao_sancionador": "Prefeitura Municipal da Cidade do Rio de Janeiro (RJ)",
-     "esfera": "MUNICIPAL",
-     "uf": "RJ",
+     "inicio": "09/07/2026",
+     "fim": null,
+     "orgao_sancionador": "Supremo Tribunal Federal",
+     "esfera": "FEDERAL",
+     "uf": "DF",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -1553,20 +1580,43 @@
     },
     {
      "cadastro": "CEIS",
-     "categoria": "Suspensão/Interdição das atividades sem prazo determinado",
+     "categoria": "Suspensão/Interdição das atividades com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "09/07/2026",
-     "fim": null,
-     "orgao_sancionador": "Supremo Tribunal Federal",
-     "esfera": "FEDERAL",
-     "uf": "DF",
+     "inicio": "25/05/2026",
+     "fim": "26/05/2027",
+     "orgao_sancionador": "Prefeitura Municipal da Cidade do Rio de Janeiro (RJ)",
+     "esfera": "MUNICIPAL",
+     "uf": "RJ",
      "contratos_assinados_durante_a_sancao": []
     }
    ],
    "indicio_forte": false,
    "alerta_outros_entes": false,
    "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=03686998000118"
+  },
+  {
+   "cnpj": "08060614000170",
+   "contratado": "DEIFERSON CONSTRUTORA LTDA",
+   "contratos": 1,
+   "valor_contratado": 4252683.22,
+   "sancoes": [
+    {
+     "cadastro": "CEIS",
+     "categoria": "Suspensão",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "10/12/2026",
+     "fim": "10/06/2027",
+     "orgao_sancionador": "Petrobras Transporte S.A.",
+     "esfera": "FEDERAL",
+     "uf": "RJ",
+     "contratos_assinados_durante_a_sancao": []
+    }
+   ],
+   "indicio_forte": false,
+   "alerta_outros_entes": false,
+   "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=08060614000170"
   },
   {
    "cnpj": "40254329000101",
@@ -1582,6 +1632,18 @@
      "inicio": "16/05/2025",
      "fim": "16/05/2027",
      "orgao_sancionador": "CONSELHO REGIONAL DE ENFERMAGEM-RJ",
+     "esfera": "FEDERAL",
+     "uf": "RJ",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Suspensão",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "11/06/2026",
+     "fim": "11/10/2027",
+     "orgao_sancionador": "MINISTERIO PUBLICO DA UNIAO",
      "esfera": "FEDERAL",
      "uf": "RJ",
      "contratos_assinados_durante_a_sancao": []
@@ -1605,18 +1667,6 @@
      "vincula_marica": "em regra não",
      "inicio": "09/04/2026",
      "fim": "09/01/2027",
-     "orgao_sancionador": "MINISTERIO PUBLICO DA UNIAO",
-     "esfera": "FEDERAL",
-     "uf": "RJ",
-     "contratos_assinados_durante_a_sancao": []
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Suspensão",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "11/06/2026",
-     "fim": "11/10/2027",
      "orgao_sancionador": "MINISTERIO PUBLICO DA UNIAO",
      "esfera": "FEDERAL",
      "uf": "RJ",
@@ -1693,14 +1743,14 @@
    "sancoes": [
     {
      "cadastro": "CEIS",
-     "categoria": "Suspensão",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "17/06/2025",
-     "fim": "17/06/2027",
-     "orgao_sancionador": "MINISTERIO DA SAUDE",
-     "esfera": "FEDERAL",
-     "uf": "PE",
+     "inicio": "26/02/2025",
+     "fim": "26/02/2027",
+     "orgao_sancionador": "PREFEITURA MUNICIPAL DE PONTE NOVA - MG",
+     "esfera": "MUNICIPAL",
+     "uf": "MG",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -1717,14 +1767,14 @@
     },
     {
      "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "categoria": "Suspensão",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "26/02/2025",
-     "fim": "26/02/2027",
-     "orgao_sancionador": "PREFEITURA MUNICIPAL DE PONTE NOVA - MG",
-     "esfera": "MUNICIPAL",
-     "uf": "MG",
+     "inicio": "17/06/2025",
+     "fim": "17/06/2027",
+     "orgao_sancionador": "MINISTERIO DA SAUDE",
+     "esfera": "FEDERAL",
+     "uf": "PE",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -1744,8 +1794,8 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "29/05/2026",
-     "fim": "29/05/2028",
+     "inicio": "07/04/2026",
+     "fim": "07/04/2028",
      "orgao_sancionador": "SECRETARIA MUNICIPAL DE SAÚDE DE GOIANIA - GO",
      "esfera": "MUNICIPAL",
      "uf": "GO",
@@ -1756,8 +1806,8 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "07/04/2026",
-     "fim": "07/04/2028",
+     "inicio": "29/05/2026",
+     "fim": "29/05/2028",
      "orgao_sancionador": "SECRETARIA MUNICIPAL DE SAÚDE DE GOIANIA - GO",
      "esfera": "MUNICIPAL",
      "uf": "GO",
@@ -1790,29 +1840,6 @@
    "indicio_forte": false,
    "alerta_outros_entes": false,
    "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=24069938000126"
-  },
-  {
-   "cnpj": "21681325000157",
-   "contratado": "MULTIFARMA COM E REPRESENTACOES LTDA",
-   "contratos": 2,
-   "valor_contratado": 366672.9,
-   "sancoes": [
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "26/06/2026",
-     "fim": "26/12/2026",
-     "orgao_sancionador": "Prefeitura Municipal de São José dos Campos (SP)",
-     "esfera": "MUNICIPAL",
-     "uf": "SP",
-     "contratos_assinados_durante_a_sancao": []
-    }
-   ],
-   "indicio_forte": false,
-   "alerta_outros_entes": false,
-   "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=21681325000157"
   },
   {
    "cnpj": "46368367000163",
@@ -1848,11 +1875,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "08/12/2026",
-     "fim": "08/03/2027",
-     "orgao_sancionador": "MGO-PREFEITURA MUNICIPAL DE RIO VERDE",
-     "esfera": "MUNICIPAL",
-     "uf": "GO",
+     "inicio": "16/07/2026",
+     "fim": "16/07/2028",
+     "orgao_sancionador": "COMANDO DO EXERCITO",
+     "esfera": "FEDERAL",
+     "uf": "RJ",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -1860,11 +1887,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "16/07/2026",
-     "fim": "16/07/2028",
-     "orgao_sancionador": "COMANDO DO EXERCITO",
-     "esfera": "FEDERAL",
-     "uf": "RJ",
+     "inicio": "08/12/2026",
+     "fim": "08/03/2027",
+     "orgao_sancionador": "MGO-PREFEITURA MUNICIPAL DE RIO VERDE",
+     "esfera": "MUNICIPAL",
+     "uf": "GO",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -1976,6 +2003,18 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
+     "inicio": "08/12/2025",
+     "fim": "08/12/2028",
+     "orgao_sancionador": "PREFEITURA DE PRUDENTÓPOLIS - PR",
+     "esfera": "MUNICIPAL",
+     "uf": "PR",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
      "inicio": "29/10/2025",
      "fim": "28/10/2027",
      "orgao_sancionador": "Prefeitura Municipal de Osvaldo Cruz (SP)",
@@ -1993,18 +2032,6 @@
      "orgao_sancionador": "Prefeitura Municipal de Bocaina de Minas (MG)",
      "esfera": "MUNICIPAL",
      "uf": "MG",
-     "contratos_assinados_durante_a_sancao": []
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "08/12/2025",
-     "fim": "08/12/2028",
-     "orgao_sancionador": "PREFEITURA DE PRUDENTÓPOLIS - PR",
-     "esfera": "MUNICIPAL",
-     "uf": "PR",
      "contratos_assinados_durante_a_sancao": []
     }
    ],
@@ -2138,11 +2165,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "07/12/2026",
-     "fim": "07/12/2027",
-     "orgao_sancionador": "Prefeitura Municipal de Potirendaba (SP)",
+     "inicio": "28/10/2026",
+     "fim": "28/10/2028",
+     "orgao_sancionador": "Prefeitura Municipal de Água Comprida (MG)",
      "esfera": "MUNICIPAL",
-     "uf": "SP",
+     "uf": "MG",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -2150,11 +2177,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "28/10/2026",
-     "fim": "28/10/2028",
-     "orgao_sancionador": "Prefeitura Municipal de Água Comprida (MG)",
+     "inicio": "07/12/2026",
+     "fim": "07/12/2027",
+     "orgao_sancionador": "Prefeitura Municipal de Potirendaba (SP)",
      "esfera": "MUNICIPAL",
-     "uf": "MG",
+     "uf": "SP",
      "contratos_assinados_durante_a_sancao": []
     }
    ],
@@ -2205,18 +2232,6 @@
    "sancoes": [
     {
      "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "22/09/2025",
-     "fim": "21/09/2027",
-     "orgao_sancionador": "COMANDO DO EXERCITO",
-     "esfera": "FEDERAL",
-     "uf": "RS",
-     "contratos_assinados_durante_a_sancao": []
-    },
-    {
-     "cadastro": "CEIS",
      "categoria": "Suspensão",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
@@ -2229,14 +2244,26 @@
     },
     {
      "cadastro": "CEIS",
-     "categoria": "Suspensão",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "20/02/2026",
-     "fim": "20/02/2028",
-     "orgao_sancionador": "MINISTERIO DA SAUDE",
+     "inicio": "22/09/2025",
+     "fim": "21/09/2027",
+     "orgao_sancionador": "COMANDO DO EXERCITO",
      "esfera": "FEDERAL",
-     "uf": "RO",
+     "uf": "RS",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "23/12/2026",
+     "fim": "22/12/2027",
+     "orgao_sancionador": "COMANDO DA AERONAUTICA",
+     "esfera": "FEDERAL",
+     "uf": "PR",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -2262,34 +2289,23 @@
      "esfera": null,
      "uf": "SC",
      "contratos_assinados_durante_a_sancao": []
-    }
-   ],
-   "indicio_forte": false,
-   "alerta_outros_entes": false,
-   "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=13482516000161"
-  },
-  {
-   "cnpj": "33065699000127",
-   "contratado": "SEGUROS SURA S.A.",
-   "contratos": 1,
-   "valor_contratado": 41899.0,
-   "sancoes": [
+    },
     {
      "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "categoria": "Suspensão",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "19/03/2026",
-     "fim": "19/12/2026",
-     "orgao_sancionador": "SECRETARIA MUNICIPAL DE SAUDE DE CARUARU - PE",
-     "esfera": "MUNICIPAL",
-     "uf": "PE",
+     "inicio": "20/02/2026",
+     "fim": "20/02/2028",
+     "orgao_sancionador": "MINISTERIO DA SAUDE",
+     "esfera": "FEDERAL",
+     "uf": "RO",
      "contratos_assinados_durante_a_sancao": []
     }
    ],
    "indicio_forte": false,
    "alerta_outros_entes": false,
-   "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=33065699000127"
+   "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=13482516000161"
   },
   {
    "cnpj": "04884221000120",
@@ -2313,6 +2329,29 @@
    "indicio_forte": false,
    "alerta_outros_entes": false,
    "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=04884221000120"
+  },
+  {
+   "cnpj": "59890563000145",
+   "contratado": "LC COMERCIO DE EQUIP MEDICO HOSPIT LTDA",
+   "contratos": 1,
+   "valor_contratado": 36000.0,
+   "sancoes": [
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "10/12/2026",
+     "fim": "10/12/2027",
+     "orgao_sancionador": "Prefeitura Municipal de Surubim (PE)",
+     "esfera": "MUNICIPAL",
+     "uf": "PE",
+     "contratos_assinados_durante_a_sancao": []
+    }
+   ],
+   "indicio_forte": false,
+   "alerta_outros_entes": false,
+   "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=59890563000145"
   },
   {
    "cnpj": "38329458000161",
@@ -2418,8 +2457,8 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "13/05/2026",
-     "fim": "13/05/2028",
+     "inicio": "27/07/2026",
+     "fim": "27/07/2028",
      "orgao_sancionador": "SECRETARIA MUNICIPAL DE SAÚDE DE GOIANIA - GO",
      "esfera": "MUNICIPAL",
      "uf": "GO",
@@ -2430,8 +2469,8 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "27/07/2026",
-     "fim": "27/07/2028",
+     "inicio": "07/04/2026",
+     "fim": "07/04/2028",
      "orgao_sancionador": "SECRETARIA MUNICIPAL DE SAÚDE DE GOIANIA - GO",
      "esfera": "MUNICIPAL",
      "uf": "GO",
@@ -2466,8 +2505,8 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "07/04/2026",
-     "fim": "07/04/2028",
+     "inicio": "27/07/2026",
+     "fim": "27/07/2028",
      "orgao_sancionador": "SECRETARIA MUNICIPAL DE SAÚDE DE GOIANIA - GO",
      "esfera": "MUNICIPAL",
      "uf": "GO",
@@ -2478,8 +2517,8 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "27/07/2026",
-     "fim": "27/07/2028",
+     "inicio": "13/05/2026",
+     "fim": "13/05/2028",
      "orgao_sancionador": "SECRETARIA MUNICIPAL DE SAÚDE DE GOIANIA - GO",
      "esfera": "MUNICIPAL",
      "uf": "GO",
@@ -2507,11 +2546,46 @@
      "esfera": "MUNICIPAL",
      "uf": "MG",
      "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Declaração de Inidoneidade com prazo determinado",
+     "alcance": "todos os entes (inidoneidade)",
+     "vincula_marica": "sim",
+     "inicio": "23/10/2026",
+     "fim": "23/10/2029",
+     "orgao_sancionador": "Prefeitura Municipal de Belo Horizonte - MG",
+     "esfera": "MUNICIPAL",
+     "uf": "MG",
+     "contratos_assinados_durante_a_sancao": []
     }
    ],
    "indicio_forte": false,
    "alerta_outros_entes": false,
    "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=31953767000169"
+  },
+  {
+   "cnpj": "18459930000173",
+   "contratado": "GBS SOLUCOES COMERCIAIS LTDA",
+   "contratos": 1,
+   "valor_contratado": 21520.8,
+   "sancoes": [
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "17/12/2026",
+     "fim": "17/03/2027",
+     "orgao_sancionador": "Tribunal de Justiça do Estado do Rio de Janeiro (TJRJ)",
+     "esfera": "ESTADUAL",
+     "uf": "RJ",
+     "contratos_assinados_durante_a_sancao": []
+    }
+   ],
+   "indicio_forte": false,
+   "alerta_outros_entes": false,
+   "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=18459930000173"
   },
   {
    "cnpj": "13898616000173",
@@ -2521,7 +2595,7 @@
    "sancoes": [
     {
      "cadastro": "CNEP",
-     "categoria": "Multa",
+     "categoria": "Publicação extraordinária da decisão condenatória",
      "alcance": "não impede contratar (ex.: multa)",
      "vincula_marica": "não",
      "inicio": "11/10/2017",
@@ -2533,7 +2607,7 @@
     },
     {
      "cadastro": "CNEP",
-     "categoria": "Publicação extraordinária da decisão condenatória",
+     "categoria": "Multa",
      "alcance": "não impede contratar (ex.: multa)",
      "vincula_marica": "não",
      "inicio": "11/10/2017",
@@ -2582,11 +2656,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "16/10/2026",
-     "fim": "16/10/2028",
-     "orgao_sancionador": "TRIBUNAL DE JUSTICA DO ESTADO DO R. G. NORTE",
-     "esfera": "ESTADUAL",
-     "uf": "RN",
+     "inicio": "18/03/2026",
+     "fim": "11/03/2027",
+     "orgao_sancionador": "COMANDO DO EXERCITO",
+     "esfera": "FEDERAL",
+     "uf": "DF",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -2594,11 +2668,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "05/10/2026",
-     "fim": "05/10/2029",
-     "orgao_sancionador": "COMANDO DO EXERCITO",
-     "esfera": "FEDERAL",
-     "uf": "MG",
+     "inicio": "16/10/2026",
+     "fim": "16/10/2028",
+     "orgao_sancionador": "TRIBUNAL DE JUSTICA DO ESTADO DO R. G. NORTE",
+     "esfera": "ESTADUAL",
+     "uf": "RN",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -2618,11 +2692,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "18/03/2026",
-     "fim": "11/03/2027",
+     "inicio": "05/10/2026",
+     "fim": "05/10/2029",
      "orgao_sancionador": "COMANDO DO EXERCITO",
      "esfera": "FEDERAL",
-     "uf": "DF",
+     "uf": "MG",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -2688,6 +2762,29 @@
    "indicio_forte": false,
    "alerta_outros_entes": false,
    "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=44258379000100"
+  },
+  {
+   "cnpj": "51648540000117",
+   "contratado": "CARVAZAN COMERCIO DE VARIEDADES LTDA",
+   "contratos": 1,
+   "valor_contratado": 13315.68,
+   "sancoes": [
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "23/11/2026",
+     "fim": "22/11/2029",
+     "orgao_sancionador": "MSP-PREFEITURA MUNICIPAL DE BOTUCATU",
+     "esfera": "MUNICIPAL",
+     "uf": "SP",
+     "contratos_assinados_durante_a_sancao": []
+    }
+   ],
+   "indicio_forte": false,
+   "alerta_outros_entes": false,
+   "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=51648540000117"
   },
   {
    "cnpj": "20371330000109",
@@ -3037,6 +3134,30 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
+     "inicio": "16/12/2026",
+     "fim": "16/03/2027",
+     "orgao_sancionador": "CONSELHO FEDERAL DE CONTABILIDADE",
+     "esfera": "FEDERAL",
+     "uf": "DF",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "03/12/2026",
+     "fim": "03/12/2028",
+     "orgao_sancionador": "ETO-PROCURADORIA GERAL DA JUSTIÇA TOCANTINS",
+     "esfera": "ESTADUAL",
+     "uf": "TO",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
      "inicio": "03/12/2026",
      "fim": "03/12/2028",
      "orgao_sancionador": "Ministério Público do Estado de Tocantins - MPTO",
@@ -3073,46 +3194,11 @@
    "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=48778881000100"
   },
   {
-   "cnpj": "55442589000170",
-   "contratado": "SKY CLEAN COM. EQUIPAMENTOS LTDA",
-   "contratos": 1,
-   "valor_contratado": 3600.0,
-   "sancoes": [
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "03/09/2026",
-     "fim": "03/05/2027",
-     "orgao_sancionador": "CRR-SECRETARIA-EXECUTIVA C. A ASS EMERGENCIAL",
-     "esfera": "FEDERAL",
-     "uf": "RR",
-     "contratos_assinados_durante_a_sancao": []
-    }
-   ],
-   "indicio_forte": false,
-   "alerta_outros_entes": false,
-   "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=55442589000170"
-  },
-  {
    "cnpj": "26405348000152",
    "contratado": "PLANEJAR DISTRIBUIDORA E IMPORTADORA LTD",
    "contratos": 1,
    "valor_contratado": 3040.0,
    "sancoes": [
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "22/05/2026",
-     "fim": "22/05/2029",
-     "orgao_sancionador": "UNIVERSIDADE FEDERAL DE ITAJUBA",
-     "esfera": "FEDERAL",
-     "uf": "MG",
-     "contratos_assinados_durante_a_sancao": []
-    },
     {
      "cadastro": "CEIS",
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
@@ -3130,10 +3216,10 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "06/11/2025",
-     "fim": "06/11/2027",
-     "orgao_sancionador": "PREFEITURA MUNICIPAL DE BORDA DA MATA - MG",
-     "esfera": "MUNICIPAL",
+     "inicio": "22/05/2026",
+     "fim": "22/05/2029",
+     "orgao_sancionador": "UNIVERSIDADE FEDERAL DE ITAJUBA",
+     "esfera": "FEDERAL",
      "uf": "MG",
      "contratos_assinados_durante_a_sancao": []
     },
@@ -3142,11 +3228,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "12/12/2025",
-     "fim": "12/12/2026",
-     "orgao_sancionador": "MINISTERIO DA SAUDE",
-     "esfera": "FEDERAL",
-     "uf": "PB",
+     "inicio": "06/11/2025",
+     "fim": "06/11/2027",
+     "orgao_sancionador": "PREFEITURA MUNICIPAL DE BORDA DA MATA - MG",
+     "esfera": "MUNICIPAL",
+     "uf": "MG",
      "contratos_assinados_durante_a_sancao": []
     }
    ],
@@ -3165,11 +3251,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "05/11/2026",
-     "fim": "05/11/2027",
+     "inicio": "15/12/2026",
+     "fim": "15/06/2027",
      "orgao_sancionador": "COMANDO DO EXERCITO",
      "esfera": "FEDERAL",
-     "uf": "PR",
+     "uf": "MG",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -3177,11 +3263,11 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "10/11/2026",
-     "fim": "08/02/2027",
-     "orgao_sancionador": "COMANDO DA AERONAUTICA",
+     "inicio": "26/08/2026",
+     "fim": "20/07/2027",
+     "orgao_sancionador": "MIN.DA GEST.E DA INOVACAO EM SERVICOS PUBLICO",
      "esfera": "FEDERAL",
-     "uf": "SP",
+     "uf": "AC",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -3201,11 +3287,23 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "26/08/2026",
-     "fim": "20/07/2027",
-     "orgao_sancionador": "MIN.DA GEST.E DA INOVACAO EM SERVICOS PUBLICO",
+     "inicio": "10/11/2026",
+     "fim": "08/02/2027",
+     "orgao_sancionador": "COMANDO DA AERONAUTICA",
      "esfera": "FEDERAL",
-     "uf": "AC",
+     "uf": "SP",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "05/11/2026",
+     "fim": "05/11/2027",
+     "orgao_sancionador": "COMANDO DO EXERCITO",
+     "esfera": "FEDERAL",
+     "uf": "PR",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -3236,23 +3334,11 @@
      "categoria": "Suspensão",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "11/11/2025",
-     "fim": "11/11/2027",
-     "orgao_sancionador": "COMANDO DA MARINHA",
-     "esfera": "FEDERAL",
-     "uf": "RJ",
-     "contratos_assinados_durante_a_sancao": []
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Suspensão",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "02/10/2025",
-     "fim": "01/10/2027",
+     "inicio": "17/02/2025",
+     "fim": "17/02/2027",
      "orgao_sancionador": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
      "esfera": "FEDERAL",
-     "uf": "PA",
+     "uf": "MG",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -3272,8 +3358,8 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "22/07/2026",
-     "fim": "22/07/2028",
+     "inicio": "23/02/2026",
+     "fim": "23/02/2027",
      "orgao_sancionador": "UNIVERSIDADE FEDERAL DE SANTA CATARINA",
      "esfera": "FEDERAL",
      "uf": "SC",
@@ -3284,8 +3370,8 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "23/02/2026",
-     "fim": "23/02/2027",
+     "inicio": "22/07/2026",
+     "fim": "22/07/2028",
      "orgao_sancionador": "UNIVERSIDADE FEDERAL DE SANTA CATARINA",
      "esfera": "FEDERAL",
      "uf": "SC",
@@ -3296,11 +3382,23 @@
      "categoria": "Suspensão",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "17/02/2025",
-     "fim": "17/02/2027",
+     "inicio": "11/11/2025",
+     "fim": "11/11/2027",
+     "orgao_sancionador": "COMANDO DA MARINHA",
+     "esfera": "FEDERAL",
+     "uf": "RJ",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Suspensão",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "02/10/2025",
+     "fim": "01/10/2027",
      "orgao_sancionador": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
      "esfera": "FEDERAL",
-     "uf": "MG",
+     "uf": "PA",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -3517,6 +3615,18 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
+     "inicio": "19/05/2026",
+     "fim": "18/05/2027",
+     "orgao_sancionador": "COMANDO DO EXERCITO",
+     "esfera": "FEDERAL",
+     "uf": "DF",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
      "inicio": "31/07/2026",
      "fim": "31/07/2027",
      "orgao_sancionador": "TRIBUNAL DE CONTAS DO ESTADO DO R. DE JANEIRO",
@@ -3541,11 +3651,23 @@
      "categoria": "Impedimento/proibição de contratar com prazo determinado",
      "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
      "vincula_marica": "em regra não",
-     "inicio": "19/05/2026",
-     "fim": "18/05/2027",
-     "orgao_sancionador": "COMANDO DO EXERCITO",
+     "inicio": "12/09/2025",
+     "fim": "11/09/2027",
+     "orgao_sancionador": "CONSELHO REGION. DE ENGENHARIA E AGRONOMIA/PR",
      "esfera": "FEDERAL",
-     "uf": "DF",
+     "uf": "PR",
+     "contratos_assinados_durante_a_sancao": []
+    },
+    {
+     "cadastro": "CEIS",
+     "categoria": "Impedimento/proibição de contratar com prazo determinado",
+     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
+     "vincula_marica": "em regra não",
+     "inicio": "20/10/2025",
+     "fim": "19/10/2027",
+     "orgao_sancionador": "CONSELHO REGION. DE ENGENHARIA E AGRONOMIA/PR",
+     "esfera": "FEDERAL",
+     "uf": "PR",
      "contratos_assinados_durante_a_sancao": []
     },
     {
@@ -3582,30 +3704,6 @@
      "orgao_sancionador": "Tribunal de Contas do Estado do Rio de Janeiro - TCE-RJ",
      "esfera": "ESTADUAL",
      "uf": "RJ",
-     "contratos_assinados_durante_a_sancao": []
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "20/10/2025",
-     "fim": "19/10/2027",
-     "orgao_sancionador": "CONSELHO REGION. DE ENGENHARIA E AGRONOMIA/PR",
-     "esfera": "FEDERAL",
-     "uf": "PR",
-     "contratos_assinados_durante_a_sancao": []
-    },
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "12/09/2025",
-     "fim": "11/09/2027",
-     "orgao_sancionador": "CONSELHO REGION. DE ENGENHARIA E AGRONOMIA/PR",
-     "esfera": "FEDERAL",
-     "uf": "PR",
      "contratos_assinados_durante_a_sancao": []
     }
    ],
@@ -3682,29 +3780,6 @@
    "indicio_forte": false,
    "alerta_outros_entes": false,
    "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=23444446000100"
-  },
-  {
-   "cnpj": "56970219000178",
-   "contratado": "56.970.219 ROGER EUZEBIO GARCIA",
-   "contratos": 1,
-   "valor_contratado": 323.25,
-   "sancoes": [
-    {
-     "cadastro": "CEIS",
-     "categoria": "Impedimento/proibição de contratar com prazo determinado",
-     "alcance": "em regra vale só para o ente que sancionou; não vincula Maricá (conferir com o jurídico)",
-     "vincula_marica": "em regra não",
-     "inicio": "19/10/2026",
-     "fim": "19/12/2026",
-     "orgao_sancionador": "MIN.DA GEST.E DA INOVACAO EM SERVICOS PUBLICO",
-     "esfera": "FEDERAL",
-     "uf": "DF",
-     "contratos_assinados_durante_a_sancao": []
-    }
-   ],
-   "indicio_forte": false,
-   "alerta_outros_entes": false,
-   "fonte": "https://portaldatransparencia.gov.br/sancoes/consulta?cpfCnpj=56970219000178"
   },
   {
    "cnpj": "50958011000157",
