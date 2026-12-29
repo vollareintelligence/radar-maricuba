@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-29T03:06:02Z",
+ "coletadoEm": "2026-12-29T18:12:46Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 46,
+ "total": 47,
  "itens": [
   {
    "id": "a93aa432ab",
@@ -22,7 +22,7 @@
    "id": "a7623c6694",
    "titulo": "Firjan SENAI conclui projeto que mapeou a biodiversidade das Ilhas Maricás e alcançou mais de 22 mil pessoas - Firjan",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2ZJRUJNcGZuZUx3TnVqTXMyNGVfVkUxSTAtSmZIWDNxeTVJTl82QlJ4OElzNkpZQ2tUYkRMb3VSTlhpMzhKX0NmNHZaa29ldFVPaTdxRVNlSzFDaHoyLVJLcHRpQ25yUUdTNVN4el9rSlI5RjMtaEVYNGpybGNqNUVBWE1BOU9XcndFaU80ZVNjZ3ppSFpLai1sX1pTQlBvV3lxUFRpNGpvaDJydkpSVVBEQ2FrNGswMFFkMmpxRk4?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.firjan.com.br/noticias/firjan-senai-conclui-projeto-que-mapeou-biodiversidade-das-ilhas-maricas-e-alcancou-mais",
    "data": "2026-12-14",
    "veiculo": "Firjan",
    "dominioVeiculo": "https://www.firjan.com.br",
@@ -34,7 +34,7 @@
    "id": "837c8b26ce",
    "titulo": "Maricá intensifica obras de pavimentação e drenagem no Jardim Atlântico Leste, em Itaipuaçu - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2xwaHhKN1l1dlU4T3M4dWdqdnprVG9OQ0o3ellpakhvNy1wZEdQZnE0RWVmRkt6TVRzbFRhaFNJdmM3dWg5X3g3dkhHa19YeG94TUx6N05Fb0g4TnFYb2lmai15YzlDV0dRQmtrdUtxdHkzSjJUdnNsNDdJVHVtM0E3VFlHSW1RVzlKZkZ3V3lKeXpfTG1hQ1JhRXMtYXZXSFlYM016YnZ6UklrSHdkbGM2OG9DZE05ZGZlUDRLcGtMNW04VlFZ?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-intensifica-obras-de-pavimentacao-e-drenagem-no-jardim-atlantico-leste-em-itaipuacu/",
    "data": "2026-10-29",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -46,7 +46,7 @@
    "id": "7d194eea52",
    "titulo": "Maricá asfalta e faz novas calçadas no Jardim Atlântico Leste, em Itaipuaçu - O Dia",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0JQN1JrbXE1QnJodEViQU1uT2RQNUlFckdLUHRxRGEta0ZuNzNUZEpOQ3NDcnp3Y2htV25uV200ZGtaMnItSHdxaS1wSk9iX2lfb1hoOVhhT2xXR1BIal9nVmRxNWNWODJpRzV5VTdXWHFxaEpmMnZvbmNtaW45Wk92U29XNzdsTFkxVWdnY25ET3Z6MktrdDNxTVdILVgwcGNkVzNmbGpUbzVINEpJSlpzdnRpTk1LTGZqMjNMcmJTcVXSAcgBQVVfeXFMTlV6QWRaU3lmaHhvNEFsQXNHcUI0VmN5dG5kNV8yVTZKWjFwazRlQjdUU1lXWU0wc1ZUV0xrOF9IcmxzQ1k5S1ZudzZvUm56NzNKZ1dHVEwxaW12VkxVNE96OHFDdEdGTFd1MThIak9YRURzM3RleDNjWEp0eGdmZTJyQmR1dEhRNFVzZnFLQUZRb3JiUmEtdTAyU0NMcGlUOWpRZDVnOFIwcENLNkY5TE96SmdIZVRVMTNCYzB0OUw3eUVwNXdBak4?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://odia.ig.com.br/marica/2026/10/7313003-marica-asfalta-e-faz-novas-calcadas-no-jardim-atlantico-leste-em-itaipuacu.html",
    "data": "2026-10-16",
    "veiculo": "O Dia",
    "dominioVeiculo": "https://odia.ig.com.br",
@@ -64,6 +64,18 @@
    "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "asfalto"
+   ]
+  },
+  {
+   "id": "dccfb1b6e2",
+   "titulo": "Maricá corta imposto para atrair empresas de tecnologia e garante 40 empregos em nova fábrica de aeronaves - Jornal Folha da Terra",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tWHNIX21ZNkswMzhiOUJWUEQwcUxCVjdyMGVkdVZxVWhHa256V2tFZDhxbjFTMGxxNnNNYURJNHB6Ukp2REhJcWViYmdWdnFvMjVMaWJteHVlY0dTTnRPWlVRTQ?oc=5",
+   "linkOriginal": null,
+   "data": "2026-09-24",
+   "veiculo": "Jornal Folha da Terra",
+   "dominioVeiculo": "https://folhadaterradigital.com.br",
+   "temas": [
+    "aviões"
    ]
   },
   {
@@ -187,18 +199,6 @@
    ]
   },
   {
-   "id": "90a267d5a0",
-   "titulo": "Grupo português negocia construção de novo hotel resort em Maricá - Maricá Info",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXpZX1N4SWtmc05ZMlEzbDFBV0Y0ckNtTHB3ZTd0ZkgyQVNpQUxDVXlLbDlORDFsM2hXY096MEg2NDVaeWRocWRaV3NVeGEzLWx2QzlYSWpnbUM3allfSmtSUEtkbjhOM083SmtRdkxZOTBmak1qSlZmZ1R1ZUhUVkg5ZjlVSkY4S25UaEktSTUxSFptR2d0eE9WWm5xekp1emtsQVNJNmpfdGZN?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/grupo-portugues-negocia-construcao-de-novo-hotel-resort-em-marica/",
-   "data": "2026-06-12",
-   "veiculo": "Maricá Info",
-   "dominioVeiculo": "https://maricainfo.com",
-   "temas": [
-    "hoteis"
-   ]
-  },
-  {
    "id": "653140f1a2",
    "titulo": "Maricá vai ter voos internacionais? Entenda o que o projeto do aeroporto realmente prevê - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd1lFemNDLU5QQ3JHeGp2TnAxcmljOENCQWxtd0p4aEt5b3ZwcF9oNmlNY2ZEdWZPSDdPUFM5aEM3ZjBKTUdDSUdwX3pvUjVFR2hFNTBNVjhkRy1xTEhrcVFmR1QyZ1BXR2Z1WmotQ0lzc2ktYlA2OUNoU3MxY094RzNuUVh4Qjg2cjhhOXFKOHplOURLYWk5OWQtSGdUVy1UeWNFMzY0YmE5djlCeGZsdzljTGlCV29ERkg3Qm1rbjM1djB2TjlpY2hB?oc=5",
@@ -295,13 +295,13 @@
    ]
   },
   {
-   "id": "1bdf926006",
-   "titulo": "Maricá terá teleféricos em Ponta Negra - A Tribuna RJ",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1lJWHNSbEJiTlJtZTEtOHUtQXZ3MThOakVVamNBV1pFaXZMc1VmNjQ0VUVTN2VFY29tMDVPNE5CMS1fV2dudG5DZTBNN1lydXM2YVEyLWdOejlSNGxyOFlfU3ZwejBSeHZDRHR5OWRuTDlOY1dtanlzVU00eUFOTzRR?oc=5",
-   "linkOriginal": "https://www.atribunarj.com.br/materia/marica-tera-telefericos-em-ponta-negra",
+   "id": "aa3ea2fe6b",
+   "titulo": "Prefeitura de Maricá firma acordo para instalação de teleféricos em Ponta Negra - O Dia",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjQxbzNfZ3VwaUN6NUtNUzVYdTF0Ni1ScWIySTRTUFJ5dm1aNjNZdXpXbFBTUnpCVWx6MjdjWnFjdS1DckpvTWRPUzhpMUhpRjZCZmlILURKekxZcmN0SUpmLTJ6ZkwzZWk1dzVydXpWZ1NaNV9lMG1qTXFGRjg2eko4V3JCV2NlcjdXWG91bTF1eEdYbGk5OWpJYjdrTDFSV1AxUU1wYTdRTmhtR3BTc2szZHBLd09raEFCNEdVcWgwdllmU19EVWhB0gHPAUFVX3lxTE9XeklrUnpCTUlfNnR5RWJIbmd1bk1weDFucUZ6bUgtWkwtSndVWVk4UkJRSEw3YkRBdDJ2dW9GT2Q1Z1NNT0xZNENVUjBsWUZQd2pkb3I3MklfQldNLTRNbXhQMVhZdW80MHNFSS1reXNZd0o3RHBFQXR0RFNJYnlpZnVfTExoakNGaC15YzBTX2pWTC02LTZpeU1KQ2cxWUdFNUY3LVF1QUxSRE9ocGZBZVlsUmUxYmhOU21RbExMaVVrOHp2WGx0MndtakxJRQ?oc=5",
+   "linkOriginal": "https://odia.ig.com.br/marica/2025/12/7181084-prefeitura-de-marica-firma-acordo-para-instalacao-de-telefericos-em-ponta-negra.html",
    "data": "2025-12-17",
-   "veiculo": "A Tribuna RJ",
-   "dominioVeiculo": "https://www.atribunarj.com.br",
+   "veiculo": "O Dia",
+   "dominioVeiculo": "https://odia.ig.com.br",
    "temas": [
     "vlt"
    ]
@@ -439,6 +439,18 @@
    ]
   },
   {
+   "id": "798a0b7373",
+   "titulo": "Aeroporto de Maricá (RJ) bate recorde de 40 mil movimentações e cresce como polo logístico na região - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1N3VDZOeWVpbUx3Njh1M1YwcUpMdzExdWpFdHpqY0IxczVPOUQyNXZBWC1STnpNa1BJSFNOMHlPYW5mUWJ0d3QwMGh2OVRFSkkzbDViZnFhcEZlaG5NcGhEeTdJaDNYUmtXSVdwQ1czdGM3cHpES3Q2NzFrZW50OXRaemhQUnhUNXFvbk9sQnQ1Zm1UbUdIYmc0VktIS2o2UFZLWnFPZ1ppdU0tcDlhRWVQckl2NHg5QXfSAboBQVVfeXFMTTdTd1Q2TnllaW1MdzY4dTNWMHFKTHcxMXVqRXR6amNCMXM1TzlEMjV2QVgtUk56TWtQSUhTTjB5T2FuZlFidHd0MDBodjlURUpJM2w1YmZxYXBGZWhuTXBoRHk3SWgzWFJrV0lXcENXM3RjN3B6REt0Njcxa2VudDl0WnpoUFJ4VDVxb25PbEJ0NWZtVG1HSGJnNFZLSEtqNlBWS1pxT2daaXVNLXA5YUVlUHJJdjR4OUF3?oc=5",
+   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-rj-bate-recorde-de-40-mil-movimentacoes-e-cresce-como-polo-logistico-na-regiao/",
+   "data": "2025-05-26",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
    "id": "da567236ee",
    "titulo": "Aeroporto de Maricá terá pista de pouso e decolagem coberta com grafeno - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWkJzUkxLYlltQ2k1bHQxZzlzYTdfUFJBNDcydlJfaVU4OTJTTGtYZXhBWlY4R1d4STFVb09MWTBmMkx6dEdfVnBsT3Q0NnowX0V0c2tKa2RydWw0WTR3TmE1Q3dmR2sxYUxiOWlncFZjbExOTnNjN01mYWZNaTNsM1llQkI4QjE0dHZqQkRsSmZ0cG82X1HSAZYBQVVfeXFMT1pCc1JMS2JZbUNpNWx0MWc5c2E3X1BSQTQ3MnZSX2lVODkyU0xrWGV4QVpWOEdXeEkxVW9PTFkwZjJMenRHX1ZwbE90NDZ6MF9FdHNrSmtkcnVsNFk0d05hNUN3ZkdrMWFMYjlpZ3BWY2xMTk5zYzdNZmFmTWkzbDNZZUJCOEIxNHR2akJEbEpmdHBvNl9R?oc=5",
@@ -454,7 +466,7 @@
    "id": "a03f25535c",
    "titulo": "Maricá na rota do vinho? Quaquá anuncia rótulo com nome da cidade e a construção de uma vinícola-hotel - Extra online",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ29BYk9lUUJtb1o4ZlR3VVhjaVNCaXlXanB2OXRHbXlHTVY1YTAtRUdma3ZlZk9GcEI3WkVYcHZ6MEtVWHplUkNZS1FlenFsUmtqMWdOeGlSWG9OU0Y0UmQxQm0zeHJVbHNtYUxXX0hnOC1ndHM5M2ZmV2llaFRmSmphTUN1QlpNeENIbjRpdm1UcGhhU1BiVjlPVFd0Y2lHYWR0NmJ4cHVWU2ZIbS1KemdPd3ZfRjA2a0lzeUliMnYtUTFGb01jRmxvdGY0T2R4dTdEeUhhYzk1emNFMzRLcFNGTHpqQmstaVV6QjRMNU5RZGZIRWlWXy1n0gGIAkFVX3lxTFBOb1BBYlJMMm85VUhqX3VlVWZjRWhEYTQ3YXE1RnZ4dEw3Uk1EWFI2MFYwZGRIT3lXUDlvdjREa2g3dXJaNU1zZGRNV0c1VGVQZTl0dmJxLU5PbXpqQXp6N0ttVXRYU0hSYlBDNzdETFYyTnpuUGxNUG5IWHdaYzlVbDhNU1dKU1VNZFY3MnZtbUVtelUzaUxCOWtHSnduLTdWcXpybUw5WmdHVXhqNTlpQ0NNQkpDbFlRdWZReEhWTzVjelZzVWRKZ25rUExDTTEyVTF4cVV2cDJOTzd0U3o1Y2Nvb010NzlVYW10Y3IyYk9uUDRwZUVPVkI5NkFfbU92a3JCbDh0UQ?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://extra.globo.com/rio/cidades/marica/noticia/2025/05/marica-na-rota-do-vinho-quaqua-anuncia-rotulo-com-nome-da-cidade-e-a-construcao-de-uma-vinicola-hotel.ghtml",
    "data": "2025-05-02",
    "veiculo": "Extra online",
    "dominioVeiculo": "https://extra.globo.com",
