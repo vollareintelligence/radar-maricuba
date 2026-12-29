@@ -1,39 +1,39 @@
 [
  {
   "id":1,
-  "votos":961,
-  "sim":957,
-  "nao":3,
+  "votos":968,
+  "sim":962,
+  "nao":5,
   "abstencao":1,
-  "votos_executivo":150,
-  "sim_executivo":147
+  "votos_executivo":157,
+  "sim_executivo":152
  },
  {
   "id":2,
-  "votos":126,
-  "sim":125,
+  "votos":133,
+  "sim":132,
   "nao":1,
   "abstencao":0,
-  "votos_executivo":11,
-  "sim_executivo":11
+  "votos_executivo":18,
+  "sim_executivo":18
  },
  {
   "id":3,
-  "votos":1245,
-  "sim":1243,
+  "votos":1252,
+  "sim":1250,
   "nao":1,
   "abstencao":1,
-  "votos_executivo":203,
-  "sim_executivo":202
+  "votos_executivo":210,
+  "sim_executivo":209
  },
  {
   "id":5,
-  "votos":1139,
-  "sim":1073,
-  "nao":51,
+  "votos":1146,
+  "sim":1076,
+  "nao":55,
   "abstencao":15,
-  "votos_executivo":187,
-  "sim_executivo":130
+  "votos_executivo":194,
+  "sim_executivo":133
  },
  {
   "id":6,
@@ -46,21 +46,21 @@
  },
  {
   "id":8,
-  "votos":1105,
-  "sim":1097,
+  "votos":1112,
+  "sim":1104,
   "nao":6,
   "abstencao":2,
-  "votos_executivo":180,
-  "sim_executivo":180
+  "votos_executivo":187,
+  "sim_executivo":187
  },
  {
   "id":11,
-  "votos":1279,
-  "sim":1277,
+  "votos":1286,
+  "sim":1284,
   "nao":2,
   "abstencao":0,
-  "votos_executivo":222,
-  "sim_executivo":222
+  "votos_executivo":229,
+  "sim_executivo":229
  },
  {
   "id":14,
@@ -91,21 +91,21 @@
  },
  {
   "id":17,
-  "votos":988,
-  "sim":986,
+  "votos":982,
+  "sim":980,
   "nao":2,
   "abstencao":0,
-  "votos_executivo":162,
-  "sim_executivo":162
+  "votos_executivo":165,
+  "sim_executivo":165
  },
  {
   "id":22,
-  "votos":165,
-  "sim":164,
+  "votos":172,
+  "sim":171,
   "nao":1,
   "abstencao":0,
-  "votos_executivo":15,
-  "sim_executivo":15
+  "votos_executivo":22,
+  "sim_executivo":22
  },
  {
   "id":23,
@@ -118,21 +118,21 @@
  },
  {
   "id":25,
-  "votos":1171,
-  "sim":1169,
+  "votos":1178,
+  "sim":1176,
   "nao":1,
   "abstencao":1,
-  "votos_executivo":178,
-  "sim_executivo":178
+  "votos_executivo":185,
+  "sim_executivo":185
  },
  {
   "id":28,
-  "votos":1112,
-  "sim":1108,
+  "votos":1115,
+  "sim":1111,
   "nao":4,
   "abstencao":0,
-  "votos_executivo":183,
-  "sim_executivo":183
+  "votos_executivo":186,
+  "sim_executivo":186
  },
  {
   "id":29,
@@ -154,39 +154,39 @@
  },
  {
   "id":32,
-  "votos":1134,
-  "sim":1132,
+  "votos":1141,
+  "sim":1139,
   "nao":2,
   "abstencao":0,
-  "votos_executivo":186,
-  "sim_executivo":186
+  "votos_executivo":193,
+  "sim_executivo":193
  },
  {
   "id":34,
-  "votos":1445,
-  "sim":1443,
+  "votos":1452,
+  "sim":1450,
   "nao":2,
   "abstencao":0,
-  "votos_executivo":230,
-  "sim_executivo":230
+  "votos_executivo":237,
+  "sim_executivo":237
  },
  {
   "id":37,
-  "votos":1303,
-  "sim":1300,
+  "votos":1310,
+  "sim":1307,
   "nao":0,
   "abstencao":3,
-  "votos_executivo":205,
-  "sim_executivo":203
+  "votos_executivo":212,
+  "sim_executivo":210
  },
  {
   "id":38,
-  "votos":1438,
-  "sim":1434,
+  "votos":1445,
+  "sim":1441,
   "nao":4,
   "abstencao":0,
-  "votos_executivo":221,
-  "sim_executivo":220
+  "votos_executivo":228,
+  "sim_executivo":227
  },
  {
   "id":39,
@@ -199,12 +199,12 @@
  },
  {
   "id":40,
-  "votos":1023,
-  "sim":1019,
+  "votos":1030,
+  "sim":1026,
   "nao":4,
   "abstencao":0,
-  "votos_executivo":156,
-  "sim_executivo":156
+  "votos_executivo":163,
+  "sim_executivo":163
  },
  {
   "id":41,
@@ -217,29 +217,29 @@
  },
  {
   "id":42,
-  "votos":1225,
-  "sim":1223,
+  "votos":1232,
+  "sim":1230,
   "nao":2,
   "abstencao":0,
-  "votos_executivo":205,
-  "sim_executivo":204
+  "votos_executivo":212,
+  "sim_executivo":211
  },
  {
   "id":44,
-  "votos":988,
-  "sim":986,
+  "votos":995,
+  "sim":993,
   "nao":2,
   "abstencao":0,
-  "votos_executivo":138,
-  "sim_executivo":138
+  "votos_executivo":145,
+  "sim_executivo":145
  },
  {
   "id":45,
-  "votos":300,
-  "sim":296,
+  "votos":307,
+  "sim":303,
   "nao":2,
   "abstencao":2,
-  "votos_executivo":27,
-  "sim_executivo":26
+  "votos_executivo":34,
+  "sim_executivo":33
  }
 ]
