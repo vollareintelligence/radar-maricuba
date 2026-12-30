@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-30T01:26:12Z",
+ "coletadoEm": "2026-12-30T17:53:21Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 48,
+ "total": 49,
  "itens": [
   {
    "id": "a93aa432ab",
@@ -43,18 +43,6 @@
    ]
   },
   {
-   "id": "3c22ae39be",
-   "titulo": "Maricá avança com asfalto e novas calçadas no Jardim Atlântico Leste, em Itaipuaçu - Prefeitura de Maricá",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHJNMUtVLXZSSVJ0bW9melBwYUw2ZVQzS2pXVlo5RVdvbGNfU3ZseFFzVkFJajhpNkJaUDJRaGp4SHhLTDY4aXBpbm5yU1NFaDh1dV9JcVlQX2s5dHFUMW5YbXNzSjdBd045cWxwNkMtOW91Y2tlaktWT1lOZWtWZlB1QWJMYWt2NHlzakhwR1ZBMENQN3BUY3ZhWDJhaXRLNzRkYVQtVjVJaDV2cHhfZVZrZzNEbXZoQ1dN?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-avanca-com-asfalto-e-novas-calcadas-no-jardim-atlantico-leste-em-itaipuacu/",
-   "data": "2026-10-16",
-   "veiculo": "Prefeitura de Maricá",
-   "dominioVeiculo": "https://www.marica.rj.gov.br",
-   "temas": [
-    "asfalto"
-   ]
-  },
-  {
    "id": "7d194eea52",
    "titulo": "Maricá asfalta e faz novas calçadas no Jardim Atlântico Leste, em Itaipuaçu - O Dia",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0JQN1JrbXE1QnJodEViQU1uT2RQNUlFckdLUHRxRGEta0ZuNzNUZEpOQ3NDcnp3Y2htV25uV200ZGtaMnItSHdxaS1wSk9iX2lfb1hoOVhhT2xXR1BIal9nVmRxNWNWODJpRzV5VTdXWHFxaEpmMnZvbmNtaW45Wk92U29XNzdsTFkxVWdnY25ET3Z6MktrdDNxTVdILVgwcGNkVzNmbGpUbzVINEpJSlpzdnRpTk1LTGZqMjNMcmJTcVXSAcgBQVVfeXFMTlV6QWRaU3lmaHhvNEFsQXNHcUI0VmN5dG5kNV8yVTZKWjFwazRlQjdUU1lXWU0wc1ZUV0xrOF9IcmxzQ1k5S1ZudzZvUm56NzNKZ1dHVEwxaW12VkxVNE96OHFDdEdGTFd1MThIak9YRURzM3RleDNjWEp0eGdmZTJyQmR1dEhRNFVzZnFLQUZRb3JiUmEtdTAyU0NMcGlUOWpRZDVnOFIwcENLNkY5TE96SmdIZVRVMTNCYzB0OUw3eUVwNXdBak4?oc=5",
@@ -62,6 +50,18 @@
    "data": "2026-10-16",
    "veiculo": "O Dia",
    "dominioVeiculo": "https://odia.ig.com.br",
+   "temas": [
+    "asfalto"
+   ]
+  },
+  {
+   "id": "3c22ae39be",
+   "titulo": "Maricá avança com asfalto e novas calçadas no Jardim Atlântico Leste, em Itaipuaçu - Prefeitura de Maricá",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHJNMUtVLXZSSVJ0bW9melBwYUw2ZVQzS2pXVlo5RVdvbGNfU3ZseFFzVkFJajhpNkJaUDJRaGp4SHhLTDY4aXBpbm5yU1NFaDh1dV9JcVlQX2s5dHFUMW5YbXNzSjdBd045cWxwNkMtOW91Y2tlaktWT1lOZWtWZlB1QWJMYWt2NHlzakhwR1ZBMENQN3BUY3ZhWDJhaXRLNzRkYVQtVjVJaDV2cHhfZVZrZzNEbXZoQ1dN?oc=5",
+   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-avanca-com-asfalto-e-novas-calcadas-no-jardim-atlantico-leste-em-itaipuacu/",
+   "data": "2026-10-16",
+   "veiculo": "Prefeitura de Maricá",
+   "dominioVeiculo": "https://www.marica.rj.gov.br",
    "temas": [
     "asfalto"
    ]
@@ -136,6 +136,18 @@
    "dominioVeiculo": "https://colunadogilson.com.br",
    "temas": [
     "asfalto"
+   ]
+  },
+  {
+   "id": "573b28e861",
+   "titulo": "Maricá-RJ apresenta expansão do aeroporto e projetos aeroespaciais na maior feira de aviação da América Latina - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU05WWEoxSWNENlVqOGF1cGx1VEpFeHJ4X3RlN1V1VGlfekpJbEtJeV9rN3AwTVg4S1ZPY1dNT0prdkRCSS01NDk3SU5GdURBWk95NWhieHBxaUxBTmNQUzFIRVIzSW1iZ2ZxamRyZ1dicGVDWm44Ujh2cjdIdXpleWpiWnpxSklhZE81XzRaTV9DQ01zcC1PRjZDZnJTNW5ibFpCYUFYUzhRYllUdWlCVnVNbW5xWnBudWpwSkhGNWwxdGF2ZVNEVXVB0gHKAUFVX3lxTE1TTlZYSjFJY0Q2VWo4YXVwbHVUSkV4cnhfdGU3VXVUaV96SklsS0l5X2s3cDBNWDhLVk9jV01PSmt2REJJLTU0OTdJTkZ1REFaT3k1aGJ4cHFpTEFOY1BTMUhFUjNJbWJnZnFqZHJnV2JwZUNabjhSOHZyN0h1emV5amJaenFKSWFkTzVfNFpNX0NDTXNwLU9GNkNmclM1bmJsWkJhQVhTOFFiWVR1aUJWdU1tbnFacG51anBKSEY1bDF0YXZlU0RVdUE?oc=5",
+   "linkOriginal": "https://aeroin.net/marica-rj-apresenta-expansao-do-aeroporto-e-projetos-aeroespaciais-na-maior-feira-de-aviacao-da-america-latina/",
+   "data": "2026-08-07",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
    ]
   },
   {
@@ -238,7 +250,7 @@
    "id": "49b4664e49",
    "titulo": "Prefeitura de Maricá inicia obras de pavimentação em Itaipuaçu - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmpCZjM4bzRDRVNSX1FGWDRtZWc1TW1ZOUhtZFRYNE5aQlVKRXEwQVg4S2liTVNzb1VTNGxrT3NwMS1uT0FLdUhZSUJGUGc3Y3R1SER6WE9rQ0E0SVhxOHpkSDFvVjJfUENRcUxqZUFXMU1YVzN3b09meDNUV0ViYndQSEp4emJFS1R5UTBiMFdnT0luYVFyd180ZmhHYmpBSkE?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/prefeitura-de-marica-inicia-obras-de-pavimentacao-em-itaipuacu/",
+   "linkOriginal": null,
    "data": "2026-02-13",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -418,7 +430,7 @@
    "id": "b5655b76a6",
    "titulo": "Aeroporto de Maricá entra na fase final de ampliação com foco no setor offshore - AERO Magazine",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVFhIY1hjaktWcVk1b19salcyNXdjcWFKNlFEdFhaNmlad1VlQTlIQWFSNkctOVhxTndYWlZCV2JOdHRqeU9RTF9EaTI1YU9GeGR1Y0ZhTC1wRE5JcHhjUnIzcDN2b2tFeVpUanEtRjlsOTQ5TkJrT1ptWEJZM1VuOF9hcHBqbTU4ZE5XeNIBkgFBVV95cUxPb3IxMzhpRi1WN1l1ODR4NVpaejE2TzRTMy1CcEVlNkdXQTBBeEd3Uk9FbHVkZ29iLVUtQ1ZRQXNvSU04bmF6S3hjTEhDOXhUNTdWTmthQ3dYeWJsb2lIR2tIZjRkdlNONGZKZGtFZkUyaWltU25zS1psZm4zVjkwVUlGdU5TdFdoMWRGdTRWNFhjdw?oc=5",
-   "linkOriginal": "https://aeromagazine.uol.com.br/artigo/aeroporto-marica-ampliacao-polo-offshore.html",
+   "linkOriginal": null,
    "data": "2025-06-20",
    "veiculo": "AERO Magazine",
    "dominioVeiculo": "https://aeromagazine.uol.com.br",
@@ -478,7 +490,7 @@
    "id": "a03f25535c",
    "titulo": "Maricá na rota do vinho? Quaquá anuncia rótulo com nome da cidade e a construção de uma vinícola-hotel - Extra online",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ29BYk9lUUJtb1o4ZlR3VVhjaVNCaXlXanB2OXRHbXlHTVY1YTAtRUdma3ZlZk9GcEI3WkVYcHZ6MEtVWHplUkNZS1FlenFsUmtqMWdOeGlSWG9OU0Y0UmQxQm0zeHJVbHNtYUxXX0hnOC1ndHM5M2ZmV2llaFRmSmphTUN1QlpNeENIbjRpdm1UcGhhU1BiVjlPVFd0Y2lHYWR0NmJ4cHVWU2ZIbS1KemdPd3ZfRjA2a0lzeUliMnYtUTFGb01jRmxvdGY0T2R4dTdEeUhhYzk1emNFMzRLcFNGTHpqQmstaVV6QjRMNU5RZGZIRWlWXy1n0gGIAkFVX3lxTFBOb1BBYlJMMm85VUhqX3VlVWZjRWhEYTQ3YXE1RnZ4dEw3Uk1EWFI2MFYwZGRIT3lXUDlvdjREa2g3dXJaNU1zZGRNV0c1VGVQZTl0dmJxLU5PbXpqQXp6N0ttVXRYU0hSYlBDNzdETFYyTnpuUGxNUG5IWHdaYzlVbDhNU1dKU1VNZFY3MnZtbUVtelUzaUxCOWtHSnduLTdWcXpybUw5WmdHVXhqNTlpQ0NNQkpDbFlRdWZReEhWTzVjelZzVWRKZ25rUExDTTEyVTF4cVV2cDJOTzd0U3o1Y2Nvb010NzlVYW10Y3IyYk9uUDRwZUVPVkI5NkFfbU92a3JCbDh0UQ?oc=5",
-   "linkOriginal": "https://extra.globo.com/rio/cidades/marica/noticia/2025/05/marica-na-rota-do-vinho-quaqua-anuncia-rotulo-com-nome-da-cidade-e-a-construcao-de-uma-vinicola-hotel.ghtml",
+   "linkOriginal": null,
    "data": "2025-05-02",
    "veiculo": "Extra online",
    "dominioVeiculo": "https://extra.globo.com",
@@ -502,7 +514,7 @@
    "id": "9eca568e90",
    "titulo": "Maricá (RJ) inicia estudo para viabilidade do Teleférico na Pedra de Inoã - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMVNVTmVSY2tlVm1leXZrZEc2bkd3YzQ5SUZYMnE2ZjZ3VVMyUlo4d0RhRXJEY1NMUXlMVy1LVWpvTGh3WGc2c3Nmc21NLXBCWVR5ck9pOXVaMkJ6NV9mejdoc0ZZNzR3dloyX1dib1VNbWZfb3V5bkVJbEFWcFBYMlFXRUpyZ2Rlb2hsWVp5Y1VLcnBMdnJhM1J2RjBPOF9HQm5wT1NoQVRKTExHVXRYZUdrU3g?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-rj-inicia-estudo-para-viabilidade-do-teleferico-na-pedra-de-inoa/",
+   "linkOriginal": null,
    "data": "2025-04-15",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
@@ -514,7 +526,7 @@
    "id": "4d73dde7f0",
    "titulo": "DESAER e prefeitura de Maricá/RJ firmam parceria para instalação de fábrica de aeronaves no município - Revista Forca Aérea",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVk5DbTZFMWhWR3ZCMVo4RGJRQzFSQXpRT3pIZXczZUtWX0pHcHBZcFN5X1RGS0dVd2xHQnZNdWd3RUdnY1J1OWlfdTZJUkdadmRZOVA5aWV5VFQ0Rmw3WTB2ZjZaNlpBaGNaWkJFblhhNjlLeFJRRjhIV0lzR1FHU3d3VDhGb3JBNGxDMmRmSVRxNzRFMzZiZUMyOUpWT0d5UzYxalcxakNKa3dKWXJDcHdKQnRXLXJBOFNWQjNJWnY2bmZCZDJr?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://forcaaerea.com.br/desaer-e-prefeitura-de-marica-rj-firmam-parceria-para-instalacao-de-fabrica-de-aeronaves-no-municipio/",
    "data": "2025-04-14",
    "veiculo": "Revista Forca Aérea",
    "dominioVeiculo": "https://forcaaerea.com.br",
