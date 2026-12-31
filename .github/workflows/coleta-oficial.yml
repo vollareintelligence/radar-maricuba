@@ -70,6 +70,7 @@ jobs:
             echo "mudou=false" >> "$GITHUB_OUTPUT"
           else
             git commit -qm "chore(auto): coleta Camara+Prefeitura ($(date '+%Y-%m-%d %H:%M BRT'))"
+            git checkout -q -- .   # descarta gerados que não são gravados (ex.: /indicios/, rascunho); sem isto o rebase recusa
             git pull -q --rebase origin Designer-Eleitoral
             git push origin HEAD:Designer-Eleitoral
             echo "mudou=true" >> "$GITHUB_OUTPUT"
