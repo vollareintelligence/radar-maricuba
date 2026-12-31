@@ -1,11 +1,23 @@
 {
- "coletadoEm": "2026-12-30T17:53:21Z",
+ "coletadoEm": "2026-12-31T01:11:22Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 49,
+ "total": 50,
  "itens": [
+  {
+   "id": "a2347708f6",
+   "titulo": "Obras em Maricá transformam a mobilidade urbana com asfalto e drenagem nos quatro distritos em 2026 - Prefeitura de Maricá",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDNaZlJ3UXl1Skp2cm1tU1lHbENWZ3NucGhsV1ZXSkVuQnlFRjQwZlk3V3NfLVc4Uk1nOXhzTnhnWmpsUnZfRHNtazlIMzhlU25Obk9WVFF0N0M5cGx0MWZydWVFTXczVVJqOE9rRnpQZl8tMGcwZ2dyV0J6OENWTjUwYXExbjR1aUs1RnNsSU1zRjdlRnVOTmtEY3diT3JqVVptdk1zNTJZWVA0NGFxVHI2a3UzSmFIZ0l4VFZUT0pfdEFrTmwtcmx0LWlPbjljVnlr?oc=5",
+   "linkOriginal": "https://www.marica.rj.gov.br/noticia/obras-em-marica-transformam-a-mobilidade-urbana-com-asfalto-e-drenagem-nos-quatro-distritos-em-2026/",
+   "data": "2026-12-30",
+   "veiculo": "Prefeitura de Maricá",
+   "dominioVeiculo": "https://www.marica.rj.gov.br",
+   "temas": [
+    "asfalto"
+   ]
+  },
   {
    "id": "a93aa432ab",
    "titulo": "Maricá prevê ampliar aeroporto e criar acesso direto à RJ-106 - ErreJota Notícias",
@@ -22,7 +34,7 @@
    "id": "a7623c6694",
    "titulo": "Firjan SENAI conclui projeto que mapeou a biodiversidade das Ilhas Maricás e alcançou mais de 22 mil pessoas - Firjan",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2ZJRUJNcGZuZUx3TnVqTXMyNGVfVkUxSTAtSmZIWDNxeTVJTl82QlJ4OElzNkpZQ2tUYkRMb3VSTlhpMzhKX0NmNHZaa29ldFVPaTdxRVNlSzFDaHoyLVJLcHRpQ25yUUdTNVN4el9rSlI5RjMtaEVYNGpybGNqNUVBWE1BOU9XcndFaU80ZVNjZ3ppSFpLai1sX1pTQlBvV3lxUFRpNGpvaDJydkpSVVBEQ2FrNGswMFFkMmpxRk4?oc=5",
-   "linkOriginal": "https://www.firjan.com.br/noticias/firjan-senai-conclui-projeto-que-mapeou-biodiversidade-das-ilhas-maricas-e-alcancou-mais",
+   "linkOriginal": null,
    "data": "2026-12-14",
    "veiculo": "Firjan",
    "dominioVeiculo": "https://www.firjan.com.br",
@@ -70,7 +82,7 @@
    "id": "dccfb1b6e2",
    "titulo": "Maricá corta imposto para atrair empresas de tecnologia e garante 40 empregos em nova fábrica de aeronaves - Jornal Folha da Terra",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tWHNIX21ZNkswMzhiOUJWUEQwcUxCVjdyMGVkdVZxVWhHa256V2tFZDhxbjFTMGxxNnNNYURJNHB6Ukp2REhJcWViYmdWdnFvMjVMaWJteHVlY0dTTnRPWlVRTQ?oc=5",
-   "linkOriginal": "https://folhadaterradigital.com.br/cidades/marica-48/",
+   "linkOriginal": null,
    "data": "2026-09-24",
    "veiculo": "Jornal Folha da Terra",
    "dominioVeiculo": "https://folhadaterradigital.com.br",
@@ -136,18 +148,6 @@
    "dominioVeiculo": "https://colunadogilson.com.br",
    "temas": [
     "asfalto"
-   ]
-  },
-  {
-   "id": "573b28e861",
-   "titulo": "Maricá-RJ apresenta expansão do aeroporto e projetos aeroespaciais na maior feira de aviação da América Latina - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU05WWEoxSWNENlVqOGF1cGx1VEpFeHJ4X3RlN1V1VGlfekpJbEtJeV9rN3AwTVg4S1ZPY1dNT0prdkRCSS01NDk3SU5GdURBWk95NWhieHBxaUxBTmNQUzFIRVIzSW1iZ2ZxamRyZ1dicGVDWm44Ujh2cjdIdXpleWpiWnpxSklhZE81XzRaTV9DQ01zcC1PRjZDZnJTNW5ibFpCYUFYUzhRYllUdWlCVnVNbW5xWnBudWpwSkhGNWwxdGF2ZVNEVXVB0gHKAUFVX3lxTE1TTlZYSjFJY0Q2VWo4YXVwbHVUSkV4cnhfdGU3VXVUaV96SklsS0l5X2s3cDBNWDhLVk9jV01PSmt2REJJLTU0OTdJTkZ1REFaT3k1aGJ4cHFpTEFOY1BTMUhFUjNJbWJnZnFqZHJnV2JwZUNabjhSOHZyN0h1emV5amJaenFKSWFkTzVfNFpNX0NDTXNwLU9GNkNmclM1bmJsWkJhQVhTOFFiWVR1aUJWdU1tbnFacG51anBKSEY1bDF0YXZlU0RVdUE?oc=5",
-   "linkOriginal": "https://aeroin.net/marica-rj-apresenta-expansao-do-aeroporto-e-projetos-aeroespaciais-na-maior-feira-de-aviacao-da-america-latina/",
-   "data": "2026-08-07",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aeroporto"
    ]
   },
   {
@@ -235,6 +235,18 @@
    ]
   },
   {
+   "id": "33728d9e29",
+   "titulo": "Parceria inédita vai permitir produção de aeronaves em Maricá - Enfoco",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnaVRuUkdmVWY1Vzh5cmRCeEZuV0JRR3ZWUFl4U29wa0hla0EwM20tYmNjTXk3YzAzb0tybkJEMWZzSTdsVGNlUG56U3BZMldRb0lpSlhUTWhpa2ZtV0JOWU1XMGhvODRwZVpwVDNNaU1nVHFTaTZEUGIwRjA?oc=5",
+   "linkOriginal": "https://enfoco.com.br/noticias/regiao/marica/fabricacao-aeronave-marica/",
+   "data": "2026-03-21",
+   "veiculo": "Enfoco",
+   "dominioVeiculo": "https://enfoco.com.br",
+   "temas": [
+    "aviões"
+   ]
+  },
+  {
    "id": "064dcabf96",
    "titulo": "Maricá firma parceria inédita para produzir aeronaves no município - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc01SUEZDQ2V5VzFkZ2F1dV9MUlpXWnJsM0VBX3FKMUcyVGNMTlhYZTVzcktTYWZySVE3YTVxT3IwVUZpVzQxRkw2N1RlMG1GeEM1S0pqaGdUUmZNeUtMUldSQk5EbjZGWUllY3VBQXNJOEpzQ3l4RzlFMklHMHFGREUxU01oNzd4OGNncGRxeXZmZFNsMHJ3WnYyekU4OEV0NUc0WDlJMA?oc=5",
@@ -250,7 +262,7 @@
    "id": "49b4664e49",
    "titulo": "Prefeitura de Maricá inicia obras de pavimentação em Itaipuaçu - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmpCZjM4bzRDRVNSX1FGWDRtZWc1TW1ZOUhtZFRYNE5aQlVKRXEwQVg4S2liTVNzb1VTNGxrT3NwMS1uT0FLdUhZSUJGUGc3Y3R1SER6WE9rQ0E0SVhxOHpkSDFvVjJfUENRcUxqZUFXMU1YVzN3b09meDNUV0ViYndQSEp4emJFS1R5UTBiMFdnT0luYVFyd180ZmhHYmpBSkE?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://www.marica.rj.gov.br/noticia/prefeitura-de-marica-inicia-obras-de-pavimentacao-em-itaipuacu/",
    "data": "2026-02-13",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -430,7 +442,7 @@
    "id": "b5655b76a6",
    "titulo": "Aeroporto de Maricá entra na fase final de ampliação com foco no setor offshore - AERO Magazine",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVFhIY1hjaktWcVk1b19salcyNXdjcWFKNlFEdFhaNmlad1VlQTlIQWFSNkctOVhxTndYWlZCV2JOdHRqeU9RTF9EaTI1YU9GeGR1Y0ZhTC1wRE5JcHhjUnIzcDN2b2tFeVpUanEtRjlsOTQ5TkJrT1ptWEJZM1VuOF9hcHBqbTU4ZE5XeNIBkgFBVV95cUxPb3IxMzhpRi1WN1l1ODR4NVpaejE2TzRTMy1CcEVlNkdXQTBBeEd3Uk9FbHVkZ29iLVUtQ1ZRQXNvSU04bmF6S3hjTEhDOXhUNTdWTmthQ3dYeWJsb2lIR2tIZjRkdlNONGZKZGtFZkUyaWltU25zS1psZm4zVjkwVUlGdU5TdFdoMWRGdTRWNFhjdw?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://aeromagazine.uol.com.br/artigo/aeroporto-marica-ampliacao-polo-offshore.html",
    "data": "2025-06-20",
    "veiculo": "AERO Magazine",
    "dominioVeiculo": "https://aeromagazine.uol.com.br",
@@ -466,7 +478,7 @@
    "id": "798a0b7373",
    "titulo": "Aeroporto de Maricá (RJ) bate recorde de 40 mil movimentações e cresce como polo logístico na região - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1N3VDZOeWVpbUx3Njh1M1YwcUpMdzExdWpFdHpqY0IxczVPOUQyNXZBWC1STnpNa1BJSFNOMHlPYW5mUWJ0d3QwMGh2OVRFSkkzbDViZnFhcEZlaG5NcGhEeTdJaDNYUmtXSVdwQ1czdGM3cHpES3Q2NzFrZW50OXRaemhQUnhUNXFvbk9sQnQ1Zm1UbUdIYmc0VktIS2o2UFZLWnFPZ1ppdU0tcDlhRWVQckl2NHg5QXfSAboBQVVfeXFMTTdTd1Q2TnllaW1MdzY4dTNWMHFKTHcxMXVqRXR6amNCMXM1TzlEMjV2QVgtUk56TWtQSUhTTjB5T2FuZlFidHd0MDBodjlURUpJM2w1YmZxYXBGZWhuTXBoRHk3SWgzWFJrV0lXcENXM3RjN3B6REt0Njcxa2VudDl0WnpoUFJ4VDVxb25PbEJ0NWZtVG1HSGJnNFZLSEtqNlBWS1pxT2daaXVNLXA5YUVlUHJJdjR4OUF3?oc=5",
-   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-rj-bate-recorde-de-40-mil-movimentacoes-e-cresce-como-polo-logistico-na-regiao/",
+   "linkOriginal": null,
    "data": "2025-05-26",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -490,7 +502,7 @@
    "id": "a03f25535c",
    "titulo": "Maricá na rota do vinho? Quaquá anuncia rótulo com nome da cidade e a construção de uma vinícola-hotel - Extra online",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ29BYk9lUUJtb1o4ZlR3VVhjaVNCaXlXanB2OXRHbXlHTVY1YTAtRUdma3ZlZk9GcEI3WkVYcHZ6MEtVWHplUkNZS1FlenFsUmtqMWdOeGlSWG9OU0Y0UmQxQm0zeHJVbHNtYUxXX0hnOC1ndHM5M2ZmV2llaFRmSmphTUN1QlpNeENIbjRpdm1UcGhhU1BiVjlPVFd0Y2lHYWR0NmJ4cHVWU2ZIbS1KemdPd3ZfRjA2a0lzeUliMnYtUTFGb01jRmxvdGY0T2R4dTdEeUhhYzk1emNFMzRLcFNGTHpqQmstaVV6QjRMNU5RZGZIRWlWXy1n0gGIAkFVX3lxTFBOb1BBYlJMMm85VUhqX3VlVWZjRWhEYTQ3YXE1RnZ4dEw3Uk1EWFI2MFYwZGRIT3lXUDlvdjREa2g3dXJaNU1zZGRNV0c1VGVQZTl0dmJxLU5PbXpqQXp6N0ttVXRYU0hSYlBDNzdETFYyTnpuUGxNUG5IWHdaYzlVbDhNU1dKU1VNZFY3MnZtbUVtelUzaUxCOWtHSnduLTdWcXpybUw5WmdHVXhqNTlpQ0NNQkpDbFlRdWZReEhWTzVjelZzVWRKZ25rUExDTTEyVTF4cVV2cDJOTzd0U3o1Y2Nvb010NzlVYW10Y3IyYk9uUDRwZUVPVkI5NkFfbU92a3JCbDh0UQ?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://extra.globo.com/rio/cidades/marica/noticia/2025/05/marica-na-rota-do-vinho-quaqua-anuncia-rotulo-com-nome-da-cidade-e-a-construcao-de-uma-vinicola-hotel.ghtml",
    "data": "2025-05-02",
    "veiculo": "Extra online",
    "dominioVeiculo": "https://extra.globo.com",
@@ -514,7 +526,7 @@
    "id": "9eca568e90",
    "titulo": "Maricá (RJ) inicia estudo para viabilidade do Teleférico na Pedra de Inoã - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMVNVTmVSY2tlVm1leXZrZEc2bkd3YzQ5SUZYMnE2ZjZ3VVMyUlo4d0RhRXJEY1NMUXlMVy1LVWpvTGh3WGc2c3Nmc21NLXBCWVR5ck9pOXVaMkJ6NV9mejdoc0ZZNzR3dloyX1dib1VNbWZfb3V5bkVJbEFWcFBYMlFXRUpyZ2Rlb2hsWVp5Y1VLcnBMdnJhM1J2RjBPOF9HQm5wT1NoQVRKTExHVXRYZUdrU3g?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-rj-inicia-estudo-para-viabilidade-do-teleferico-na-pedra-de-inoa/",
    "data": "2025-04-15",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
@@ -562,7 +574,7 @@
    "id": "e50ab0c215",
    "titulo": "'Nova Embraer' brasileira mira fábrica em Maricá, no Rio de Janeiro - AIRWAY",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmI0bHg4UjdLTlNBSzRJU3ZadUFnbk9TODdHN1UzUjNHVTVzSUlhU3hEN1ZfY01qMFZCV25pUF85N2kyTkhRNmR0NHZTUnlQbld0SFZTY0duWXBkM2owRWR1YmQ2QU45QUt1T0VSRjNGN0xibjg4d2plaEx3U0hhOUxwTUJXQ3FhaVduMGZIOXE0QmtqQmc?oc=5",
-   "linkOriginal": "https://www.airway.com.br/nova-embraer-brasileira-mira-fabrica-em-marica-no-rio-de-janeiro/",
+   "linkOriginal": null,
    "data": "2025-04-10",
    "veiculo": "AIRWAY",
    "dominioVeiculo": "https://www.airway.com.br",
