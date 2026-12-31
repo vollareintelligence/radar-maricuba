@@ -839,7 +839,7 @@ footer p{margin:0 0 10px;max-width:66ch;line-height:1.55}
     </div>
     <aside class="hero-panel" aria-label="Destaque financeiro oficial">
       <p class="hp-tag">Dinheiro público em Maricá</p>
-      <div class="bignum" id="bignum" hidden><b id="heroBig"></b><span id="heroAte">pagos pela Prefeitura em 2025 e 2026</span></div>
+      <div class="bignum" id="bignum" hidden><b id="heroBig"></b><span id="heroAte">pagos pelo município em 2025 e 2026, sem repasses internos</span></div>
       <p class="hp-rule">A Lupa Maricá mostra fatos e não faz acusação. A mesma régua vale para todos.</p>
       <div class="stamp" id="stamp"></div>
     </aside>
@@ -1493,7 +1493,7 @@ function drawEmp(){
 }
 $('#buscaEmp').addEventListener('input',drawEmp);
 
-try{const a=PF.despesas[2025].total.pago,b=PF.despesas[2026].total.pago;$('#heroBig').textContent='R$ '+fmt((a+b)/1000,1)+' bi';$('#heroAte').textContent='pagos pela Prefeitura em 2025 e 2026 (até '+M.despesasAte.slice(0,5)+')';$('#bignum').hidden=false}catch(e){}
+try{const liq=d=>d.total.pago-d.porClasse.ente.pago,a=liq(PF.despesas[2025]),b=liq(PF.despesas[2026]);$('#heroBig').textContent='R$ '+fmt((a+b)/1000,1)+' bi';$('#heroAte').textContent='pagos pelo município em 2025 e 2026 (até '+M.despesasAte.slice(0,5)+'), sem contar repasses entre órgãos públicos';$('#bignum').hidden=false}catch(e){}
 
 
 /* ===== Gastômetro ===== */
@@ -1520,9 +1520,9 @@ try{const a=PF.despesas[2025].total.pago,b=PF.despesas[2026].total.pago;$('#hero
     return tot};
   const subs={titulo:'Subsídio dos '+G.cadeiras+' vereadores',sub:'Só a remuneração dos vereadores: '+G.cadeiras+' cadeiras × '+brl2(G.subsidio,2)+' por mês. Todos recebem o mesmo. Sem 13º, encargos, assessores e gabinetes.',dec:2,total:null,fonteHtml:'Fonte: <a href="'+G.fonteSubsidio+'" target="_blank" rel="noopener">Portal da Transparência da Câmara Municipal de Maricá (folha, conferida em 14/11/2026)</a>',taxa:mensal/(30.4375*86400e3),calc:()=>subsAte(new Date())};
   const SC=window.DADOS.secretarias;
-  const sec=SC?{titulo:'Secretarias somadas (só 2026)',sub:'Soma do que '+SC.n+' secretarias de Maricá pagaram em 2026, a partir de 01/01/2026. Inclui Saúde, Assistência Social e Meio Ambiente, que operam por fundo. Já está dentro do cartão da Prefeitura e dos fundos: não soma com eles.',total:SC.totalPago,taxa:SC.totalPago/G.diasAno2026/86400e3,dec:0,desde:'01/01/2026',fonteHtml:'Fonte: <a href="'+SC.fonte+'" target="_blank" rel="noopener">Portal da Transparência da Prefeitura, Despesas por órgão</a>'}:null;
+  const sec=SC?{titulo:'Secretarias somadas (só 2026)',sub:'Soma do que '+SC.n+' secretarias de Maricá pagaram em 2026, a partir de 01/01/2026. Inclui Saúde, Assistência Social e Meio Ambiente, que operam por fundo. Já está dentro do cartão da Prefeitura e dos fundos: não soma com eles.',total:SC.totalPago,taxa:SC.totalPago/G.diasAno2026/86400e3,dec:0,fim:new Date('2027-01-01T00:00:00-03:00').getTime(),desde:'01/01/2026',fonteHtml:'Fonte: <a href="'+SC.fonte+'" target="_blank" rel="noopener">Portal da Transparência da Prefeitura, Despesas por órgão</a>'}:null;
   const cards=[camara,subs,pref].concat(sec?[sec]:[]).concat([muni]);
-  const baseVal=c=>c.calc?c.calc():c.total+c.taxa*projMs();
+  const baseVal=c=>c.calc?c.calc():c.total+c.taxa*(c.fim?Math.min(projMs(),Math.max(0,c.fim-T0)):projMs()); /* cartão só de 2026 para em 31/12 */
   const box=document.getElementById('gcards');
   box.innerHTML=cards.map((c,i)=>`<article class="gc"><h3>${c.titulo}</h3><p class="gsub">${c.sub}</p><div class="gnum" id="gn${i}" aria-hidden="true"></div><p class="gtaxa" id="gt${i}"></p><p class="gmor" id="gm${i}"></p><p class="gfonte">${c.fonteHtml}</p></article>`).join('');
   const draw=()=>{cards.forEach((c,i)=>{const v=baseVal(c);document.getElementById('gn'+i).textContent=brl2(v,c.dec)})};
@@ -1532,7 +1532,7 @@ try{const a=PF.despesas[2025].total.pago,b=PF.despesas[2026].total.pago;$('#hero
   draw();
   const reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
   setInterval(draw,reduz?10000:250);
-  const periodo=dt(G.dataBase);
+  const periodo=dt(G.consultaEm||G.dataBase);
   /* o que entregaram */
   const mes=window.DADOS.mensal||[];const sm=k=>mes.reduce((a,x)=>a+(x[k]||0),0);const M2=window.DADOS.meta;
   if(SC){const mx=SC.itens[0].pago;const top=SC.itens.slice(0,10);
@@ -1544,7 +1544,7 @@ try{const a=PF.despesas[2025].total.pago,b=PF.despesas[2026].total.pago;$('#hero
    [[fmt(M2.sessoes),'sessões realizadas'],[fmt(M2.proposicoes),'documentos legislativos'],[fmt(sm('lei')),'projetos de lei e afins'],[fmt(sm('bairro')),'pedidos de obra e serviço nos bairros'],[fmt(sm('cobranca')),'cobranças ao Executivo'],[fmt(sm('homenagem')),'homenagens e moções']].map(([n,l])=>'<div><b>'+n+'</b><span>'+l+'</span></div>').join('')+'</div>'+
    '<p class="gnota" style="margin-top:10px">Números do SICAM, o sistema da Câmara. Documentos legislativos incluem projetos, indicações, requerimentos e moções. A classificação por tipo é da Lupa Maricá e está explicada em "Como lemos os dados".</p>';
   document.getElementById('gnota').innerHTML='<b>Como ler os contadores.</b> Estimativa que avança no ritmo médio de pagamentos de 2026 ('+G.diasAno2026+' dias, até '+dt(G.dataBase)+'). O valor real só muda quando o portal publica um novo pagamento. A última conferência no portal foi em '+periodo+' e, depois de 45 dias sem nova coleta, o contador para de avançar.'+
-   '<details><summary>Limites desta conta</summary><p>1) Usamos o valor <b>pago</b>, não o empenhado. 2) O custo por gabinete (assessores de cada vereador) não é publicado: o portal da Câmara indica o assessor, mas não o gabinete. 3) As secretarias aparecem só em 2026, a partir da despesa por órgão do portal; 2025 por órgão não bate com o total e ficou de fora. 4) A soma bruta das instituições conta duas vezes o dinheiro que um órgão público repassa a outro; por isso mostramos o total sem repasses. 5) 2025 e 2026 são os anos do mandato atual; 2026 é ano parcial. 6) O subsídio foi conferido na folha de pagamento da Câmara Municipal de Maricá em 14/11/2026: 21 vereadores ativos, todos com R$ 16.503,19 por mês (há ainda 2 afastados e 4 exonerados, sem pagamento). A lei que fixou o valor ainda será citada aqui.</p><p>População: <a href="'+G.fontePopulacao+'" target="_blank" rel="noopener">IBGE, Censo 2022</a>.</p></details>';
+   '<details><summary>Limites desta conta</summary><p>1) Usamos o valor <b>pago</b>, não o empenhado. 2) O custo por gabinete (assessores de cada vereador) não é publicado: o portal da Câmara indica o assessor, mas não o gabinete. 3) As secretarias aparecem só em 2026, a partir da despesa por órgão do portal; 2025 por órgão não bate com o total e ficou de fora. 4) A soma bruta das instituições conta duas vezes o dinheiro que um órgão público repassa a outro; por isso mostramos o total sem repasses. 5) 2025 e 2026 são os anos do mandato atual; 2026 pode mudar até o fechamento das contas; pagamentos de 2027 ainda não entram. 6) O subsídio foi conferido na folha de pagamento da Câmara Municipal de Maricá em 14/11/2026: 21 vereadores ativos, todos com R$ 16.503,19 por mês (há ainda 2 afastados e 4 exonerados, sem pagamento). A lei que fixou o valor ainda será citada aqui.</p><p>População: <a href="'+G.fontePopulacao+'" target="_blank" rel="noopener">IBGE, Censo 2022</a>.</p></details>';
 })();
 
 (function(){const R=window.DADOS.promessas;if(!R)return;

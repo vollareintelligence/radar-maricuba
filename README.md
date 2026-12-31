@@ -13,24 +13,22 @@ Mostra fatos com a fonte ao lado de cada número. Não faz acusação; a mesma r
 
 ## Atualizar os dados
 
-**Câmara (SICAM) — automatizado, rodar no PC** (o portal é acessado de lá; o GitHub Actions não faz essa coleta):
+**Automático, no GitHub** (`.github/workflows/coleta-oficial.yml`, 05:17 e 14:17 de Brasília): coleta Câmara e Prefeitura,
+recusa CSV que encolheu, consolida, passa pela porta de qualidade, grava e publica. Se algo falhar, mantém o dado anterior
+e abre a Issue "Coleta oficial com falha". Para rodar na hora: Actions → Coleta oficial → Run workflow.
+
+O robô de notícias (`atualizar-portal.yml`, 2x ao dia) atualiza notícias e checa as fontes.
+
+**Reserva, no PC:** `coleta/rodar_agendado.ps1` faz a mesma coleta. Manual:
 ```
-py -m venv .venv && .venv\Scripts\pip install pandas beautifulsoup4     # só na primeira vez
+py -m venv .venv && .venv\Scripts\pip install pandas beautifulsoup4 requests openpyxl     # só na primeira vez
 set PYTHONUTF8=1
 .venv\Scripts\python coleta\atualizar_camara.py
+.venv\Scripts\python coleta\atualizar_prefeitura.py
 ```
-Coleta sessões, votações e proposições (1 requisição a cada 2,5 s, ~8 min na primeira vez; depois usa cache),
-recusa a coleta se algum CSV encolher mais de 2% (restaura o anterior), consolida, recalcula o placar, gera `site/dados.js`
-e roda a porta de qualidade. Depois é só conferir (`git diff --stat`), commitar e dar push. Para agendar, use o Agendador de Tarefas do Windows.
-Não regenera o mapa de problemas recorrentes (geocodificação via Nominatim).
 
-**Prefeitura — ainda manual.** As telas do e-Cidade exigem sessão com cookie e token (Laravel); os coletores estão no PC
-(`coleta/prefeitura/`), fora deste repositório. Depois de coletar: coloque os CSVs em `dados/brutos/prefeitura/`,
-rode `consolidar_prefeitura.py`, `consolidar_empresas.py`, `consolidar_secretarias.py`, `consolidar_obras_mapa.py`, depois
-`python3 -I coleta/build_dados.py && python3 -I coleta/qualidade.py`, commit e push. O GitHub Actions publica sozinho.
-
-O robô do GitHub (2x ao dia) só atualiza notícias e checa as fontes; abre uma Issue se os dados oficiais ficarem
-parados há mais de 7 dias ou se alguma fonte sair do ar.
+**Ano:** a Prefeitura está travada em 2025 e 2026 (`coleta/prefeitura/_anos.py`). Para incluir 2027, adaptar antes os
+consolidadores e a página. A Câmara vira o ano sozinha.
 
 ## Antes de divulgar
 - Preencher `contatoErros` em `coleta/build_dados.py` (canal para reportar erros).
