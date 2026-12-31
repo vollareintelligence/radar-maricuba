@@ -375,46 +375,46 @@
   },
   "2026": {
    "total": {
-    "empenhado": 9443.1,
-    "anulado": 1060.7,
-    "liquidado": 7397.1,
-    "pago": 7360.3
+    "empenhado": 9527.5,
+    "anulado": 1250.2,
+    "liquidado": 7475.5,
+    "pago": 7473.2
    },
    "instituicoes": [
     {
      "nome": "Prefeitura Municipal De Marica",
-     "empenhado": 3997.4,
-     "pago": 3042.7
+     "empenhado": 4052.1,
+     "pago": 3072.1
     },
     {
      "nome": "Fundo Municipal De Saude",
      "empenhado": 1364.6,
-     "pago": 1173.1
+     "pago": 1230.9
     },
     {
      "nome": "Somar",
-     "empenhado": 1299.3,
-     "pago": 989.3
+     "empenhado": 1305.1,
+     "pago": 998.4
     },
     {
      "nome": "Companhia Desenvolvimento Marica",
-     "empenhado": 1110.7,
-     "pago": 850.1
+     "empenhado": 1117.2,
+     "pago": 854.3
     },
     {
      "nome": "Companhia De Saneamento De Marica S A",
      "empenhado": 426.8,
-     "pago": 352.4
+     "pago": 353.1
     },
     {
      "nome": "Fundo Municipal De Proteção E Conservação Ambiental",
      "empenhado": 230.4,
-     "pago": 205.9
+     "pago": 208.3
     },
     {
      "nome": "Empresa Publica De Transporte",
      "empenhado": 184.6,
-     "pago": 163.5
+     "pago": 164.2
     },
     {
      "nome": "Instituto De Seguro Social De Maricá",
@@ -423,18 +423,18 @@
     },
     {
      "nome": "Instituto De Ciência Tec E Inov De Maricá",
-     "empenhado": 131.3,
-     "pago": 116.2
+     "empenhado": 131.4,
+     "pago": 116.5
     },
     {
      "nome": "Companhia De Cultura E Turismo De Maricá",
-     "empenhado": 119.7,
-     "pago": 85.8
+     "empenhado": 133.5,
+     "pago": 91.2
     },
     {
      "nome": "Camara Municipal De Marica",
-     "empenhado": 104.0,
-     "pago": 62.7
+     "empenhado": 106.6,
+     "pago": 65.7
     },
     {
      "nome": "Fundo Municipal De Assistencia Social De Marica",
@@ -448,7 +448,7 @@
     },
     {
      "nome": "Companhia Marica Alimentos",
-     "empenhado": 84.5,
+     "empenhado": 85.6,
      "pago": 35.8
     },
     {
@@ -470,12 +470,12 @@
    "elementos": [
     {
      "nome": "Outros servicos de terceiros pj",
-     "pago": 2061.8,
-     "empenhado": 2694.5
+     "pago": 2081.6,
+     "empenhado": 2715.6
     },
     {
      "nome": "Transf por meio de contratos de gestão",
-     "pago": 1336.6,
+     "pago": 1391.1,
      "empenhado": 1456.9
     },
     {
@@ -485,13 +485,13 @@
     },
     {
      "nome": "Obras e instalações",
-     "pago": 614.8,
-     "empenhado": 1078.4
+     "pago": 632.8,
+     "empenhado": 1105.0
     },
     {
      "nome": "Outros auxílios financeiros a pessoas físicas",
      "pago": 272.8,
-     "empenhado": 459.9
+     "empenhado": 482.2
     },
     {
      "nome": "Aquisição de imoveis",
@@ -510,17 +510,17 @@
     },
     {
      "nome": "Material de consumo",
-     "pago": 115.9,
-     "empenhado": 152.7
+     "pago": 120.8,
+     "empenhado": 159.1
     },
     {
      "nome": "Obrigações patronais",
-     "pago": 105.4,
+     "pago": 105.8,
      "empenhado": 110.0
     },
     {
      "nome": "Obrigacoes tributarias e contributivas",
-     "pago": 78.5,
+     "pago": 83.4,
      "empenhado": 93.8
     },
     {
@@ -530,7 +530,7 @@
     },
     {
      "nome": "Contribuições patronais",
-     "pago": 73.0,
+     "pago": 73.5,
      "empenhado": 80.1
     },
     {
@@ -539,22 +539,22 @@
      "empenhado": 87.0
     }
    ],
-   "credoresN": 3748,
+   "credoresN": 3751,
    "porClasse": {
     "encargos": {
      "n": 3,
-     "pago": 186.3,
+     "pago": 191.7,
      "empenhado": 212.2
     },
     "ente": {
      "n": 10,
-     "pago": 1389.6,
-     "empenhado": 1449.1
+     "pago": 1390.6,
+     "empenhado": 1449.6
     },
     "outros": {
-     "n": 3735,
-     "pago": 5784.4,
-     "empenhado": 7781.8
+     "n": 3738,
+     "pago": 5891.0,
+     "empenhado": 7865.7
     }
    },
    "topOutros": [
@@ -562,25 +562,25 @@
      "nome": "INSTITUTO JURIDICO P E CIDADANIA E SAUDE",
      "doc": "03.893.350/0001-12",
      "empenhado": 447.8,
-     "pago": 395.2
+     "pago": 444.2
     },
     {
      "nome": "ASSOCIAÇÃO BANCO COMUNITÁRIO POPULAR DE",
      "doc": "28.793.346/0001-03",
-     "empenhado": 557.1,
+     "empenhado": 582.7,
      "pago": 336.9
+    },
+    {
+     "nome": "CEMPES CENTRO DE MEDIC E PROJ ESPECIAIS",
+     "doc": "19.071.461/0001-83",
+     "empenhado": 334.3,
+     "pago": 300.0
     },
     {
      "nome": "CENTRO DE E E P C F ANTONIO DE SALLES",
      "doc": "33.927.377/0001-40",
      "empenhado": 312.4,
      "pago": 297.5
-    },
-    {
-     "nome": "CEMPES CENTRO DE MEDIC E PROJ ESPECIAIS",
-     "doc": "19.071.461/0001-83",
-     "empenhado": 334.3,
-     "pago": 291.8
     },
     {
      "nome": "LAND SERVICOS E ENGENHARIA LTDA.",
@@ -604,25 +604,25 @@
      "nome": "PERFIL X CONSTRUTORA S.A",
      "doc": "08.733.497/0001-69",
      "empenhado": 183.0,
-     "pago": 147.5
+     "pago": 151.6
     },
     {
      "nome": "SAGA CONSTRUTORA LTDA",
      "doc": "10.948.807/0001-04",
      "empenhado": 129.7,
-     "pago": 112.1
+     "pago": 115.3
     },
     {
      "nome": "MRC ENTRETENIMENTO PROMOCOES E EVENTOS L",
      "doc": "18.608.503/0001-00",
-     "empenhado": 136.9,
-     "pago": 106.8
+     "empenhado": 149.8,
+     "pago": 111.4
     },
     {
      "nome": "CONSORCIO SANEANDO MARICA",
      "doc": "64.869.865/0001-71",
      "empenhado": 122.1,
-     "pago": 96.4
+     "pago": 97.1
     },
     {
      "nome": "DESTAQ COMERCIO E SERVICOS LTDA",
@@ -637,16 +637,16 @@
      "pago": 93.6
     },
     {
+     "nome": "QUANTA CONSULTORIA LTDA",
+     "doc": "05.314.789/0001-79",
+     "empenhado": 81.4,
+     "pago": 80.2
+    },
+    {
      "nome": "ESPAÇO SERVIÇOS ESPECIALIZADOS LTDA",
      "doc": "06.159.080/0001-09",
      "empenhado": 78.5,
      "pago": 77.6
-    },
-    {
-     "nome": "QUANTA CONSULTORIA LTDA",
-     "doc": "05.314.789/0001-79",
-     "empenhado": 77.8,
-     "pago": 76.6
     },
     {
      "nome": "RICARDO RAMOS SOCIEDADE DE ADVOGADOS",
@@ -658,7 +658,7 @@
      "nome": "CONSORCIO CONSERVACAO ECONORTE SOLUTIONS",
      "doc": "57.157.050/0001-02",
      "empenhado": 61.1,
-     "pago": 59.0
+     "pago": 59.9
     },
     {
      "nome": "HOSPITAL PSIQ ESPIRITA MAHATMA GANDHI",
@@ -669,7 +669,7 @@
     {
      "nome": "MGS CLEAN SOLUCOES E SERVICOS LTDA",
      "doc": "19.088.605/0001-04",
-     "empenhado": 68.6,
+     "empenhado": 68.9,
      "pago": 57.2
     },
     {
@@ -682,12 +682,12 @@
      "nome": "FUNDAÇÃO EDUCACIONAL SEVERINO SOMBRA",
      "doc": "32.410.037/0001-84",
      "empenhado": 166.8,
-     "pago": 51.4
+     "pago": 52.9
     },
     {
      "nome": "ARPOADOR SERVICOS LTDA",
      "doc": "02.780.143/0001-99",
-     "empenhado": 64.7,
+     "empenhado": 65.6,
      "pago": 50.0
     },
     {
@@ -739,7 +739,7 @@
      "pago": 39.8
     }
    ],
-   "top20OutrosPct": 51.8
+   "top20OutrosPct": 52.1
   }
  },
  "folha": {
