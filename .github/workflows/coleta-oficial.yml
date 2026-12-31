@@ -1,0 +1,109 @@
+name: Coleta oficial (Câmara + Prefeitura)
+
+# Coleta os dados oficiais e publica, sem depender do PC (que fica como reserva: coleta/rodar_agendado.ps1).
+# Cada coletor recusa dado ruim e mantém o anterior; se a porta de qualidade falhar, nada é publicado.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 8 * * *'    # 05:17 de Brasília
+    - cron: '17 17 * * *'   # 14:17 de Brasília
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+# mesmo grupo do robô de notícias: os dois gravam na mesma branch, então nunca rodam juntos
+concurrency:
+  group: atualizar-lupa-marica
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    outputs:
+      mudou: ${{ steps.commit.outputs.mudou }}
+    env:
+      PYTHONUTF8: '1'
+      TZ: America/Sao_Paulo
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: Designer-Eleitoral
+          fetch-depth: 50
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas beautifulsoup4 requests openpyxl pillow numpy lxml
+
+      - name: Coletar (cada fonte é independente)
+        run: |
+          set -o pipefail
+          ok=0; : > "$RUNNER_TEMP/falhas.txt"
+          for alvo in atualizar_camara atualizar_prefeitura buscar_camara_noticias baixar_sancoes_federais cruzar_sancoes; do
+            echo "::group::$alvo"
+            if timeout 3600 python -u "coleta/$alvo.py" 2>&1 | tee "$RUNNER_TEMP/$alvo.log"; then ok=$((ok+1)); r=OK
+            else r=FALHA; echo "- \`$alvo\` falhou; os dados anteriores foram mantidos." >> "$RUNNER_TEMP/falhas.txt"; fi
+            echo "::endgroup::"
+            echo "$alvo: $r" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+          grep -h '^ATENÇÃO: concluído com falhas parciais' "$RUNNER_TEMP/atualizar_prefeitura.log" | sed 's/^/- Prefeitura: /' >> "$RUNNER_TEMP/falhas.txt" || true
+          [ "$ok" -gt 0 ]
+
+      - name: Pontos do mapa 3D (opcional)
+        run: node coleta/terreno/montar_historia.mjs || git checkout -q -- site/terreno
+
+      - name: Reconstruir e passar pela porta de qualidade
+        run: |
+          python -I coleta/build_dados.py
+          python -I coleta/qualidade.py
+
+      - name: Gravar no repositório
+        id: commit
+        run: |
+          git config user.name "Lupa Maricá Bot"
+          git config user.email "bot@lupamarica.com"
+          git add dados site/dados.js site/terreno/places/marica-rj/story.json site/sitemap.xml site/vereador site/vereadores site/prefeitura site/obras site/promessas site/camara
+          if git diff --cached --quiet; then
+            echo "mudou=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -qm "chore(auto): coleta Camara+Prefeitura ($(date '+%Y-%m-%d %H:%M BRT'))"
+            git pull -q --rebase origin Designer-Eleitoral
+            git push origin HEAD:Designer-Eleitoral
+            echo "mudou=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Preparar pacote do site
+        if: steps.commit.outputs.mudou == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Avisar falha em uma Issue (uma só, com comentários)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          RESULTADO: ${{ job.status }}
+        run: |
+          F="$RUNNER_TEMP/falhas.txt"; touch "$F"
+          [ "$RESULTADO" = "success" ] || echo "- A rodada terminou com erro e nada novo foi publicado." >> "$F"
+          [ -s "$F" ] || exit 0
+          { echo "Coleta de $(date '+%d/%m/%Y %H:%M'):"; echo; cat "$F"; echo; echo "Detalhes: $RUN"; } > "$RUNNER_TEMP/aviso.md"
+          T="Coleta oficial com falha"
+          N=$(gh issue list --state open --search "\"$T\" in:title" --json number --jq '.[0].number')
+          if [ -n "$N" ]; then gh issue comment "$N" --body-file "$RUNNER_TEMP/aviso.md"; else gh issue create --title "$T" --body-file "$RUNNER_TEMP/aviso.md"; fi
+
+  publicar:
+    needs: coletar
+    if: needs.coletar.outputs.mudou == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Publicar em lupamarica.com
+        id: deploy
+        uses: actions/deploy-pages@v4

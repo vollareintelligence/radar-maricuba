@@ -28,7 +28,7 @@ itens = [dict(nome=bonito(r.nome), pago=round(r.pago, 2), empenhado=round(r.empe
 conf = pd.read_csv(B / 'conferencia_m2c.csv')
 c26 = conf[conf.ano == 2026]
 out = dict(
-    ano=2026, dataBase=pd.to_datetime(d.data_consulta).max().strftime('%Y-%m-%d'),
+    ano=2026, dataBase=min(pd.to_datetime(d.data_consulta).max().strftime('%Y-%m-%d'), '2026-12-31'),
     totalPago=round(float(g.pago.sum()), 2), totalEmpenhado=round(float(g.empenhado.sum()), 2), n=len(itens),
     itens=itens,
     conferencia=dict(maiorDiferencia=round(float(c26.diferenca.abs().max()), 2), instituicoes=int(len(c26))),
