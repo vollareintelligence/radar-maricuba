@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2027-01-01T01:29:34Z",
+ "coletadoEm": "2027-01-01T18:24:02Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 51,
+ "total": 50,
  "itens": [
   {
    "id": "6957f24727",
@@ -172,6 +172,18 @@
    "dominioVeiculo": "https://colunadogilson.com.br",
    "temas": [
     "asfalto"
+   ]
+  },
+  {
+   "id": "573b28e861",
+   "titulo": "Maricá-RJ apresenta expansão do aeroporto e projetos aeroespaciais na maior feira de aviação da América Latina - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU05WWEoxSWNENlVqOGF1cGx1VEpFeHJ4X3RlN1V1VGlfekpJbEtJeV9rN3AwTVg4S1ZPY1dNT0prdkRCSS01NDk3SU5GdURBWk95NWhieHBxaUxBTmNQUzFIRVIzSW1iZ2ZxamRyZ1dicGVDWm44Ujh2cjdIdXpleWpiWnpxSklhZE81XzRaTV9DQ01zcC1PRjZDZnJTNW5ibFpCYUFYUzhRYllUdWlCVnVNbW5xWnBudWpwSkhGNWwxdGF2ZVNEVXVB0gHKAUFVX3lxTE1TTlZYSjFJY0Q2VWo4YXVwbHVUSkV4cnhfdGU3VXVUaV96SklsS0l5X2s3cDBNWDhLVk9jV01PSmt2REJJLTU0OTdJTkZ1REFaT3k1aGJ4cHFpTEFOY1BTMUhFUjNJbWJnZnFqZHJnV2JwZUNabjhSOHZyN0h1emV5amJaenFKSWFkTzVfNFpNX0NDTXNwLU9GNkNmclM1bmJsWkJhQVhTOFFiWVR1aUJWdU1tbnFacG51anBKSEY1bDF0YXZlU0RVdUE?oc=5",
+   "linkOriginal": "https://aeroin.net/marica-rj-apresenta-expansao-do-aeroporto-e-projetos-aeroespaciais-na-maior-feira-de-aviacao-da-america-latina/",
+   "data": "2026-08-07",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
    ]
   },
   {
@@ -487,18 +499,6 @@
    ]
   },
   {
-   "id": "798a0b7373",
-   "titulo": "Aeroporto de Maricá (RJ) bate recorde de 40 mil movimentações e cresce como polo logístico na região - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1N3VDZOeWVpbUx3Njh1M1YwcUpMdzExdWpFdHpqY0IxczVPOUQyNXZBWC1STnpNa1BJSFNOMHlPYW5mUWJ0d3QwMGh2OVRFSkkzbDViZnFhcEZlaG5NcGhEeTdJaDNYUmtXSVdwQ1czdGM3cHpES3Q2NzFrZW50OXRaemhQUnhUNXFvbk9sQnQ1Zm1UbUdIYmc0VktIS2o2UFZLWnFPZ1ppdU0tcDlhRWVQckl2NHg5QXfSAboBQVVfeXFMTTdTd1Q2TnllaW1MdzY4dTNWMHFKTHcxMXVqRXR6amNCMXM1TzlEMjV2QVgtUk56TWtQSUhTTjB5T2FuZlFidHd0MDBodjlURUpJM2w1YmZxYXBGZWhuTXBoRHk3SWgzWFJrV0lXcENXM3RjN3B6REt0Njcxa2VudDl0WnpoUFJ4VDVxb25PbEJ0NWZtVG1HSGJnNFZLSEtqNlBWS1pxT2daaXVNLXA5YUVlUHJJdjR4OUF3?oc=5",
-   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-rj-bate-recorde-de-40-mil-movimentacoes-e-cresce-como-polo-logistico-na-regiao/",
-   "data": "2025-05-26",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aeroporto"
-   ]
-  },
-  {
    "id": "da567236ee",
    "titulo": "Aeroporto de Maricá terá pista de pouso e decolagem coberta com grafeno - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWkJzUkxLYlltQ2k1bHQxZzlzYTdfUFJBNDcydlJfaVU4OTJTTGtYZXhBWlY4R1d4STFVb09MWTBmMkx6dEdfVnBsT3Q0NnowX0V0c2tKa2RydWw0WTR3TmE1Q3dmR2sxYUxiOWlncFZjbExOTnNjN01mYWZNaTNsM1llQkI4QjE0dHZqQkRsSmZ0cG82X1HSAZYBQVVfeXFMT1pCc1JMS2JZbUNpNWx0MWc5c2E3X1BSQTQ3MnZSX2lVODkyU0xrWGV4QVpWOEdXeEkxVW9PTFkwZjJMenRHX1ZwbE90NDZ6MF9FdHNrSmtkcnVsNFk0d05hNUN3ZkdrMWFMYjlpZ3BWY2xMTk5zYzdNZmFmTWkzbDNZZUJCOEIxNHR2akJEbEpmdHBvNl9R?oc=5",
@@ -556,18 +556,6 @@
    "dominioVeiculo": "https://forcaaerea.com.br",
    "temas": [
     "aviões"
-   ]
-  },
-  {
-   "id": "af4784e1ad",
-   "titulo": "Quaquá anuncia compra de casas próximo ao aeroporto de Maricá - Enfoco",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkQtMzlmYjBrNEJQSzZ3M1dldFI4cDdmTVhGdlVMR2FjM1l0SGpQQ2NmUnRlZWNaUS04MFBxMGZTV19VT3RUQnJCNWsxeXoteFFIc2tfYm5QZHBpUVhROXJKNUpSQndKMDJyTDBJWVU4RGkwLU5WN2NodUJtcVd1QUFHZ3RqM0pDSnRtYzR2Vko3R0Y5YlZWTGFNVUdZZUpVWDQ3bVdsa1dTSWwtLUN3aHdvdnRLMFhFbWd6bnFyLWhZUQ?oc=5",
-   "linkOriginal": "https://enfoco.com.br/noticias/brasil-e-mundo/politica/quaqua-anuncia-compra-de-casas-proximo-ao-aeroporto-de-marica-128910/",
-   "data": "2025-04-14",
-   "veiculo": "Enfoco",
-   "dominioVeiculo": "https://enfoco.com.br",
-   "temas": [
-    "aeroporto"
    ]
   },
   {
