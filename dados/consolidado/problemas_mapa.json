@@ -99,6 +99,28 @@
     "consulta": "Rua Das Mangueiras, Inoã, Maricá, Rio de Janeiro, Brasil"
   },
   {
+    "rua": "Avenida Nero Da Silva Bittencourt",
+    "macro": null,
+    "tema": "outros",
+    "n": 6,
+    "autores": 1,
+    "d0": "2025-03-27",
+    "d1": "2025-07-31",
+    "ids": [
+      "2346/2025",
+      "2257/2025",
+      "2124/2025",
+      "939/2025",
+      "940/2025",
+      "761/2025"
+    ],
+    "lat": null,
+    "lng": null,
+    "precisao": "sem_coordenada",
+    "fonte": "OpenStreetMap/Nominatim",
+    "consulta": "Avenida Nero Da Silva Bittencourt, Maricá, Rio de Janeiro, Brasil"
+  },
+  {
     "rua": "Avenida Carlos Marighella",
     "macro": "Itaipuaçu",
     "tema": "transito",
@@ -165,26 +187,25 @@
     "consulta": "Rua Das Bananeiras, Inoã, Maricá, Rio de Janeiro, Brasil"
   },
   {
-    "rua": "Avenida Nero Da Silva Bittencourt",
-    "macro": null,
+    "rua": "Avenida Jardel Filho",
+    "macro": "Itaipuaçu",
     "tema": "outros",
-    "n": 6,
-    "autores": 1,
-    "d0": "2025-03-27",
-    "d1": "2025-07-31",
+    "n": 5,
+    "autores": 2,
+    "d0": "2025-03-06",
+    "d1": "2025-12-10",
     "ids": [
-      "2346/2025",
-      "2257/2025",
-      "2124/2025",
-      "939/2025",
-      "940/2025",
-      "761/2025"
+      "4482/2025",
+      "3672/2025",
+      "485/2025",
+      "484/2025",
+      "424/2025"
     ],
-    "lat": null,
-    "lng": null,
-    "precisao": "sem_coordenada",
+    "lat": -22.958498,
+    "lng": -42.973042,
+    "precisao": "rua",
     "fonte": "OpenStreetMap/Nominatim",
-    "consulta": "Avenida Nero Da Silva Bittencourt, Maricá, Rio de Janeiro, Brasil"
+    "consulta": "Avenida Jardel Filho, Itaipuaçu, Maricá, Rio de Janeiro, Brasil"
   },
   {
     "rua": "Avenida Nero Da Silva Bittencourt",
@@ -460,25 +481,24 @@
     "consulta": "Rua Antonio De Souza, Itaipuaçu, Maricá, Rio de Janeiro, Brasil"
   },
   {
-    "rua": "Avenida Jardel Filho",
-    "macro": "Itaipuaçu",
-    "tema": "outros",
-    "n": 5,
-    "autores": 2,
-    "d0": "2025-03-06",
-    "d1": "2025-12-10",
+    "rua": "Avenida Braulino Venancio Da Costa",
+    "macro": "Bambuí",
+    "tema": "iluminacao",
+    "n": 4,
+    "autores": 3,
+    "d0": "2025-04-11",
+    "d1": "2026-08-11",
     "ids": [
-      "4482/2025",
-      "3672/2025",
-      "485/2025",
-      "484/2025",
-      "424/2025"
+      "2155/2026",
+      "2107/2026",
+      "996/2025",
+      "2265/2025"
     ],
-    "lat": -22.958498,
-    "lng": -42.973042,
-    "precisao": "rua",
+    "lat": -22.939218,
+    "lng": -42.749002,
+    "precisao": "bairro",
     "fonte": "OpenStreetMap/Nominatim",
-    "consulta": "Avenida Jardel Filho, Itaipuaçu, Maricá, Rio de Janeiro, Brasil"
+    "consulta": "Bambuí, Maricá, Rio de Janeiro, Brasil"
   },
   {
     "rua": "Avenida Benvindo Taques Horta Junior",
@@ -501,26 +521,6 @@
     "consulta": "Avenida Benvindo Taques Horta Junior, Itaipuaçu, Maricá, Rio de Janeiro, Brasil"
   },
   {
-    "rua": "Avenida Braulino Venancio Da Costa",
-    "macro": "Bambuí",
-    "tema": "iluminacao",
-    "n": 4,
-    "autores": 3,
-    "d0": "2025-04-11",
-    "d1": "2026-08-11",
-    "ids": [
-      "2155/2026",
-      "2107/2026",
-      "996/2025",
-      "2265/2025"
-    ],
-    "lat": -22.939218,
-    "lng": -42.749002,
-    "precisao": "bairro",
-    "fonte": "OpenStreetMap/Nominatim",
-    "consulta": "Bambuí, Maricá, Rio de Janeiro, Brasil"
-  },
-  {
     "rua": "Avenida Itaipuacu",
     "macro": "Itaipuaçu",
     "tema": "asfalto",
@@ -539,6 +539,26 @@
     "precisao": "rua",
     "fonte": "OpenStreetMap/Nominatim",
     "consulta": "Avenida Itaipuacu, Itaipuaçu, Maricá, Rio de Janeiro, Brasil"
+  },
+  {
+    "rua": "Avenida Maysa",
+    "macro": "Guaratiba",
+    "tema": "drenagem",
+    "n": 4,
+    "autores": 4,
+    "d0": "2025-03-24",
+    "d1": "2026-10-19",
+    "ids": [
+      "669/2025",
+      "3120/2025",
+      "3002/2026",
+      "1420/2025"
+    ],
+    "lat": -22.958357,
+    "lng": -42.778755,
+    "precisao": "rua",
+    "fonte": "OpenStreetMap/Nominatim",
+    "consulta": "Avenida Maysa, Guaratiba, Maricá, Rio de Janeiro, Brasil"
   },
   {
     "rua": "Rua Das Begonias",
@@ -841,24 +861,24 @@
     "consulta": "Estrada Zilto Monteiro De Abreu, Maricá, Rio de Janeiro, Brasil"
   },
   {
-    "rua": "Avenida Maysa",
-    "macro": "Guaratiba",
-    "tema": "drenagem",
+    "rua": "Praça Equipada",
+    "macro": null,
+    "tema": "outros",
     "n": 4,
-    "autores": 4,
-    "d0": "2025-03-24",
-    "d1": "2026-10-19",
+    "autores": 1,
+    "d0": "2025-03-19",
+    "d1": "2025-05-28",
     "ids": [
-      "669/2025",
-      "3120/2025",
-      "3002/2026",
-      "1420/2025"
+      "1643/2025",
+      "1642/2025",
+      "883/2025",
+      "592/2025"
     ],
-    "lat": -22.958357,
-    "lng": -42.778755,
-    "precisao": "rua",
+    "lat": null,
+    "lng": null,
+    "precisao": "sem_coordenada",
     "fonte": "OpenStreetMap/Nominatim",
-    "consulta": "Avenida Maysa, Guaratiba, Maricá, Rio de Janeiro, Brasil"
+    "consulta": "Praça Equipada, Maricá, Rio de Janeiro, Brasil"
   },
   {
     "rua": "Rua 107",
@@ -1141,26 +1161,6 @@
     "consulta": "Barra de Maricá, Maricá, Rio de Janeiro, Brasil"
   },
   {
-    "rua": "Praça Equipada",
-    "macro": null,
-    "tema": "outros",
-    "n": 4,
-    "autores": 1,
-    "d0": "2025-03-19",
-    "d1": "2025-05-28",
-    "ids": [
-      "1643/2025",
-      "1642/2025",
-      "883/2025",
-      "592/2025"
-    ],
-    "lat": null,
-    "lng": null,
-    "precisao": "sem_coordenada",
-    "fonte": "OpenStreetMap/Nominatim",
-    "consulta": "Praça Equipada, Maricá, Rio de Janeiro, Brasil"
-  },
-  {
     "rua": "Avenida Do Contorno",
     "macro": "Bambuí",
     "tema": "iluminacao",
@@ -1178,6 +1178,25 @@
     "precisao": "rua",
     "fonte": "OpenStreetMap/Nominatim",
     "consulta": "Avenida Do Contorno, Bambuí, Maricá, Rio de Janeiro, Brasil"
+  },
+  {
+    "rua": "Avenida Dr. Antonio Marques Mathias",
+    "macro": "Itaipuaçu",
+    "tema": "transito",
+    "n": 3,
+    "autores": 3,
+    "d0": "2025-04-25",
+    "d1": "2026-06-22",
+    "ids": [
+      "1100/2025",
+      "1794/2026",
+      "819/2026"
+    ],
+    "lat": -22.967159,
+    "lng": -42.984017,
+    "precisao": "rua",
+    "fonte": "OpenStreetMap/Nominatim",
+    "consulta": "Avenida Dr. Antonio Marques Mathias, Itaipuaçu, Maricá, Rio de Janeiro, Brasil"
   },
   {
     "rua": "Avenida Roberto Silveira",
@@ -1389,25 +1408,6 @@
     "consulta": "Avenida Joaquim Rodrigues, Pindobal, Maricá, Rio de Janeiro, Brasil"
   },
   {
-    "rua": "Avenida Dr. Antonio Marques Mathias",
-    "macro": "Itaipuaçu",
-    "tema": "transito",
-    "n": 3,
-    "autores": 3,
-    "d0": "2025-04-25",
-    "d1": "2026-06-22",
-    "ids": [
-      "1100/2025",
-      "1794/2026",
-      "819/2026"
-    ],
-    "lat": -22.967159,
-    "lng": -42.984017,
-    "precisao": "rua",
-    "fonte": "OpenStreetMap/Nominatim",
-    "consulta": "Avenida Dr. Antonio Marques Mathias, Itaipuaçu, Maricá, Rio de Janeiro, Brasil"
-  },
-  {
     "rua": "Avenida Carlos Mariguella",
     "macro": "Inoã",
     "tema": "transito",
@@ -1444,6 +1444,25 @@
     "precisao": "bairro",
     "fonte": "OpenStreetMap/Nominatim",
     "consulta": "Inoã, Maricá, Rio de Janeiro, Brasil"
+  },
+  {
+    "rua": "Avenida Central",
+    "macro": "Cajueiros",
+    "tema": "asfalto",
+    "n": 3,
+    "autores": 3,
+    "d0": "2025-08-18",
+    "d1": "2025-12-08",
+    "ids": [
+      "4452/2025",
+      "2967/2025",
+      "2557/2025"
+    ],
+    "lat": -22.94207,
+    "lng": -42.928163,
+    "precisao": "rua",
+    "fonte": "OpenStreetMap/Nominatim",
+    "consulta": "Avenida Central, Cajueiros, Maricá, Rio de Janeiro, Brasil"
   },
   {
     "rua": "Praça De Guaratiba",
