@@ -1,16 +1,16 @@
 {
- "coletadoEm": "2027-01-02T01:23:35Z",
+ "coletadoEm": "2027-01-02T17:00:12Z",
  "janelaDias": 730,
  "fonte": "Google News RSS (não oficial)",
  "consultas": 11,
  "falhas": [],
- "total": 49,
+ "total": 50,
  "itens": [
   {
    "id": "6957f24727",
    "titulo": "Maricá chega a 15% de esgoto tratado e mais de 115 km de asfalto - ErreJota Notícias",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGJKLTFwVTItOU9vYS1WTTlrbFIxbWZ4cXVpb28xYUUtRnMzNzhQS3VrT0NQQmZEOTlsM3daWDZKOUQ2SzMwaGpQckpPRUFUSHRRbVhYLXJHLVp6bmVEQ2w2eEZzSWVRYjVKQmY3cUhLbUFZTkVkU0llczJKdmk5cEJ6REk0RHJWbnlzMll2MDFQOGw1M0tUd3FoYmxXdw?oc=5",
-   "linkOriginal": null,
+   "linkOriginal": "https://errejotanoticias.com.br/marica-registra-15-de-esgoto-tratado-e-mais-de-115-km-de-asfalto/",
    "data": "2026-12-31",
    "veiculo": "ErreJota Notícias",
    "dominioVeiculo": "https://errejotanoticias.com.br",
@@ -40,6 +40,18 @@
    "dominioVeiculo": "https://errejotanoticias.com.br",
    "temas": [
     "aeroporto"
+   ]
+  },
+  {
+   "id": "a7623c6694",
+   "titulo": "Firjan SENAI conclui projeto que mapeou a biodiversidade das Ilhas Maricás e alcançou mais de 22 mil pessoas - Firjan",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2ZJRUJNcGZuZUx3TnVqTXMyNGVfVkUxSTAtSmZIWDNxeTVJTl82QlJ4OElzNkpZQ2tUYkRMb3VSTlhpMzhKX0NmNHZaa29ldFVPaTdxRVNlSzFDaHoyLVJLcHRpQ25yUUdTNVN4el9rSlI5RjMtaEVYNGpybGNqNUVBWE1BOU9XcndFaU80ZVNjZ3ppSFpLai1sX1pTQlBvV3lxUFRpNGpvaDJydkpSVVBEQ2FrNGswMFFkMmpxRk4?oc=5",
+   "linkOriginal": "https://www.firjan.com.br/noticias/firjan-senai-conclui-projeto-que-mapeou-biodiversidade-das-ilhas-maricas-e-alcancou-mais",
+   "data": "2026-12-14",
+   "veiculo": "Firjan",
+   "dominioVeiculo": "https://www.firjan.com.br",
+   "temas": [
+    "foguetes"
    ]
   },
   {
@@ -211,6 +223,18 @@
    ]
   },
   {
+   "id": "a144d434a2",
+   "titulo": "Maricá-RJ apresenta expansão do aeroporto e programa de formação de pilotos durante o Aviação Day da ANAC - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemM3clp1R29HU0pLVmc0QVpKZkd5aERNT3NWUXF6ejViRDdhZjNvajF0LXZ5M05iZ0h3bkF4ZFA0UGx1S0I3eVIySWFpVXhzbDYwZjFoVS1fSGhNUzV4Tzk2SVByX0xyZEFDbk8xemFCcUdiV25qQUE0cFJSYmpEQWdFNDFGM0tnd3RSUWQtcVRNelRkUWdrakRjQXFnTGFPTjNzNlYwbWJHNld0V1dYa2lMNVZNb1BBLTdZLWlWaUFPcVHSAcMBQVVfeXFMT3pjN3JadUdvR1NKS1ZnNEFaSmZHeWhETU9zVlFxeno1YkQ3YWYzb2oxdC12eTNOYmdId25BeGRQNFBsdUtCN3lSMklhaVV4c2w2MGYxaFUtX0hoTVM1eE85NklQcl9McmRBQ25PMXphQnFHYlduakFBNHBSUmJqREFnRTQxRjNLZ3d0UlFkLXFUTXpUZFFna2pEY0FxZ0xhT04zczZWMG1iRzZXdFdXWGtpTDVWTW9QQS03WS1pVmlBT3FR?oc=5",
+   "linkOriginal": "https://aeroin.net/marica-rj-apresenta-expansao-do-aeroporto-e-programa-de-formacao-de-pilotos-durante-o-aviacao-day-da-anac/",
+   "data": "2026-07-06",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
    "id": "59c7330d0d",
    "titulo": "Maricá apresenta projetos de ampliação do aeroporto e qualificação de jovens em encontro nacional da aviação - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdDMxR2ZxT1BQNGxuaFZ0dVRYcGhTSE5zNWZxdHdNcktPbzktdW9rdUhwbi1NVndpa2hCdzlPM0gzelZjMW55dURLblBHaERjY3FqWHFaMEVMX29YS3k5VktCTnJERmt5blRWLXNPV3VaZW5uSFNReFhJSGRzOFQwYm0za2l0a0wwa3JodHRIeEhPX3Z0b3BTd1BxN19vbGVMdHZPdkNZQnQ2Qm0yVDJWMElWSnJ5WkQzNEs2ZnFSaXJzNS1RWWFCTThxanNqU2oyUFBraGRCZEo3NG1lN2ZV?oc=5",
@@ -370,7 +394,7 @@
    "id": "f867de11f2",
    "titulo": "Roda gigante e pista de patinação: Parque Nanci é destaque no Natal Brasilidade em Maricá - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWlhiLUE5RnRMZTNFNGxXQ2dhNXRtVzNla3VvVnhpcjJhNk02MHFPaUo0bXBlUVhWN0JwVDY2eWVDajV4VnBKamJjUnRWOG90d0lKbHNWdTlqd3dtT05GSm10bkYzMFViYjhTb3dKajhVYkJUODhLd1JLMHdYajE1SkpUb0Z0QnBtUERJVWJsOUlpMVA5cFZXTXVYNUVCMDlfSmlxX1ZMcjk3V3VBUkQ1cmtkanV2OTFtOF9FTkFyRGtPOUVC?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/roda-gigante-e-pista-de-patinacao-parque-nanci-e-destaque-no-natal-brasilidade-em-marica/",
+   "linkOriginal": null,
    "data": "2025-11-30",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -406,7 +430,7 @@
    "id": "ac41395153",
    "titulo": "Petrobras e prefeitura de Maricá (RJ) discutem ampliação de voos no aeroporto municipal - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa203RmRxaUlOWVlmV3h0RWpSaVJZeUJHaUNqRVVkTnNLclVGa0gwNFBRYm1EZWFDbDhOOG5ndmoyYTVWT08tN3dXT3BrVFFjUDliRG1PeEszaFdWOHpZSUdndDhIN21NZ0FqNFhRSVVWQXl1eEhsSTkwVW5naHZIcUI2bEJ0Q09WVnBhMFdXRkRmOHlnckk4alBaQms5RkRZRUNmWi1kaXPSAagBQVVfeXFMT2ttN0ZkcWlJTllZZld4dEVqUmlSWXlCR2lDakVVZE5zS3JVRmtIMDRQUWJtRGVhQ2w4TjhuZ3ZqMmE1Vk9PLTd3V09wa1RRY1A5YkRtT3hLM2hXVjh6WUlHZ3Q4SDdtTWdBajRYUUlVVkF5dXhIbEk5MFVuZ2h2SHFCNmxCdENPVlZwYTBXV0ZEZjh5Z3JJOGpQWkJrOUZEWUVDZlotZGlz?oc=5",
-   "linkOriginal": "https://aeroin.net/petrobras-e-prefeitura-de-marica-rj-discutem-ampliacao-de-voos-no-aeroporto-municipal/",
+   "linkOriginal": null,
    "data": "2025-10-12",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -418,7 +442,7 @@
    "id": "2eaa5f9b84",
    "titulo": "Maricá investe no futuro: projeto de base de lançamento de satélites ganha força na cidade - ErreJota Notícias",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa3NYMTVVWTZQcHZHRVFPVllkNnFQT0QxaFpNUlozNy1sb1VMQVJ3NVF6U2VMSTNEN1pIZXZKalY5S0x0NHQzNWZUUmdwMkZNUU5Sakc2M0E2SWxvNEN4ZUlnUEt4Rk1LN1FxbXdoZlA0c0VkNDVEVXlkdVdPWmZ6c1pEdWw4eURxQnphZEktVFlJb2JfeVFkWkgtdG93cVRKTGFpTThZR3hpYTEwX0YtWExWLUJMdlZPRFV1VmVfdw?oc=5",
-   "linkOriginal": "https://errejotanoticias.com.br/marica-investe-no-futuro-projeto-de-base-de-lancamento-de-satelites-ganha-forca-na-cidade/",
+   "linkOriginal": null,
    "data": "2025-08-22",
    "veiculo": "ErreJota Notícias",
    "dominioVeiculo": "https://errejotanoticias.com.br",
@@ -427,10 +451,22 @@
    ]
   },
   {
+   "id": "61ade27153",
+   "titulo": "Crianças visitam Aeroporto de Maricá e conhecem rotina da aviação, segurança e oportunidades profissionais - AEROIN",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWNVTkUzcWFSMDFVUWhYYzNPR1FrZlpIam1ZWE5WTGs2YVhKenVJbkZfcTBYeVk0MWx4Y2lPVFdwS0VLZ3hnRGtpcFo3QkJEd0xaWnlHX0xTVUlyYUZQOFdnZUhJS2ZwenU3Mi05SnNmenR0d094WGRvRlJqVFVfNUxFSWd6b0JseXZMejdidWxRcHBIdU9xX0dfS2JnM2NwR20zVWNzRU5qWl9NQVlYRWI2UGpFWjZ4ZExSd2tBSlVRaWfSAcMBQVVfeXFMTUljVU5FM3FhUjAxVVFoWGMzT0dRa2ZaSGptWVhOVkxrNmFYSnp1SW5GX3EwWHlZNDFseGNpT1RXcEtFS2d4Z0RraXBaN0JCRHdMWlp5R19MU1VJcmFGUDhXZ2VISUtmcHp1NzItOUpzZnp0dHdPeFhkb0ZSalRVXzVMRUlnem9CbHl2THo3YnVsUXBwSHVPcV9HX0tiZzNjcEdtM1Vjc0VOalpfTUFZWEViNlBqRVo2eGRMUndrQUpVUWln?oc=5",
+   "linkOriginal": null,
+   "data": "2025-08-22",
+   "veiculo": "AEROIN",
+   "dominioVeiculo": "https://aeroin.net",
+   "temas": [
+    "aeroporto"
+   ]
+  },
+  {
    "id": "803e53494a",
    "titulo": "Maricá é destaque na Folha de São Paulo com projeto para construção de base de lançamentos de foguetes - Prefeitura de Maricá",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanBzM3M0bW1OdmtTTWFxd0FtQUZLWXhMVWVGNTVBdTE1cnk1a0JqV3Q1ZUQxSUpjWUlhME1rNTdCTGIycVhQRWU1cjctMmRIQm93ODNsZzl6bVJuZVJWNUkyWC1EVzBmUWFURmU1aTNQa2pzVm1BTHBvaUo0UXRDQWEtX2hhMl9VcjEtNkxqR2o3YUZGbEptbGRNWlBYTHNVa0dOS2p0aVBNWGFRcnZyTmFNN2ZhazZtOUZfZWZKdktCYlJlQU1zbjhXcDFSTDZDTktUVzh0Zw?oc=5",
-   "linkOriginal": "https://www.marica.rj.gov.br/noticia/marica-e-destaque-na-folha-de-sao-paulo-com-projeto-para-construcao-de-base-de-lancamentos-de-foguetes/",
+   "linkOriginal": null,
    "data": "2025-08-10",
    "veiculo": "Prefeitura de Maricá",
    "dominioVeiculo": "https://www.marica.rj.gov.br",
@@ -454,7 +490,7 @@
    "id": "1e23db2ae8",
    "titulo": "Aeroporto de Maricá abre licitação para concessão de uso de novos hangares - Aeroflap",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1M1U0hqc2xybEpiTHVLODVETmdINWtrVzJ2eGhBbHJoWGZfbDdubjFLVi14Z0x1aGRISm8zdXdJMW1lOUdyenIxSmVteVNVeFJUMnotaGktZnU3XzhvZ202QzUyZWduMU9iTzd2T0F5R2hjbGt2Z2VsX05LRmZCNTgtNGpWZnpSZnN6LU1FQ2xBQjZlcVVzcVBtYzFnZTJpSHdZVS1R?oc=5",
-   "linkOriginal": "https://www.aeroflap.com.br/aeroporto-de-marica-abre-licitacao-para-concessao-de-uso-de-novos-hangares/",
+   "linkOriginal": null,
    "data": "2025-06-20",
    "veiculo": "Aeroflap",
    "dominioVeiculo": "https://www.aeroflap.com.br",
@@ -478,7 +514,7 @@
    "id": "da567236ee",
    "titulo": "Aeroporto de Maricá terá pista de pouso e decolagem coberta com grafeno - AEROIN",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWkJzUkxLYlltQ2k1bHQxZzlzYTdfUFJBNDcydlJfaVU4OTJTTGtYZXhBWlY4R1d4STFVb09MWTBmMkx6dEdfVnBsT3Q0NnowX0V0c2tKa2RydWw0WTR3TmE1Q3dmR2sxYUxiOWlncFZjbExOTnNjN01mYWZNaTNsM1llQkI4QjE0dHZqQkRsSmZ0cG82X1HSAZYBQVVfeXFMT1pCc1JMS2JZbUNpNWx0MWc5c2E3X1BSQTQ3MnZSX2lVODkyU0xrWGV4QVpWOEdXeEkxVW9PTFkwZjJMenRHX1ZwbE90NDZ6MF9FdHNrSmtkcnVsNFk0d05hNUN3ZkdrMWFMYjlpZ3BWY2xMTk5zYzdNZmFmTWkzbDNZZUJCOEIxNHR2akJEbEpmdHBvNl9R?oc=5",
-   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-tera-pista-de-pouso-e-decolagem-coberta-com-grafeno/",
+   "linkOriginal": null,
    "data": "2025-05-06",
    "veiculo": "AEROIN",
    "dominioVeiculo": "https://aeroin.net",
@@ -490,7 +526,7 @@
    "id": "a03f25535c",
    "titulo": "Maricá na rota do vinho? Quaquá anuncia rótulo com nome da cidade e a construção de uma vinícola-hotel - Extra online",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ29BYk9lUUJtb1o4ZlR3VVhjaVNCaXlXanB2OXRHbXlHTVY1YTAtRUdma3ZlZk9GcEI3WkVYcHZ6MEtVWHplUkNZS1FlenFsUmtqMWdOeGlSWG9OU0Y0UmQxQm0zeHJVbHNtYUxXX0hnOC1ndHM5M2ZmV2llaFRmSmphTUN1QlpNeENIbjRpdm1UcGhhU1BiVjlPVFd0Y2lHYWR0NmJ4cHVWU2ZIbS1KemdPd3ZfRjA2a0lzeUliMnYtUTFGb01jRmxvdGY0T2R4dTdEeUhhYzk1emNFMzRLcFNGTHpqQmstaVV6QjRMNU5RZGZIRWlWXy1n0gGIAkFVX3lxTFBOb1BBYlJMMm85VUhqX3VlVWZjRWhEYTQ3YXE1RnZ4dEw3Uk1EWFI2MFYwZGRIT3lXUDlvdjREa2g3dXJaNU1zZGRNV0c1VGVQZTl0dmJxLU5PbXpqQXp6N0ttVXRYU0hSYlBDNzdETFYyTnpuUGxNUG5IWHdaYzlVbDhNU1dKU1VNZFY3MnZtbUVtelUzaUxCOWtHSnduLTdWcXpybUw5WmdHVXhqNTlpQ0NNQkpDbFlRdWZReEhWTzVjelZzVWRKZ25rUExDTTEyVTF4cVV2cDJOTzd0U3o1Y2Nvb010NzlVYW10Y3IyYk9uUDRwZUVPVkI5NkFfbU92a3JCbDh0UQ?oc=5",
-   "linkOriginal": "https://extra.globo.com/rio/cidades/marica/noticia/2025/05/marica-na-rota-do-vinho-quaqua-anuncia-rotulo-com-nome-da-cidade-e-a-construcao-de-uma-vinicola-hotel.ghtml",
+   "linkOriginal": null,
    "data": "2025-05-02",
    "veiculo": "Extra online",
    "dominioVeiculo": "https://extra.globo.com",
@@ -514,7 +550,7 @@
    "id": "9eca568e90",
    "titulo": "Maricá (RJ) inicia estudo para viabilidade do Teleférico na Pedra de Inoã - Maricá Info",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMVNVTmVSY2tlVm1leXZrZEc2bkd3YzQ5SUZYMnE2ZjZ3VVMyUlo4d0RhRXJEY1NMUXlMVy1LVWpvTGh3WGc2c3Nmc21NLXBCWVR5ck9pOXVaMkJ6NV9mejdoc0ZZNzR3dloyX1dib1VNbWZfb3V5bkVJbEFWcFBYMlFXRUpyZ2Rlb2hsWVp5Y1VLcnBMdnJhM1J2RjBPOF9HQm5wT1NoQVRKTExHVXRYZUdrU3g?oc=5",
-   "linkOriginal": "https://maricainfo.com/noticias-de-marica/marica-rj-inicia-estudo-para-viabilidade-do-teleferico-na-pedra-de-inoa/",
+   "linkOriginal": null,
    "data": "2025-04-15",
    "veiculo": "Maricá Info",
    "dominioVeiculo": "https://maricainfo.com",
@@ -526,22 +562,10 @@
    "id": "4d73dde7f0",
    "titulo": "DESAER e prefeitura de Maricá/RJ firmam parceria para instalação de fábrica de aeronaves no município - Revista Forca Aérea",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVk5DbTZFMWhWR3ZCMVo4RGJRQzFSQXpRT3pIZXczZUtWX0pHcHBZcFN5X1RGS0dVd2xHQnZNdWd3RUdnY1J1OWlfdTZJUkdadmRZOVA5aWV5VFQ0Rmw3WTB2ZjZaNlpBaGNaWkJFblhhNjlLeFJRRjhIV0lzR1FHU3d3VDhGb3JBNGxDMmRmSVRxNzRFMzZiZUMyOUpWT0d5UzYxalcxakNKa3dKWXJDcHdKQnRXLXJBOFNWQjNJWnY2bmZCZDJr?oc=5",
-   "linkOriginal": "https://forcaaerea.com.br/desaer-e-prefeitura-de-marica-rj-firmam-parceria-para-instalacao-de-fabrica-de-aeronaves-no-municipio/",
+   "linkOriginal": null,
    "data": "2025-04-14",
    "veiculo": "Revista Forca Aérea",
    "dominioVeiculo": "https://forcaaerea.com.br",
-   "temas": [
-    "aviões"
-   ]
-  },
-  {
-   "id": "bd37d146ac",
-   "titulo": "Codemar assina protocolo de intenções para instalação de fábrica de aeronaves em Maricá/RJ - DefesaNet",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUGRWOVFZMjloQlpYdkFEWHBEWkdGM1JyUDNfMjBTSEgtMTdhV3JVbmlVMWttd0NoaGdnUUh0TVFLaHN1eWxWTl9CYUtLZk5iaF9POXdwd1Y1MzRSeHdOX2dYWk5GdndUME1EYzFOQVNWYUlxN1JsTEJXb3RuZngyWDhRWjhDb1lOcmk5eXhtWm1BT1NrUUdDRXE3SktrTTJZaUxBWHpDMFlXRkE0NXoteC1KUnhQOVQyM205V0RLOEFWRDZ4dW84?oc=5",
-   "linkOriginal": "https://www.defesanet.com.br/aviacao/codemar-assina-protocolo-de-intencoes-para-instalacao-de-fabrica-de-aeronaves-em-marica-rj/",
-   "data": "2025-04-11",
-   "veiculo": "DefesaNet",
-   "dominioVeiculo": "https://www.defesanet.com.br",
    "temas": [
     "aviões"
    ]
@@ -568,18 +592,6 @@
    "dominioVeiculo": "https://abihrj.com.br",
    "temas": [
     "hoteis"
-   ]
-  },
-  {
-   "id": "dc490f733e",
-   "titulo": "Aeroporto de Maricá-RJ avança em nova tecnologia remota para Meteorologia Aeronáutica em aeródromos - AEROIN",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmpiY21hYldhd3hZNE5UcDR6Z3d5VUJJTVpoN2V4bjlGTzVISXF3Sm9jc3BDVzJPX0t1VUF4REJNRFg4WkxiYUtUMFV1Vkc5N1pWSWZpNE4zb1RWU2h6UUhnYklWYWp0Q2pnWHYtMk9waThXNXFoeUlNRFhpSVhfNnJmZXluN19lSlF0dWI4WkhfYnVHNC1rWDJfanlEbmZUNklLS01wdkNZbmNWU0tPZE8zYlVyMXIzakRV0gG7AUFVX3lxTE9WamJjbWFiV2F3eFk0TlRwNHpnd3lVQklNWmg3ZXhuOUZPNUhJcXdKb2NzcENXMk9fS3VVQXhEQk1EWDhaTGJhS1QwVXVWRzk3WlZJZmk0TjNvVFZTaHpRSGdiSVZhanRDamdYdi0yT3BpOFc1cWh5SU1EWGlJWF82cmZleW43X2VKUXR1YjhaSF9idUc0LWtYMl9qeURuZlQ2SUtLTXB2Q1luY1ZTS09kTzNiVXIxcjNqRFU?oc=5",
-   "linkOriginal": "https://aeroin.net/aeroporto-de-marica-rj-avanca-em-nova-tecnologia-remota-para-meteorologia-aeronautica-em-aerodromos/",
-   "data": "2025-03-07",
-   "veiculo": "AEROIN",
-   "dominioVeiculo": "https://aeroin.net",
-   "temas": [
-    "aeroporto"
    ]
   },
   {
